@@ -1,0 +1,124 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "Recreation.gov",
+   "url": "https://www.recreation.gov/",
+   "note": "Reserve campsites in national parks, forests and Corps of Engineers lakes.",
+   "match": [
+    "camping",
+    "campground",
+    "campsite",
+    "reserv",
+    "national park",
+    "trip",
+    "route",
+    "travel"
+   ],
+   "default": true
+  },
+  {
+   "name": "Camping on BLM public lands",
+   "url": "https://www.blm.gov/programs/recreation/camping",
+   "note": "Rules and stay limits for free dispersed camping on BLM land.",
+   "match": [
+    "boondock",
+    "free camping",
+    "dispersed",
+    "public land",
+    "blm",
+    "off grid",
+    "free"
+   ]
+  },
+  {
+   "name": "Camping in national forests (USDA Forest Service)",
+   "url": "https://www.fs.usda.gov/visit/know-before-you-go/camping",
+   "note": "Campground and dispersed camping rules, stay limits and fire safety.",
+   "match": [
+    "boondock",
+    "dispersed",
+    "free camping",
+    "forest",
+    "free"
+   ]
+  },
+  {
+   "name": "Entrance passes (National Park Service)",
+   "url": "https://www.nps.gov/planyourvisit/passes.htm",
+   "note": "Annual, senior and access passes for national parks and federal lands.",
+   "match": [
+    "pass",
+    "national park",
+    "membership",
+    "discount",
+    "senior",
+    "budget",
+    "save"
+   ]
+  },
+  {
+   "name": "Find a national park (NPS)",
+   "url": "https://www.nps.gov/findapark/index.htm",
+   "note": "Park alerts, RV length limits and campground details.",
+   "match": [
+    "national park",
+    "parks",
+    "destination",
+    "trip",
+    "route",
+    "travel"
+   ],
+   "default": true
+  },
+  {
+   "name": "Vehicle recall lookup (NHTSA)",
+   "url": "https://www.nhtsa.gov/recalls",
+   "note": "Check an RV, tow vehicle or trailer by VIN for open safety recalls.",
+   "match": [
+    "buy",
+    "used",
+    "brand",
+    "recall",
+    "safety",
+    "trailer",
+    "fifth wheel",
+    "motorhome",
+    "class",
+    "reliable",
+    "maintenance"
+   ]
+  },
+  {
+   "name": "Gasoline and diesel prices (EIA)",
+   "url": "https://www.eia.gov/petroleum/gasdiesel/",
+   "note": "Weekly regional fuel prices for planning trip costs.",
+   "match": [
+    "fuel",
+    "gas",
+    "diesel",
+    "cost",
+    "budget",
+    "mpg",
+    "monthly"
+   ]
+  },
+  {
+   "name": "National Weather Service",
+   "url": "https://www.weather.gov/",
+   "note": "Official forecasts and wind and storm warnings along your route.",
+   "match": [
+    "weather",
+    "storm",
+    "wind",
+    "winter",
+    "cold",
+    "heat",
+    "season",
+    "travel"
+   ],
+   "default": true
+  }
+ ]
+}
