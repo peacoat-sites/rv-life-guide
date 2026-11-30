@@ -20,7 +20,8 @@ enableEmoji = true
   pagerSize = 12
 
 [params]
-  hide_amazon = true
+  hide_amazon = false
+  amazon_tag = "contentportfo-20"
   beams_url = "https://playgama.ai/play/tjefnosq46dadt"
   geoapify_key = "4a136ad3efef44c5a0a79c40adf81595"  # geoapify.com, domain-restricted to rv-life-guide.com
   youtube_channel = "UCV6138gV-c5kmoFfaxNNCgg"
