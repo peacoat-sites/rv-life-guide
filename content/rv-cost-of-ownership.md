@@ -1,5 +1,5 @@
 ---
-title: "True Cost of RV Ownership Calculator: What Your Rig Really Costs Per Year"
+title: "RV Cost of Ownership Calculator: True Yearly Costs"
 date: 2026-06-10
 slug: "rv-cost-of-ownership-calculator"
 description: "Use our free RV cost of ownership calculator to see the full picture, financing, insurance, maintenance, fuel, storage, depreciation, and camping fees, before you buy."

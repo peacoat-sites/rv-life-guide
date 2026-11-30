@@ -58,7 +58,7 @@ But purchase price is just the beginning.
 
 With a motorhome, you have one engine, one transmission, and one set of chassis systems to maintain. You're also on a specialized chassis that fewer mechanics can touch. When my 2005 Coachmen broke down outside Tucson on a 109-degree day, I waited four days for a part because no local shop stocked components for a Workhorse chassis. A travel trailer doesn't have a drivetrain to fail. The worst mechanical scenario with a trailer is usually a wheel bearing or brake controller issue.
 
-On the flip side, travel trailer owners need a capable tow vehicle. If you don't already own a heavy-duty truck, add $40,000 to $60,000 to your budget. And that truck has its own maintenance costs: transmission flushes, upgraded brakes, extra tire wear from hauling weight constantly.
+On the flip side, travel trailer owners need a capable tow vehicle. If you don't already own a heavy-duty truck, add $40,000 to $60,000 to your budget. And that truck has its own [maintenance costs](/rv-maintenance-costs/): transmission flushes, upgraded brakes, extra tire wear from hauling weight constantly.
 
 Insurance runs differently too. Motorhomes are typically insured as recreational vehicles with full-timer options available. Trailer insurance is often cheaper per unit, but you're insuring two vehicles instead of one.
 
