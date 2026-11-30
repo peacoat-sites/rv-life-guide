@@ -1,1 +1,930 @@
-{"products": [{"asin": "B00480BWCI", "title": "Camco Heavy Duty RV Leveling Blocks 10-Pack", "desc": "Interlocking yellow leveling blocks rated for single and dual wheels, hydraulic jacks, and tandem axles.", "tags": ["rv leveling", "campsite setup", "rv accessories", "leveling blocks"]}, {"asin": "B07PRS5NPB", "title": "Power Watchdog Smart RV Surge Protector 30 Amp", "desc": "Bluetooth-connected surge protector monitors voltage, amperage, and wattage in real time to protect your RV.", "tags": ["rv electrical", "surge protector", "campground power", "rv safety"]}, {"asin": "B082QJ7H1R", "title": "TireMinder i10 RV TPMS with 4 Transmitters", "desc": "Color-display tire pressure monitoring system that tracks up to 10 RV tires simultaneously.", "tags": ["rv tires", "tire pressure", "rv safety", "blowout prevention"]}, {"asin": "B0006IX87S", "title": "Camco TastePURE RV Inline Water Filter", "desc": "6-step GAC and KDF filtration removes chlorine, bad taste, and bacteria from campground water hookups.", "tags": ["rv water filter", "drinking water", "campground hookup", "rv plumbing"]}, {"asin": "B07FDXDB3W", "title": "BLAVOR 10000mAh Solar Power Bank", "desc": "Portable wireless solar charger with dual flashlight and USB-C for camping and power outage backup.", "tags": ["rv power", "solar charger", "boondocking", "off-grid"]}, {"asin": "B072VSBLH7", "title": "Camco RV Interlocking Leveling Blocks 10-Pack", "desc": "Nested interlocking blocks with storage bag, adding 1 inch of height per block for precise leveling.", "tags": ["rv leveling", "campsite setup", "rv accessories", "level camping"]}]}
+{
+  "products": [
+    {
+      "asin": "B00480BWCI",
+      "title": "Camco Heavy Duty RV Leveling Blocks 10-Pack",
+      "desc": "Interlocking yellow leveling blocks rated for single and dual wheels, hydraulic jacks, and tandem axles.",
+      "tags": [
+        "rv leveling",
+        "campsite setup",
+        "rv accessories",
+        "leveling blocks"
+      ]
+    },
+    {
+      "asin": "B07PRS5NPB",
+      "title": "Power Watchdog Smart RV Surge Protector 30 Amp",
+      "desc": "Bluetooth-connected surge protector monitors voltage, amperage, and wattage in real time to protect your RV.",
+      "tags": [
+        "rv electrical",
+        "surge protector",
+        "campground power",
+        "rv safety"
+      ]
+    },
+    {
+      "asin": "B082QJ7H1R",
+      "title": "TireMinder i10 RV TPMS with 4 Transmitters",
+      "desc": "Color-display tire pressure monitoring system that tracks up to 10 RV tires simultaneously.",
+      "tags": [
+        "rv tires",
+        "tire pressure",
+        "rv safety",
+        "blowout prevention"
+      ]
+    },
+    {
+      "asin": "B0006IX87S",
+      "title": "Camco TastePURE RV Inline Water Filter",
+      "desc": "6-step GAC and KDF filtration removes chlorine, bad taste, and bacteria from campground water hookups.",
+      "tags": [
+        "rv water filter",
+        "drinking water",
+        "campground hookup",
+        "rv plumbing"
+      ]
+    },
+    {
+      "asin": "B07FDXDB3W",
+      "title": "BLAVOR 10000mAh Solar Power Bank",
+      "desc": "Portable wireless solar charger with dual flashlight and USB-C for camping and power outage backup.",
+      "tags": [
+        "rv power",
+        "solar charger",
+        "boondocking",
+        "off-grid"
+      ]
+    },
+    {
+      "asin": "B072VSBLH7",
+      "title": "Camco RV Interlocking Leveling Blocks 10-Pack",
+      "desc": "Nested interlocking blocks with storage bag, adding 1 inch of height per block for precise leveling.",
+      "tags": [
+        "rv leveling",
+        "campsite setup",
+        "rv accessories",
+        "level camping"
+      ]
+    },
+    {
+      "query": "RV water pressure regulator",
+      "title": "RV Water Pressure Regulator",
+      "desc": "Protects RV plumbing from high campground water pressure damage.",
+      "tags": [
+        "water",
+        "hookup",
+        "maintenance"
+      ]
+    },
+    {
+      "query": "portable camping toilet",
+      "title": "Portable Camping Toilet",
+      "desc": "Flushable toilet for RVs and camping without hookups.",
+      "tags": [
+        "camping",
+        "boondocking",
+        "living"
+      ]
+    },
+    {
+      "query": "RV holding tank treatment",
+      "title": "RV Holding Tank Treatment",
+      "desc": "Breaks down waste and controls odors in RV tanks.",
+      "tags": [
+        "tank",
+        "maintenance",
+        "living"
+      ]
+    },
+    {
+      "query": "12V RV refrigerator",
+      "title": "12V RV Refrigerator",
+      "desc": "Runs on battery or shore power for food storage.",
+      "tags": [
+        "full-time",
+        "power",
+        "electrical"
+      ]
+    },
+    {
+      "query": "RV roof sealant tape",
+      "title": "RV Roof Sealant Tape",
+      "desc": "Waterproofs seams and vents to prevent leaks.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "carbon monoxide detector RV",
+      "title": "Carbon Monoxide Detector RV",
+      "desc": "Battery-powered safety detector for RV interiors.",
+      "tags": [
+        "safety",
+        "living",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV propane regulator two stage",
+      "title": "RV Propane Regulator Two Stage",
+      "desc": "Controls propane pressure for safe appliance operation.",
+      "tags": [
+        "hookup",
+        "safety",
+        "maintenance"
+      ]
+    },
+    {
+      "query": "camping shower bag solar",
+      "title": "Camping Shower Bag Solar",
+      "desc": "Heats water using sunlight for portable showers.",
+      "tags": [
+        "camping",
+        "water",
+        "boondocking"
+      ]
+    },
+    {
+      "query": "RV gray water tank monitor",
+      "title": "RV Gray Water Tank Monitor",
+      "desc": "Displays gray water tank levels inside RV.",
+      "tags": [
+        "tank",
+        "sensor",
+        "living"
+      ]
+    },
+    {
+      "query": "LED RV ceiling lights",
+      "title": "LED RV Ceiling Lights",
+      "desc": "Energy-efficient lighting for RV interiors.",
+      "tags": [
+        "living",
+        "power",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV tire pressure monitoring system",
+      "title": "RV Tire Pressure Monitor",
+      "desc": "Real-time tire pressure alerts while driving.",
+      "tags": [
+        "tire",
+        "safety",
+        "vehicle"
+      ]
+    },
+    {
+      "query": "lithium battery RV system",
+      "title": "Lithium Battery RV System",
+      "desc": "Long-lasting battery bank for off-grid power.",
+      "tags": [
+        "lithium",
+        "power",
+        "boondocking"
+      ]
+    },
+    {
+      "query": "RV generator cover outdoor",
+      "title": "RV Generator Cover Outdoor",
+      "desc": "Protects generator from weather and dust.",
+      "tags": [
+        "generator",
+        "maintenance",
+        "living"
+      ]
+    },
+    {
+      "query": "hitch ball mount trailer",
+      "title": "Hitch Ball Mount Trailer",
+      "desc": "Connects trailer to vehicle towing system.",
+      "tags": [
+        "hitch",
+        "towing",
+        "trailer"
+      ]
+    },
+    {
+      "query": "RV awning fabric replacement",
+      "title": "RV Awning Fabric Replacement",
+      "desc": "Roll-out canvas for RV awning system.",
+      "tags": [
+        "maintenance",
+        "living",
+        "best"
+      ]
+    },
+    {
+      "query": "water softener RV camping",
+      "title": "Water Softener RV Camping",
+      "desc": "Reduces hard water minerals for better showers.",
+      "tags": [
+        "water",
+        "living",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV black water tank sensor",
+      "title": "RV Black Water Tank Sensor",
+      "desc": "Monitors black water tank capacity levels.",
+      "tags": [
+        "tank",
+        "sensor",
+        "living"
+      ]
+    },
+    {
+      "query": "RV window shades thermal",
+      "title": "RV Window Shades Thermal",
+      "desc": "Insulating shades reduce heat and cold transfer.",
+      "tags": [
+        "living",
+        "full-time",
+        "best"
+      ]
+    },
+    {
+      "query": "portable RV air compressor",
+      "title": "Portable RV Air Compressor",
+      "desc": "Inflates tires and other items on the road.",
+      "tags": [
+        "tire",
+        "maintenance",
+        "vehicle"
+      ]
+    },
+    {
+      "query": "RV battery disconnect switch",
+      "title": "RV Battery Disconnect Switch",
+      "desc": "Safety switch to cut battery power when parked.",
+      "tags": [
+        "battery",
+        "safety",
+        "electrical"
+      ]
+    },
+    {
+      "query": "expandable sewer hose RV",
+      "title": "Expandable Sewer Hose RV",
+      "desc": "Connects RV waste tank to campground dump.",
+      "tags": [
+        "sewer",
+        "hookup",
+        "camping"
+      ]
+    },
+    {
+      "query": "RV exterior caulk and sealant",
+      "title": "RV Exterior Caulk And Sealant",
+      "desc": "Weatherproof sealant for RV seams and joints.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "12V RV water pump",
+      "title": "12V RV Water Pump",
+      "desc": "Delivers water from tank through RV plumbing.",
+      "tags": [
+        "water",
+        "living",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV roof vent replacement cover",
+      "title": "RV Roof Vent Replacement Cover",
+      "desc": "Covers roof vent opening to prevent leaks.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "solar panel RV system kit",
+      "title": "Solar Panel RV System Kit",
+      "desc": "Complete solar setup for RV charging.",
+      "tags": [
+        "solar",
+        "power",
+        "boondocking"
+      ]
+    },
+    {
+      "query": "RV interior cabinet locks",
+      "title": "RV Interior Cabinet Locks",
+      "desc": "Secures cabinet doors while driving.",
+      "tags": [
+        "safety",
+        "living",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV power cord 50 amp",
+      "title": "RV Power Cord 50 Amp",
+      "desc": "Delivers electrical power from campground pedestal.",
+      "tags": [
+        "hookup",
+        "electrical",
+        "power"
+      ]
+    },
+    {
+      "query": "brake fluid tester RV truck",
+      "title": "Brake Fluid Tester RV Truck",
+      "desc": "Tests brake fluid moisture for safety.",
+      "tags": [
+        "maintenance",
+        "vehicle",
+        "safety"
+      ]
+    },
+    {
+      "query": "RV air filter replacement",
+      "title": "RV Air Filter Replacement",
+      "desc": "Maintains engine air quality for performance.",
+      "tags": [
+        "maintenance",
+        "vehicle",
+        "repair"
+      ]
+    },
+    {
+      "query": "camping cookware set nonstick",
+      "title": "Camping Cookware Set Nonstick",
+      "desc": "Lightweight cooking equipment for campsite meals.",
+      "tags": [
+        "camping",
+        "living",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV water heater tankless",
+      "title": "RV Water Heater Tankless",
+      "desc": "On-demand hot water without tank storage.",
+      "tags": [
+        "water",
+        "heater",
+        "living"
+      ]
+    },
+    {
+      "query": "LED RV porch light",
+      "title": "LED RV Porch Light",
+      "desc": "Bright exterior lighting for RV entrance.",
+      "tags": [
+        "living",
+        "power",
+        "safety"
+      ]
+    },
+    {
+      "query": "RV propane leak detector",
+      "title": "RV Propane Leak Detector",
+      "desc": "Alerts to propane leaks before problems occur.",
+      "tags": [
+        "safety",
+        "maintenance",
+        "living"
+      ]
+    },
+    {
+      "query": "RV winterization kit antifreeze",
+      "title": "RV Winterization Kit Antifreeze",
+      "desc": "Protects plumbing system in freezing temperatures.",
+      "tags": [
+        "maintenance",
+        "water",
+        "setup"
+      ]
+    },
+    {
+      "query": "power inverter 2000 watt",
+      "title": "Power Inverter 2000 Watt",
+      "desc": "Converts 12V battery power to 110V AC.",
+      "tags": [
+        "power",
+        "electrical",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV bathroom ventilation fan",
+      "title": "RV Bathroom Ventilation Fan",
+      "desc": "Removes moisture and odors from bathroom.",
+      "tags": [
+        "living",
+        "full-time",
+        "maintenance"
+      ]
+    },
+    {
+      "query": "rubber RV roof coating",
+      "title": "Rubber RV Roof Coating",
+      "desc": "Protects and seals RV roof surface.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "RV interior door lock",
+      "title": "RV Interior Door Lock",
+      "desc": "Privacy lock for interior RV doors.",
+      "tags": [
+        "living",
+        "safety",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV outdoor shower enclosure",
+      "title": "RV Outdoor Shower Enclosure",
+      "desc": "Privacy screen for outdoor RV shower.",
+      "tags": [
+        "camping",
+        "water",
+        "living"
+      ]
+    },
+    {
+      "query": "tire repair plug kit RV",
+      "title": "Tire Repair Plug Kit RV",
+      "desc": "Temporarily repairs punctured RV tires.",
+      "tags": [
+        "tire",
+        "repair",
+        "vehicle"
+      ]
+    },
+    {
+      "query": "RV brake pad replacement set",
+      "title": "RV Brake Pad Replacement Set",
+      "desc": "Replacement pads for RV braking system.",
+      "tags": [
+        "maintenance",
+        "vehicle",
+        "repair"
+      ]
+    },
+    {
+      "query": "camping lantern rechargeable LED",
+      "title": "Camping Lantern Rechargeable LED",
+      "desc": "Reusable lighting for campsites and RV.",
+      "tags": [
+        "camping",
+        "power",
+        "living"
+      ]
+    },
+    {
+      "query": "RV roof membrane patch kit",
+      "title": "RV Roof Membrane Patch Kit",
+      "desc": "Emergency leak repair materials for roofs.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "water storage container RV",
+      "title": "Water Storage Container RV",
+      "desc": "Portable tank for carrying extra fresh water.",
+      "tags": [
+        "water",
+        "boondocking",
+        "living"
+      ]
+    },
+    {
+      "query": "RV vinyl floor cleaner",
+      "title": "RV Vinyl Floor Cleaner",
+      "desc": "Cleans and protects RV interior flooring.",
+      "tags": [
+        "living",
+        "maintenance",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV exterior aluminum polish",
+      "title": "RV Exterior Aluminum Polish",
+      "desc": "Restores shine to RV aluminum exterior.",
+      "tags": [
+        "maintenance",
+        "living",
+        "best"
+      ]
+    },
+    {
+      "query": "power strip surge protector RV",
+      "title": "Power Strip Surge Protector RV",
+      "desc": "Multiple outlets with surge protection.",
+      "tags": [
+        "electrical",
+        "power",
+        "safety"
+      ]
+    },
+    {
+      "query": "RV holding tank wand cleaner",
+      "title": "RV Holding Tank Wand Cleaner",
+      "desc": "Tool for rinsing interior holding tanks.",
+      "tags": [
+        "tank",
+        "maintenance",
+        "living"
+      ]
+    },
+    {
+      "query": "RV window caulk replacement",
+      "title": "RV Window Caulk Replacement",
+      "desc": "Weatherproof sealant for window frames.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "camping table folding portable",
+      "title": "Camping Table Folding Portable",
+      "desc": "Lightweight eating and work surface.",
+      "tags": [
+        "camping",
+        "living",
+        "best"
+      ]
+    },
+    {
+      "query": "RV generator fuel stabilizer",
+      "title": "RV Generator Fuel Stabilizer",
+      "desc": "Preserves generator fuel during storage.",
+      "tags": [
+        "generator",
+        "maintenance",
+        "fuel"
+      ]
+    },
+    {
+      "query": "12V cigarette lighter adapter",
+      "title": "12V Cigarette Lighter Adapter",
+      "desc": "Powers devices from RV 12V outlet.",
+      "tags": [
+        "electrical",
+        "power",
+        "living"
+      ]
+    },
+    {
+      "query": "RV interior cabinet hinges",
+      "title": "RV Interior Cabinet Hinges",
+      "desc": "Replacement hinges for RV cabinetry.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "water test kit RV camping",
+      "title": "Water Test Kit RV Camping",
+      "desc": "Tests water quality at hookups.",
+      "tags": [
+        "water",
+        "safety",
+        "hookup"
+      ]
+    },
+    {
+      "query": "RV transmission fluid dipstick",
+      "title": "RV Transmission Fluid Dipstick",
+      "desc": "Checks transmission fluid level.",
+      "tags": [
+        "maintenance",
+        "vehicle",
+        "repair"
+      ]
+    },
+    {
+      "query": "camping sleeping pad inflatable",
+      "title": "Camping Sleeping Pad Inflatable",
+      "desc": "Cushioned bed insulation for campgrounds.",
+      "tags": [
+        "camping",
+        "living",
+        "best"
+      ]
+    },
+    {
+      "query": "RV exterior door lock",
+      "title": "RV Exterior Door Lock",
+      "desc": "Secures RV entry door from outside.",
+      "tags": [
+        "safety",
+        "living",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV kitchen faucet replacement",
+      "title": "RV Kitchen Faucet Replacement",
+      "desc": "Upgrades or repairs kitchen water faucet.",
+      "tags": [
+        "water",
+        "living",
+        "repair"
+      ]
+    },
+    {
+      "query": "RV gray water filter system",
+      "title": "RV Gray Water Filter System",
+      "desc": "Filters gray water for reuse.",
+      "tags": [
+        "water",
+        "living",
+        "maintenance"
+      ]
+    },
+    {
+      "query": "brake hose clamp RV trailer",
+      "title": "Brake Hose Clamp RV Trailer",
+      "desc": "Secures brake lines on trailers.",
+      "tags": [
+        "trailer",
+        "maintenance",
+        "safety"
+      ]
+    },
+    {
+      "query": "RV interior wall paneling",
+      "title": "RV Interior Wall Paneling",
+      "desc": "Replacement panels for RV walls.",
+      "tags": [
+        "living",
+        "repair",
+        "full-time"
+      ]
+    },
+    {
+      "query": "camping water filter pitcher",
+      "title": "Camping Water Filter Pitcher",
+      "desc": "Portable filtration for drinking water.",
+      "tags": [
+        "water",
+        "camping",
+        "boondocking"
+      ]
+    },
+    {
+      "query": "RV roof vent seal kit",
+      "title": "RV Roof Vent Seal Kit",
+      "desc": "Prevents leaks around roof vents.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "RV battery box enclosure",
+      "title": "RV Battery Box Enclosure",
+      "desc": "Protective housing for auxiliary batteries.",
+      "tags": [
+        "battery",
+        "safety",
+        "electrical"
+      ]
+    },
+    {
+      "query": "camping chair reclining portable",
+      "title": "Camping Chair Reclining Portable",
+      "desc": "Comfortable seating for campsite relaxation.",
+      "tags": [
+        "camping",
+        "living",
+        "best"
+      ]
+    },
+    {
+      "query": "RV propane tank regulator",
+      "title": "RV Propane Tank Regulator",
+      "desc": "Controls flow from propane tank.",
+      "tags": [
+        "safety",
+        "maintenance",
+        "living"
+      ]
+    },
+    {
+      "query": "RV window blind replacement",
+      "title": "RV Window Blind Replacement",
+      "desc": "New blinds for RV windows.",
+      "tags": [
+        "living",
+        "repair",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV floor mat protective",
+      "title": "RV Floor Mat Protective",
+      "desc": "Protects RV flooring from dirt and wear.",
+      "tags": [
+        "living",
+        "maintenance",
+        "full-time"
+      ]
+    },
+    {
+      "query": "RV power cable 30 amp",
+      "title": "RV Power Cable 30 Amp",
+      "desc": "Electrical connection for campground hookup.",
+      "tags": [
+        "hookup",
+        "electrical",
+        "power"
+      ]
+    },
+    {
+      "query": "RV coolant antifreeze concentrate",
+      "title": "RV Coolant Antifreeze Concentrate",
+      "desc": "Engine coolant for temperature regulation.",
+      "tags": [
+        "maintenance",
+        "vehicle",
+        "repair"
+      ]
+    },
+    {
+      "query": "camping stove butane portable",
+      "title": "Camping Stove Butane Portable",
+      "desc": "Lightweight cooking stove for campsite.",
+      "tags": [
+        "camping",
+        "living",
+        "boondocking"
+      ]
+    },
+    {
+      "query": "RV exterior window trim",
+      "title": "RV Exterior Window Trim",
+      "desc": "Trim pieces for RV window frames.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "RV battery terminal cleaner",
+      "title": "RV Battery Terminal Cleaner",
+      "desc": "Removes corrosion from battery connections.",
+      "tags": [
+        "battery",
+        "maintenance",
+        "electrical"
+      ]
+    },
+    {
+      "query": "camping lantern battery powered",
+      "title": "Camping Lantern Battery Powered",
+      "desc": "Portable lighting for campsite areas.",
+      "tags": [
+        "camping",
+        "power",
+        "living"
+      ]
+    },
+    {
+      "query": "RV transmission cooler lines",
+      "title": "RV Transmission Cooler Lines",
+      "desc": "Hoses for transmission fluid cooling.",
+      "tags": [
+        "maintenance",
+        "vehicle",
+        "repair"
+      ]
+    },
+    {
+      "query": "RV exterior caulking gun",
+      "title": "RV Exterior Caulking Gun",
+      "desc": "Tool for applying sealants and caulk.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "water pump inlet strainer",
+      "title": "Water Pump Inlet Strainer",
+      "desc": "Filters debris from incoming water.",
+      "tags": [
+        "water",
+        "maintenance",
+        "living"
+      ]
+    },
+    {
+      "query": "RV interior door handle",
+      "title": "RV Interior Door Handle",
+      "desc": "Replacement handle for interior doors.",
+      "tags": [
+        "living",
+        "repair",
+        "full-time"
+      ]
+    },
+    {
+      "query": "camping cooler ice pack",
+      "title": "Camping Cooler Ice Pack",
+      "desc": "Reusable gel packs for food storage.",
+      "tags": [
+        "camping",
+        "living",
+        "best"
+      ]
+    },
+    {
+      "query": "RV roof flashing sealant",
+      "title": "RV Roof Flashing Sealant",
+      "desc": "Waterproofs roof penetrations and seams.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "RV battery cable gauge",
+      "title": "RV Battery Cable Gauge",
+      "desc": "Electrical wire for battery connections.",
+      "tags": [
+        "battery",
+        "electrical",
+        "power"
+      ]
+    },
+    {
+      "query": "camping cooker stove fuel",
+      "title": "Camping Cooker Stove Fuel",
+      "desc": "Fuel canisters for portable camp stoves.",
+      "tags": [
+        "camping",
+        "living",
+        "boondocking"
+      ]
+    },
+    {
+      "query": "RV interior light fixture",
+      "title": "RV Interior Light Fixture",
+      "desc": "Replacement interior lighting assembly.",
+      "tags": [
+        "living",
+        "repair",
+        "power"
+      ]
+    },
+    {
+      "query": "RV exterior panel trim strip",
+      "title": "RV Exterior Panel Trim Strip",
+      "desc": "Trim pieces for RV exterior panel edges.",
+      "tags": [
+        "maintenance",
+        "repair",
+        "living"
+      ]
+    },
+    {
+      "query": "RV battery monitor digital",
+      "title": "RV Battery Monitor Digital",
+      "desc": "Displays battery voltage and usage.",
+      "tags": [
+        "battery",
+        "power",
+        "electrical"
+      ]
+    },
+    {
+      "query": "camping tent stakes aluminum",
+      "title": "Camping Tent Stakes Aluminum",
+      "desc": "Lightweight stakes for securing tents.",
+      "tags": [
+        "camping",
+        "living",
+        "best"
+      ]
+    }
+  ]
+}
