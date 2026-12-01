@@ -86,7 +86,7 @@ Scan quality varies between services. Check whether a service can produce clear 
 
 My recommendation: before you commit, ask the service to send you a sample scan. Every reputable service will do this. If they won't, move on.
 
-## A Few Things I Got Wrong At First
+## Common First-Time Mistakes
 
 I assumed the cheapest service would have the worst reliability. That's not consistently true. I also assumed that larger companies would have better forwarding times. Also not true. What I've found actually correlates with reliability: services that have a physical team handling mail at one or two dedicated locations tend to outperform services that use a distributed network of third-party mail centers. Less handoff, fewer lost pieces. Escapees and St. Brendan's Isle both operate their own facilities. Some other services broker out to local notary/mail shop chains, which introduces variability.
 

@@ -48,7 +48,7 @@ I'm not going to list 20 options and pretend that helps. Here are the trailers t
 
 For travel trailers specifically, the **Lance 2465** deserves attention. Lance builds with aluminum framing throughout, which eliminates the rot-prone wood frame issues that kill so many trailers used heavily over years. It's lighter than most in its class, which matters for fuel costs over time. Expect to pay $45,000 to $55,000.
 
-The **Airstream Classic 33FB** is expensive, around $115,000 to $125,000, but it's a different category of construction. Riveted aluminum shell, no wood in the exterior walls, and a dealer network that's existed since the 1930s. I've met full-timers doing their eighth year in an Airstream. I've never met anyone doing their eighth year in a budget brand trailer.
+The **Airstream Classic 33FB** is expensive, around $115,000 to $125,000, but it's a different category of construction. Riveted aluminum shell, no wood in the exterior walls, and a dealer network that's existed since the 1930s. Airstreams also tend to hold resale value better than budget brands, so check recent used listings for models of different ages. If an eight-year-old unit still sells for a large share of its original price, that tells you how the build holds up under years of heavy use.
 
 Budget-conscious full-timers often land on the **Forest River Flagstaff Micro Lite** or **Coachmen Apex** for their first trailer. They're fine starters. Know upfront that the furniture and fixtures are flimsy compared to higher-end builds. Budget extra for upgrades like a better mattress and interior organization solutions right away.
 
@@ -115,6 +115,6 @@ People new to this lifestyle routinely underestimate ongoing costs by 40 to 60 p
 
 That's $1,460 to $3,230 per month in operating costs before food, health insurance, or any personal spending. It's real. Anyone telling you full-time RV life is dramatically cheaper than renting an apartment is working from best-case math or living in a way most people wouldn't sustain.
 
-The best travel trailer for full-time living is the one that fits your actual tow vehicle, your real budget, and the climate zones you're planning to travel through. Not the one that photographs well at the RV show. Spend real time in the floor plan before you buy. Ask dealers about parts availability for that specific model. Join a full-timer forum and search for that exact trailer's known problems before you sign anything. Six years of doing this have convinced me that the research you do before the purchase determines 80 percent of your experience after it.
+The best travel trailer for full-time living is the one that fits your actual tow vehicle, your real budget, and the climate zones you're planning to travel through. Not the one that photographs well at the RV show. Spend real time in the floor plan before you buy. Ask dealers about parts availability for that specific model. Join a full-timer forum and search for that exact trailer's known problems before you sign anything. Research done before the purchase does more to shape your experience afterward than any upgrade you make later, because a bad floor plan, a weak build, or an undersized tow vehicle is expensive to fix once you own it.
 
 *Photo: [Erik Mclean](https://www.pexels.com/@introspectivedsgn) via Pexels*

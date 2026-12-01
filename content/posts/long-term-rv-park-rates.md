@@ -39,7 +39,7 @@ What changes with long-term rates is what's included. A nightly or weekly rate a
 
 ## The Real Range of Monthly RV Park Rates Across the Country
 
-I've stayed in parks from coastal Maine to the California desert. The range is genuinely wide, and here's an honest picture based on real experience, not brochure prices.
+Monthly rates vary widely from coastal Maine to the California desert, so treat the ranges below as ballpark figures and not as quotes. Call parks directly and ask for the current monthly rate, since brochure and website prices often leave out the discounts and utility charges that change the real cost.
 
 **Budget end ($300 to $550/month):** Usually older parks in rural or inland areas, sometimes with dated amenities. Gravel pads, basic bathhouses, maybe a laundry room with two machines. Sites are often full of long-timers with permanent-looking setups. These parks can be fantastic for the price if you're not picky about aesthetics or WiFi speeds.
 
@@ -95,13 +95,13 @@ A [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentpor
 
 Many people sign seasonal leases only to regret the decision within a month because they skipped crucial research. A few things that can make or break a long-term stay:
 
-**Electric infrastructure.** Ask how old the electrical pedestals are and whether the park has had power issues. Older parks sometimes have outdated wiring that causes surges and voltage problems. A quality [surge protector](https://www.amazon.com/s?k=rv+surge+protector+50+amp&tag=contentportfo-20) is non-negotiable for long-term stays. I use a Progressive Industries unit and have seen it save rigs from genuinely dangerous voltage drops. *(Affiliate link, commission may apply.)*
+**Electric infrastructure.** Ask how old the electrical pedestals are and whether the park has had power issues. Older parks sometimes have outdated wiring that causes surges and voltage problems. A quality [surge protector](https://www.amazon.com/s?k=rv+surge+protector+50+amp&tag=contentportfo-20) is non-negotiable for long-term stays. Look for one that also cuts power when voltage drops too low or runs too high, since low voltage can damage air conditioners and other motors. Check the pedestal with the protector's display before you plug in the rig, and ask for a different site if the readings look off. *(Affiliate link, commission may apply.)*
 
 **Water quality.** Long-term water quality matters more than people think. Some parks pull from municipal water that's heavily chlorinated, others have well water with mineral issues. Pick up a [water filtration system](https://www.amazon.com/s?k=rv+inline+water+filter&tag=contentportfo-20) rated for RV use before committing to months at any park. *(Affiliate link.)*
 
 **Mail and residency.** Can you receive mail at the park? Some allow it, others explicitly forbid it. If you're establishing residency in a new state, you need a workable mail solution.
 
-**Lot leveling.** Ask which direction your assigned site slopes. I can't count how many nights I've slept at a slight tilt because I didn't check before unhitching. Bring a set of [leveling blocks](https://www.amazon.com/s?k=rv+leveling+blocks&tag=contentportfo-20) and don't assume the pad is level just because it's concrete. *(Affiliate link.)*
+**Lot leveling.** Ask which direction your assigned site slopes. Check before unhitching, because a slight tilt gets tiresome fast over a month-long stay and can leave a fridge running unevenly. Bring a set of [leveling blocks](https://www.amazon.com/s?k=rv+leveling+blocks&tag=contentportfo-20) and don't assume the pad is level just because it's concrete. *(Affiliate link.)*
 
 **Quiet hours and pet policies.** If you have dogs, confirm size and breed limits upfront. Many parks have breed restrictions and some cap pets at two. Find this out before you're in a lease.
 

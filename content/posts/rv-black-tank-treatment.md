@@ -98,7 +98,7 @@ Where I'd push back on conventional wisdom: the obsessive focus on tissue type m
 
 ---
 
-## A few things I wish someone had told me in year one
+## A few things worth knowing in year one
 
 ## Sources
 

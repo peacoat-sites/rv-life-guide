@@ -25,7 +25,7 @@ author_title: "Trip Planning"
 author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-My water heater stopped working outside Moab in late October, and I'll be honest: I panicked a little. Not because cold showers are the end of the world, but because I'd been on the road for three years at that point and genuinely had no idea what I was looking at when I opened that exterior access panel. With enough experience, most RV water heater problems become straightforward to diagnose. The gap is just experience and a willingness to actually understand the system instead of immediately calling a mobile tech.
+A water heater that quits on a cold October night can feel like a big problem, especially the first time you open the exterior access panel and aren't sure what you're looking at. With a little knowledge, most RV water heater problems are straightforward to diagnose. The gap is just familiarity with the system and a willingness to understand it instead of immediately calling a mobile tech.
 
 Most people assume water heater issues are complicated. They're usually not. Most failures come down to four or five causes, and most can be fixed for under $30.
 
@@ -49,9 +49,9 @@ Both types typically run on propane, electricity (120V element), or both (called
 
 This is one of the most common issues fulltimers report. The heater clicks, tries to ignite, then locks out. Or it doesn't even try.
 
-First thing: check your propane supply. I know that sounds insulting, but I have personally done this. It is easy to spend 20 minutes staring at the water heater before thinking to check the tank gauge. Just verify. Then go turn on a propane burner on your stove and make sure you've got decent flow.
+First thing: check your propane supply. That sounds obvious, but it is easy to spend 20 minutes staring at the water heater before anyone thinks to check the tank gauge. Just verify. Then turn on a propane burner on your stove and make sure you've got decent flow.
 
-If you have gas but no ignition, here's the sequence I follow:
+If you have gas but no ignition, work through this sequence:
 
 **Check the electrode and igniter.** Open the exterior access panel and look at the burner assembly. The electrode tip should be about 1/8" to 3/16" away from the burner. If it's cracked, coated in carbon, or positioned wrong, it won't spark reliably. You can clean light carbon buildup with fine steel wool and reset the gap. Replacement electrodes run around $15-25 depending on the model.
 

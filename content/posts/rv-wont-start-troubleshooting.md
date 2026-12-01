@@ -24,20 +24,20 @@ faqs:
   - q: "How do I know if it's the starter motor or the battery?"
     a: "Get a proper load test on the battery first, not just a voltage reading. If the battery passes a load test (it holds above 9.6V under load), and you're still getting a single click or no crank, the starter is the likely culprit. A starter that spins freely but won't engage the flywheel has a bad bendix. A starter that doesn't move at all could be a dead motor or a seized engine (try rotating the crankshaft manually to rule out hydraulic lock first)."
   - q: "Is it worth calling a mobile RV tech or should I just tow it?"
-    a: "Call the mobile tech first, always. Towing a Class A or large fifth wheel can easily run $400 to $900 depending on distance, and many no-start problems are diagnosed and fixed on-site in under two hours. I don't have a clean industry number on this, but in my experience talking to other full-timers, the majority of no-starts that get towed to dealers could have been handled roadside. Use the iRV2 forums or the FMCA to find reputable mobile techs in your area."
+    a: "Call the mobile tech first, in most cases. Towing a Class A or large fifth wheel can easily run $400 to $900 depending on distance, and many no-start problems can be diagnosed and fixed on-site in under two hours. Before you agree to a tow, ask the tech whether the symptoms you describe (clicking, no crank, cranks but no fire) can be handled roadside. Use the iRV2 forums or the FMCA to find reputable mobile techs in your area."
 ---
 
-Three years ago, I pulled into a Walmart parking lot in Flagstaff at 11 PM after a long push from Albuquerque, turned the key, and got nothing. Not even a click. My partner was already half-asleep in the back, the temperature was dropping toward 38°F, and I had maybe 20 minutes before this became a genuinely uncomfortable situation. I'd been living in rigs long enough to know not to panic, but I'll admit my first instinct was completely wrong. I went straight for the house batteries. It wasn't the house batteries.
+Picture this: you pull into a Walmart parking lot at 11 PM after a long drive, turn the key, and get nothing. Not even a click. It is dark, the temperature is dropping toward 38°F, and everyone aboard wants to go to bed. The instinct is to go straight for the house batteries. That is usually the wrong place to start, because the house batteries rarely have anything to do with the engine starting. Stay calm and work through the problem in order, starting with the chassis battery.
 
 What most people don't realize is that an RV that won't start is almost never one single mystery. It's usually one of about six things, and four of those six you can diagnose yourself in under 15 minutes with basic tools. The frustrating part is that a lot of the advice online assumes you know nothing, so it's vague and useless, or it assumes you're a mechanic, so it skips the steps you actually need. Let me try to thread that needle.
 
 ## Start Here: The Chassis Battery Is Not the Same as Your House Battery
 
-This is the one that gets people. Including me, that night in Flagstaff.
+This is the one that gets people, especially when it is late and the interior lights still work.
 
 Your RV has at least two separate battery systems. The chassis battery (sometimes called the starting battery) powers the engine, dash, and ignition. The house batteries power everything in the living area: lights, refrigerator, water pump, slides. They are electrically isolated from each other when the engine is off. So your lights and TV working perfectly tells you absolutely nothing about whether your chassis battery has juice.
 
-When I finally stopped assuming and grabbed my multimeter, the chassis battery read 9.4 volts. Dead. The house batteries were fine at 12.7V. The converter had been charging the house bank all week while the chassis battery quietly sulfated itself.
+Grab a multimeter and test both banks instead of assuming. For example, a dead chassis battery might read 9.4 volts while the house batteries sit fine at 12.7V. That happens when the converter keeps the house bank charged all week while the chassis battery sits unused and slowly sulfates.
 
 A fully charged 12V chassis battery should read between 12.6 and 12.8 volts at rest. Below 12.2V, it's struggling. Below 11.8V, you probably won't start. If you're getting a single click or rapid clicking when you turn the key, that's almost always a battery that can't deliver enough amperage to crank the engine, even if the voltage looks passable on a meter. Voltage and cold cranking amps are different things.
 
@@ -61,17 +61,17 @@ Gas rigs are simpler here. If you've been sitting for a while (more than four or
 
 **Air in the fuel lines.** If you've run your tank nearly dry, you may have sucked air into the fuel system. Many diesel coaches require you to manually prime the fuel pump before cranking. There's usually a primer button or a hand pump on the fuel filter housing. Some Cummins-equipped coaches will prime automatically if you cycle the key to "on" several times without cranking, letting the lift pump run each time. Consult your chassis manual for the exact procedure here because it varies by engine.
 
-**Gelled diesel.** In temperatures below about 15°F (-9°C), standard diesel (even #2) can gel and clog your filter. If you're anywhere cold and you didn't use a winter blend or add anti-gel, this is your culprit. The fix is either warming the filter housing with a heat gun or waiting for temps to rise and adding a product like Howes Diesel Treat or Power Service Diesel 911 to the tank. I keep Power Service in my bay from October through March without exception.
+**Gelled diesel.** In temperatures below about 15°F (-9°C), standard diesel (even #2) can gel and clog your filter. If you're anywhere cold and you didn't use a winter blend or add anti-gel, this is your culprit. The fix is either warming the filter housing with a heat gun or waiting for temps to rise and adding a product like Howes Diesel Treat or Power Service Diesel 911 to the tank. Better yet, add anti-gel before the cold arrives and keep it in your bay from October through March.
 
-**Diesel exhaust fluid (DEF) issues.** This one surprised me the first time. Post-2010 diesels with SCR systems will enter a derated or no-start mode if the DEF system throws a fault. Check your DEF level and check for any warning lights related to the emissions system before assuming you have a mechanical problem.
+**Diesel exhaust fluid (DEF) issues.** This one catches many owners off guard. Post-2010 diesels with SCR systems will enter a derated or no-start mode if the DEF system throws a fault. Check your DEF level and check for any warning lights related to the emissions system before assuming you have a mechanical problem.
 
 ## When You're Getting an Error Code, Not a Dead Engine
 
 Modern coach and chassis systems can throw a code that prevents starting even when everything mechanical is fine. If your dash is lighting up like a pinball machine, don't crank repeatedly hoping it clears. Repeated failed start attempts on a diesel can flood the cylinders or cause hard start damage.
 
-A basic OBD-II scanner works for the chassis engine (under the driver's seat or dash, same port as any vehicle). For coach-specific systems (Aqua-Hot, leveling jacks, slideouts), you may need a dealer tool or a brand-specific scanner. The Innova 3160RS runs about $129 and handles most gas and diesel chassis codes. It's what I carry.
+A basic OBD-II scanner works for the chassis engine (under the driver's seat or dash, same port as any vehicle). For coach-specific systems (Aqua-Hot, leveling jacks, slideouts), you may need a dealer tool or a brand-specific scanner. The Innova 3160RS runs about $129 and handles most gas and diesel chassis codes, which makes it a reasonable option to keep onboard.
 
-One code that fools people: a low coolant sensor fault on some Freightliner chassis will prevent engine start as a protection measure, even if coolant is visually fine. The sensor itself can fail without actual coolant loss. Scenario: I had this exact thing happen to me outside Moab in 2022. The coolant reservoir was full, but the float sensor had corroded. Action taken: bypassed the sensor temporarily and confirmed coolant levels visually, then replaced the $23 sensor at the next stop in Grand Junction. Result: no recurrence and engine started immediately after bypass.
+One code that fools people: a low coolant sensor fault on some Freightliner chassis will prevent engine start as a protection measure, even if coolant is visually fine. The sensor itself can fail without actual coolant loss. For example, say the coolant reservoir is full but the float sensor has corroded. Confirm the coolant level visually, check the sensor and its connector for corrosion, and have the sensor replaced at the next stop. Check your chassis manual or a Freightliner service center before bypassing any protection sensor, since the correct procedure varies by model.
 
 ## Diagnosing by Symptom
 
@@ -88,7 +88,7 @@ This is where a table actually helps, because the symptom tells you a lot.
 | Code on dash, won't crank | ECU fault, emissions lockout, low coolant sensor | Sometimes | $0 to $800+ |
 | Works fine intermittently | Loose ground wire, failing ignition switch | Yes (if you find it) | $10 to $180 |
 
-Figures are estimates as of July 2026 based on my experience and conversations with RV mobile technicians. Parts prices vary regionally.
+Figures are estimates as of July 2026 and are meant as rough guides. Parts and labor prices vary regionally, so get a quote from a local mobile technician.
 
 The intermittent no-start is the most annoying category because it's so hard to reproduce. Loose grounds are criminally underdiagnosed. Clean, tight ground connections at the battery, the chassis, and the engine block are worth checking even when everything seems fine.
 

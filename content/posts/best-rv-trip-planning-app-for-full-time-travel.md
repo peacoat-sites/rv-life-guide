@@ -79,13 +79,6 @@ One more thing. Your phone dies, your tablet crashes, things happen. I keep a pr
 
 ## What About Passport America, Good Sam, and the Rest of the Discount Club Apps?
 
-## Sources
-
-- [AS Photography](https://www.pexels.com/@asphotography)
-- skews toward smaller rigs
-- it's a solid companion to Campendium
-- and you'll wonder if they're worth the subscription
-
 
 These aren't really trip planning apps, but they belong in this conversation because they'll come up in your research and you'll wonder if they're worth the subscription.
 

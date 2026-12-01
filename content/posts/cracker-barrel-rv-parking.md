@@ -49,7 +49,7 @@ Park away from the restaurant entrance. This matters more than anything else on 
 
 Buy something. Dinner, breakfast, or both. This isn't a toll, but it's the right move. Cracker Barrel feeds you reasonably well for the money, the coffee is solid at 6 AM, and you're maintaining an unwritten social contract that keeps this option available for the next person. Managers remember the rigs that didn't buy a cup of coffee and left trash in the lot.
 
-Don't run your generator past 10 PM. This is common sense everywhere, but especially here because you're in a commercial parking lot with families coming and going. If you need power, sort it before dark. A decent lithium battery setup handles one night easily without any generator time. (My current setup runs on a 200Ah Battle Born bank that I monitor with a Victron BMV-712, and I haven't needed to run the generator overnight in over two years.)
+Don't run your generator past 10 PM. This is common sense everywhere, but especially here because you're in a commercial parking lot with families coming and going. If you need power, sort it before dark. A decent lithium battery setup handles one night easily without any generator time. To check yours, add up the overnight loads (furnace fan, fridge, lights, phone charging, CPAP) and compare that to your usable battery capacity. A battery monitor that tracks amp-hours, such as a Victron BMV-712, shows you the real numbers so you know before bed whether you'll make it to morning.
 
 Leave before 8 AM. The morning breakfast rush at Cracker Barrel is real and they need that parking. Clearing out by 7:30 keeps you invisible and welcome.
 
@@ -78,7 +78,7 @@ And the bathroom situation: you're welcome to use the restaurant restrooms, but 
 
 Here's my take, and some people will disagree: rural and small-city Cracker Barrels beat highway-interchange locations almost every time. The lots are bigger, the managers tend to be more laid-back, and the noise is lower. Locations directly off I-95 in the mid-Atlantic corridor or I-4 in Florida can be chaotic and crowded, especially during peak travel season.
 
-The best Cracker Barrel overnight I've done was somewhere in rural Tennessee on US-70, lot the size of a small campground, manager waved me to a back corner, and I didn't hear another car door until 6 AM. The worst was a Florida interchange location where someone ran their diesel pusher's engine for two hours at midnight and the manager the next morning looked at our cluster of five rigs like he'd never agreed to any of this.
+A great Cracker Barrel overnight usually looks like this: a rural spot with a lot the size of a small campground, a manager who waves you to a back corner, and no car doors until 6 AM. A bad one usually looks like a busy interchange location where one rig runs its diesel engine for two hours at midnight and the manager looks at a cluster of five rigs the next morning like he never agreed to any of this. Before you settle in, check for the warning signs: a tight lot, no other RVs, and heavy truck traffic. Then keep your own engine and generator quiet so you don't become the reason a manager says no.
 
 Apps like iOverlander and Campendium have user-reported Cracker Barrel reviews. Not all of them are current, but a location with 20 positive reviews from the past year is almost always safe to assume is still welcoming. One negative review from six months ago shouldn't disqualify a spot, but two or three is a pattern.
 
@@ -88,7 +88,7 @@ Apps like iOverlander and Campendium have user-reported Cracker Barrel reviews. 
 
 - [Capitol Reef RV Park Glamping A-frames](https://www.pexels.com/@capitol-reef-rv-park-glamping-a-frames-1266940476)
 
-Cracker Barrel is part of a broader category of free overnight stops that includes Walmart, Cabela's, Flying J, and casino lots. Of those, Cracker Barrel is my consistent second choice after a good casino lot (casinos are quieter than you'd think and often have better surfaces). Walmart has gotten significantly more restrictive in the past few years, with maybe 40-50% of locations posting no-overnight signs as of 2026. Cracker Barrel has held steadier, but the trend isn't moving in a great direction for any of these.
+Cracker Barrel is part of a broader category of free overnight stops that includes Walmart, Cabela's, Flying J, and casino lots. A good casino lot is often the best of the group, since casino lots tend to be quieter than you'd expect and often have better surfaces. Walmart has become significantly more restrictive in recent years, with maybe 40-50% of locations posting no-overnight signs as of 2026. Cracker Barrel has held steadier, but the trend isn't moving in a great direction for any of these. Always call ahead or ask a manager, because local rules decide the answer, not the company name.
 
 Use it while it works. Be the kind of guest that keeps it working.
 

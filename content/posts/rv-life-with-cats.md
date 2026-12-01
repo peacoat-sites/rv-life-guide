@@ -75,7 +75,7 @@ This is where most new cat-owning RVers get it wrong at first, me included. I sp
 
 A thin [Iris USA enclosed litter box](https://www.amazon.com/s?k=Iris+enclosed+litter+box&tag=contentportfo-20) fits under most dinette bench seats. Odor control matters even more in 350 square feet than it does in a 2,000-square-foot house. That's not an opinion, that's math.
 
-## Moving Days: What the Data Says, and What I've Learned
+## Moving Days: What the Data Says, and What Owners Learn
 
 Transit stress is the thing new RV cat owners worry about most, and they're right to. The Cornell Feline Health Center's research on feline stress indicators shows that car travel is one of the top-ranked stressors for domestic cats, measurable through salivation, vocalization, and cortisol levels. They recommend keeping transport time under four hours per session when possible, with a 30-minute break minimum if you go longer.
 

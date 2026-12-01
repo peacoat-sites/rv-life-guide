@@ -17,7 +17,7 @@ lastmod: 2026-07-07
 ---
 Most people watching the World Cup this summer booked a hotel six months ago and are now quietly panicking about the bill. That's the assumption, anyway. The reality in June 2026 is stranger and more interesting: hotel occupancy across U.S. host cities is running *below* forecast, RV park supply has exploded, and a genuine window has opened for fans who want to actually be there without paying $400 a night for a Marriott within commuting distance of a stadium.
 
-I'll be honest, I didn't expect to be writing about soccer. But when the data started coming in about what's happening to RV park inventory and pricing near World Cup host cities right now, it was too interesting to ignore. This isn't a travel trend piece. It's a look at a real, time-sensitive set of conditions that won't exist again.
+RV park inventory and pricing near World Cup host cities are shifting fast right now, and that makes this more than a soccer story. This isn't a travel trend piece. It's a look at a real, time-sensitive set of conditions that won't exist again.
 
 ## The Supply Story Is Real, and the Timing Is Tight
 
@@ -55,7 +55,7 @@ The interpretation I keep coming back to: when people want a self-contained unit
 
 I want to be careful not to oversell this. Tripled supply doesn't mean tripled quality. Some of what's been listed on platforms like Spot2Nite for the tournament window is overflow parking at county fairgrounds, satellite lots on the outskirts of metro areas, and private land that's been temporarily permitted. That's not necessarily bad, but it's different from a KOA with full hookups, a pool, and reliable 50-amp service.
 
-If you're bringing a rig that needs 50-amp power to run the AC in a Texas summer, confirm that before you book. If you're in a Class A and need a pull-through site, don't assume. Call the park directly. The listing platforms have gotten better, but tournament-period listings sometimes have thin detail because the operators are new to the market. I've stayed in plenty of places that looked fine online and were fine, and plenty that required some creative problem-solving on arrival.
+If you're bringing a rig that needs 50-amp power to run the AC in a Texas summer, confirm that before you book. If you're in a Class A and need a pull-through site, don't assume. Call the park directly. The listing platforms have gotten better, but tournament-period listings sometimes have thin detail because the operators are new to the market. Ask three things on the call: what amperage each site actually delivers, whether the site fits your rig's length and slide-outs, and whether the surface is paved, gravel, or grass. A listing that looks fine online can still need some creative problem-solving on arrival, so get the answers before you pay a deposit.
 
 Proximity to the stadium also deserves a reality check. "Within 50 miles" is the data catchment area, which means some of these parks are a serious commute from kickoff. Houston traffic on a match day is not something you want to discover 90 minutes before the whistle. Look at the actual drive time, not the mileage, and factor in that everyone else is going to the same place.
 

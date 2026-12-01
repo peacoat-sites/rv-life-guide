@@ -16,7 +16,7 @@ faqs:
   - q: "What's a realistic total budget to start RV life, including the tow vehicle?"
     a: "For a travel trailer setup, plan for $60,000 to $100,000 total if you need to buy both a truck and a trailer new. Used, you can get into a solid setup for $35,000 to $55,000 if you're patient and do your homework. For a motorhome that's genuinely livable and mechanically sound, budget at least $60,000 to $80,000 used for a Class C, more for a Class A. The rigs you see advertised for $15,000 usually need another $15,000 in repairs before they're road-worthy."
   - q: "Do motorhomes or travel trailers handle bad weather better?"
-    a: "Motorhomes generally have better insulation and more robust HVAC systems, especially in the four-season Class A and C models. But a well-built trailer with Arctic package insulation can handle cold temperatures surprisingly well. The bigger weather issue with trailers is wind: a parked trailer with slides out has a significant surface area that catches gusts differently than a motorhome sitting on its jacks. I've sat through 50 mph wind gusts in a trailer and it's an uncomfortable night."
+    a: "Motorhomes generally have better insulation and more robust HVAC systems, especially in the four-season Class A and C models. But a well-built trailer with Arctic package insulation can handle cold temperatures surprisingly well. The bigger weather issue with trailers is wind: a parked trailer with slides out has a significant surface area that catches gusts differently than a motorhome sitting on its jacks. Strong gusts around 50 mph make for an uncomfortable night in a trailer, so check the forecast, pull in your slides and awning when high wind is predicted, and point the nose into the wind if the site allows."
   - q: "Is it cheaper to insure a motorhome or a travel trailer?"
     a: "Per unit, travel trailers are cheaper to insure because they have no engine and no collision risk while parked. But remember, you also need to insure your tow vehicle. Full-timer insurance on a motorhome, through companies like National General or Progressive's RV program, typically runs $1,200 to $2,500 per year depending on value and coverage. Trailer insurance might run $400 to $800 for the trailer alone, with your truck insurance on top. Run actual quotes before you assume one is dramatically cheaper."
 author: "Tony Reeves"
@@ -56,7 +56,7 @@ A decent entry-level travel trailer, something like a 24-foot Keystone Passport 
 
 But purchase price is just the beginning.
 
-With a motorhome, you have one engine, one transmission, and one set of chassis systems to maintain. You're also on a specialized chassis that fewer mechanics can touch. When my 2005 Coachmen broke down outside Tucson on a 109-degree day, I waited four days for a part because no local shop stocked components for a Workhorse chassis. A travel trailer doesn't have a drivetrain to fail. The worst mechanical scenario with a trailer is usually a wheel bearing or brake controller issue.
+With a motorhome, you have one engine, one transmission, and one set of chassis systems to maintain. You're also on a specialized chassis that fewer mechanics can touch. A breakdown in a remote area can mean days of waiting if no local shop stocks parts for your chassis, for example a Workhorse. Before you buy, find out which chassis the coach is built on and look up how many service shops near your usual routes can work on it. A travel trailer doesn't have a drivetrain to fail. The worst mechanical scenario with a trailer is usually a wheel bearing or brake controller issue.
 
 On the flip side, travel trailer owners need a capable tow vehicle. If you don't already own a heavy-duty truck, add $40,000 to $60,000 to your budget. And that truck has its own [maintenance costs](/rv-maintenance-costs/): transmission flushes, upgraded brakes, extra tire wear from hauling weight constantly.
 
@@ -104,7 +104,7 @@ The motorhome setup is faster and simpler once you're practiced. But you're not 
 
 ## Solar, Boondocking, and Off-Grid Capability
 
-Six years of full-timing taught me that your power system matters more than your floor plan.
+Your power system matters more than your floor plan, so decide how you will charge and monitor your batteries before you fall for a layout.
 
 Both motorhomes and travel trailers can be built out for serious off-grid use. But the platforms work differently.
 
@@ -112,7 +112,7 @@ Motorhomes, especially Class A and C units, often have chassis alternators that 
 
 Travel trailers tend to have simpler 12-volt systems and more roof space for [solar panels](https://www.amazon.com/s?k=rv+solar+panels&tag=contentportfo-20) relative to interior square footage. A well-equipped trailer with 400 to 600 watts of solar and a solid lithium battery bank can handle weeks of boondocking without drama.
 
-Get a [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentportfo-20) installed before you leave the dealership, regardless of which rig you choose. Watching your state of charge in real time changes how you use power and protects your battery investment. I use a Victron BMV-712 and check it constantly.
+Get a [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentportfo-20) installed before you leave the dealership, regardless of which rig you choose. Watching your state of charge in real time changes how you use power and protects your battery investment. Pick a shunt-based monitor, such as the Victron BMV-712, and check it daily so you notice unusual drains early.
 
 Well-equipped trailers and van conversions tend to work well for boondocking. Motorhomes can do it, but the fuel burn to reposition when the weather turns makes them less flexible.
 
@@ -128,6 +128,6 @@ What holds value better is brand reputation and mechanical simplicity. A used Ai
 
 Buying used, specifically two to three years old with one previous owner, is almost always the smarter play. Let someone else absorb the steepest depreciation curve.
 
-After six years, I'm still in a travel trailer setup, a 2021 Lance 2465 pulled by a Ram 2500. I've looked at motorhomes many times and almost pulled the trigger twice. What keeps me coming back to the trailer life is simple: I like having my truck available without dismantling camp. But I have friends doing 50,000 miles a year in Class A Tiffins who wouldn't trade for anything. The right answer lives in the details of your actual life, how often you move, whether you travel solo or with a partner, how much mechanical risk you can stomach, and how you want to spend your mornings. Figure that out first, then go find the rig that fits it.
+Both setups work well for the right person. A trailer suits you if you want your truck available without dismantling camp. A Class A suits you if you put on big mileage and want a single drive-and-park rig. The right answer lives in the details of your actual life: how often you move, whether you travel solo or with a partner, how much mechanical risk you can stomach, and how you want to spend your mornings. Figure that out first, then go find the rig that fits it.
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

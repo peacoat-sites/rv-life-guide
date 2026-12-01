@@ -18,14 +18,14 @@ faqs:
  - q: "What does pin weight mean and why does it matter?"
    a: "Pin weight is the portion of the fifth wheel's total weight that presses down on the hitch in your truck bed. It's typically 15% to 25% of the trailer's gross weight. So a fifth wheel rated at 16,000 lbs might put 3,200 lbs on your truck's payload. Your truck has a separate payload rating that accounts for passengers, cargo, AND pin weight combined. Ignoring payload while focusing only on tow rating is one of the most common and dangerous mistakes new fifth wheel buyers make."
  - q: "Which holds its resale value better?"
-   a: "Fifth wheels from name brands like Grand Design, Airstream, and Montana tend to hold value better than entry-level travel trailers, mostly because they started at a higher price point and attract more serious buyers. That said, both depreciate significantly in the first two to three years, often 20% to 35%. Airstream aluminum travel trailers are the exception and hold value remarkably well, sometimes appreciating on used markets. For everyone else, the RV market moves with fuel prices, interest rates, and pandemic-era demand swings, all of which we saw dramatically between 2020 and 2023."
+   a: "Fifth wheels from name brands like Grand Design, Airstream, and Montana tend to hold value better than entry-level travel trailers, mostly because they started at a higher price point and attract more serious buyers. That said, both depreciate significantly in the first two to three years, often 20% to 35%. Airstream aluminum travel trailers are the exception and hold value remarkably well, sometimes appreciating on used markets. For everyone else, the RV market moves with fuel prices, interest rates, and pandemic-era demand swings, all of which shifted dramatically between 2020 and 2023."
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"
 author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-You're standing on a dealer lot, coffee going cold in your hand, staring at two rigs that look roughly the same size but cost anywhere from $5,000 to $30,000 apart in price. The salesperson is throwing around words like "pin weight" and "gooseneck adapter" and you're nodding like you understand. You don't. Six years ago I was exactly there, and I picked wrong the first time. Here's what I wish someone had told me before I signed anything.
+You're standing on a dealer lot, coffee going cold in your hand, staring at two rigs that look roughly the same size but cost anywhere from $5,000 to $30,000 apart in price. The salesperson is throwing around words like "pin weight" and "gooseneck adapter" and you're nodding like you understand. You don't. Buyers who pick the wrong rig usually do it because they sign before learning these terms. Here's what to sort out before you sign anything: what your tow vehicle can actually pull, what the hitch hardware costs, and how you plan to use the rig.
 
 ## What Actually Separates These Two Rigs
 
@@ -91,7 +91,7 @@ Here's a comparison that might help you think through your situation:
 | Usable truck bed space | Full bed available | Significantly reduced |
 | Full-time livability | Good to very good | Very good to excellent |
 
-One thing this table can't show: how hitching feels after 200 repetitions. I've talked to full-timers who started with travel trailers and switched to fifth wheels just for the faster hookup, especially when you're moving every two or three days.
+One thing this table can't show: how hitching feels after 200 repetitions. Some full-timers who start with travel trailers switch to fifth wheels just for the faster hookup, especially when they're moving every two or three days. If you plan to travel often, count hookup time as a real cost, because a few extra minutes at every stop adds up over a season.
 
 ## Setup, Maintenance, and What Nobody Warns You About
 

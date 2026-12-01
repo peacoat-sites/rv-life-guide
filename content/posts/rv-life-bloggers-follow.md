@@ -37,7 +37,7 @@ The RV content space exploded around 2020 when everyone suddenly wanted to "esca
 
 The blogs worth following are the ones where the writer has clearly made the expensive mistake themselves and is telling you so you don't have to.
 
-## The Bloggers I Actually Read
+## The Bloggers Actually Worth Reading
 
 **Technomadia (Chris and Cherie)** have been at this since 2006, which in internet years makes them practically ancient. What separates them: they've done obsessive, first-person testing on mobile internet gear, RV electrical systems, and lithium battery upgrades at a depth you won't find on YouTube. Their mobile internet resource center is genuinely technical. Their write-up on actual discharge behavior in cold weather is the kind of detail that matters when you're spending $1,200 to $1,800 on a Battle Born or Renogy bank.
 

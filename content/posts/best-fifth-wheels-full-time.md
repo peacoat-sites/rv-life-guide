@@ -18,14 +18,14 @@ faqs:
  - q: "How do I handle mail and legal residency as a full-timer?"
    a: "Most full-timers establish domicile in one of three states: South Dakota, Texas, or Florida. All three are relatively straightforward for non-residents to establish residency, have no state income tax, and have vehicle registration processes that work for people without a fixed physical address. Services like America's Mailbox (South Dakota) or Escapees Mail Service provide a physical address for mail, DMV, and legal purposes. This is not optional planning. You need a legal home state before you hit the road."
  - q: "Is full-timing in a fifth wheel good for families with kids?"
-   a: "It works, but it requires intentional layout choices. Look specifically for floor plans with a bunkhouse or a rear bedroom with a door that can serve as a kids' space. Families with school-age children typically use a mix of public school enrollment for short stints, homeschool curriculum, and online programs. The kids I've met who've grown up on the road are almost universally more adaptable, curious, and independent than their peers. That doesn't make it easy, but it does make it worth considering."
+   a: "It works, but it requires intentional layout choices. Look specifically for floor plans with a bunkhouse or a rear bedroom with a door that can serve as a kids' space. Families with school-age children typically use a mix of public school enrollment for short stints, homeschool curriculum, and online programs. Before you commit, check the homeschool or enrollment rules in your legal domicile state, since they vary, and plan for quiet study space and reliable internet during school hours. Road life is not easy for kids or parents, but with the right layout and a schooling plan it is worth considering."
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"
 author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-The couple ahead of me at a Harvest Hosts winery in Oregon had been full-timing for three years in a 42-foot fifth wheel. Their rig had a washer/dryer combo, a residential refrigerator, a king-size bed, and enough storage that their teenage daughter had her own defined "zone" with a door. I was living in a 24-foot travel trailer at the time, doing laundry at coin-ops and sleeping on a mattress I could touch from both sides without moving. That conversation changed everything I thought I knew about full-time RV living. Fifth wheels, I learned that afternoon, are a different category entirely.
+Picture a full-timing family in a 42-foot fifth wheel. The rig has a washer/dryer combo, a residential refrigerator, a king-size bed, and enough storage that a teenage daughter can have her own defined zone with a door. Now compare that to a 24-foot travel trailer, where laundry means coin-ops and the mattress is pushed against a wall. That gap is why fifth wheels are a different category entirely for full-time living.
 
 If you're serious about living in an RV full-time, not just vacationing in one, fifth wheels deserve a long, honest look. They offer more livable space per foot, better stability while towing, and a lower center of gravity than most travel trailers. They're not perfect. They require a pickup truck with a fifth wheel hitch installed in the bed, which costs money and limits what you can haul. They can have serious slide-room seal issues after a few years of constant use. And they're expensive to buy and maintain. But for couples and families who plan to stay put for weeks at a time and actually want to cook real meals and work from the road, they're often the most livable option out there.
 
@@ -79,7 +79,7 @@ A loaded 40-foot fifth wheel with full tanks and gear can easily hit 18,000 to 2
 
 The hitch itself matters too. A B&W Companion or Reese Elite hitch runs $800 to $1,500 installed. Don't cheap out here. The hitch lives in your truck bed permanently, which limits cargo capacity, so factor that into your planning.
 
-Diesel vs. gas is a real debate. Diesel trucks get significantly better mileage while towing (I typically saw 10-13 MPG towing heavy versus 7-9 MPG with a comparable gas engine). Diesel maintenance is more expensive and you can't find a diesel mechanic at every small-town shop. Gas engines are simpler and cheaper to maintain, but you'll feel the fuel costs on long hauls.
+Diesel vs. gas is a real debate. Diesel trucks generally get better mileage while towing. As a rough example, a heavy tow might return 10-13 MPG with a diesel versus 7-9 MPG with a comparable gas engine, though your numbers will vary with weight, speed, and terrain. Diesel maintenance is more expensive and you can't find a diesel mechanic at every small-town shop. Gas engines are simpler and cheaper to maintain, but you'll feel the fuel costs on long hauls.
 
 ## Making a Fifth Wheel Actually Livable Full-Time: Practical Upgrades
 
@@ -91,11 +91,11 @@ Diesel vs. gas is a real debate. Diesel trucks get significantly better mileage 
 - [Lynx Leveling blocks](https://amzn.to/3example)
 - [Mo Eid](https://www.pexels.com/@mo-eid-1268975)
 
-The rig that comes off the dealer lot is a starting point, not a finished home. Every serious full-timer I know has made significant modifications in the first year. Here are the ones that matter most.
+The rig that comes off the dealer lot is a starting point, not a finished home. Most serious full-timers make significant modifications in the first year. Here are the ones that matter most.
 
 **Power management.** Shore power isn't always available, and generators are loud and expensive to run constantly. A solar and lithium battery system is the single most impactful upgrade for full-time living flexibility. A 400-watt to 800-watt solar array paired with 200 to 400 amp-hours of lithium (LiFePO4) batteries gives you several days of independent living. A [battery monitor like the Victron BMV-712](https://amzn.to/3example) (affiliate link, we may earn a commission) tells you exactly what's going in and coming out so you're never guessing.
 
-**Surge protection.** Campground power is dirty. Voltage spikes and low-voltage conditions destroy inverters, refrigerators, and air conditioner compressors. A [Progressive Industries EMS-HW50C hardwired surge protector](https://amzn.to/3example) (affiliate link) is a $300 investment that has saved full-timers from $3,000 repair bills more times than I can count.
+**Surge protection.** Campground power is dirty. Voltage spikes and low-voltage conditions destroy inverters, refrigerators, and air conditioner compressors. A [Progressive Industries EMS-HW50C hardwired surge protector](https://amzn.to/3example) (affiliate link) is a $300 investment that can prevent repair bills in the thousands. Say a power surge fries an air conditioner and a converter: a $3,000 repair would cost ten times what the protector did.
 
 **Water filtration.** City water hookups vary wildly in quality. A good inline filter removes sediment, chlorine, and other contaminants before they hit your fresh tank or plumbing. The [Camco TastePURE water filter](https://amzn.to/3example) (affiliate link) is inexpensive and widely trusted. For longer stays, a countertop reverse osmosis system makes a real difference in water quality.
 
@@ -103,6 +103,6 @@ The rig that comes off the dealer lot is a starting point, not a finished home. 
 
 **Cellular connectivity.** This is your internet, your work connection, and your entertainment. A dedicated cellular router with an external antenna, like the Pepwave MAX BR1 or the Starlink RV option, is worth more than almost any other upgrade if you work remotely.
 
-Six years and 90,000 miles have taught me that the rig is maybe 40 percent of the equation. The rest is how you handle the inevitable breakdowns, the campsite that floods at midnight, the propane that runs out in January, and the 200-mile detour you didn't plan. A well-built fifth wheel gives you the foundation. It won't make the hard days disappear, but waking up in a space that genuinely feels like home, wherever you parked it the night before, makes a real difference on the long haul.
+The rig is only part of the equation. The rest is how you handle the inevitable breakdowns, the campsite that floods at midnight, the propane that runs out in January, and the 200-mile detour you didn't plan. Build a cushion for them: keep an emergency fund, carry a basic tool and spare-parts kit, and know your roadside assistance coverage before you need it. A well-built fifth wheel gives you the foundation. It won't make the hard days disappear, but waking up in a space that genuinely feels like home, wherever you parked it the night before, makes a real difference on the long haul.
 
 *Photo: [Mo Eid](https://www.pexels.com/@mo-eid-1268975) via Pexels*

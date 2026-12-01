@@ -16,7 +16,7 @@ faqs:
  - q: "My RV has an automatic leveling system. Do I still need leveling blocks?"
    a: "Yes, sometimes. Auto-leveling works within a certain range, usually around 6 inches of total correction. If you're parked on a steep site or on soft ground, you may need blocks under certain tires to get close to level before the system can do the rest. Even with auto-leveling, rubber jack pads on soft ground are smart insurance."
  - q: "Does leveling really affect my RV fridge that much?"
-   a: "Yes, and more quickly than most people expect. Running an absorption fridge significantly off-level for even a few hours can begin to affect performance. Running it off-level for days can cause permanent damage to the cooling unit. When I've had to park on a sloped site temporarily, I either use a portable cooler for perishables or make absolutely sure the fridge is my top priority to level first."
+   a: "Yes, and more quickly than most people expect. Running an absorption fridge significantly off-level for even a few hours can begin to affect performance. Running it off-level for days can cause permanent damage to the cooling unit. If you have to park on a sloped site temporarily, use a portable cooler for perishables, or make the fridge the first thing you level."
  - q: "How much do I need to level before putting out my slide-outs?"
    a: "Most manufacturers recommend getting reasonably level before extending slides, usually within a bubble or so on a standard level. Extending slides before leveling isn't dangerous in most situations, but it puts extra strain on the slide mechanism over time and can make your final level check inaccurate because the slides shift the weight distribution. Level first, extend slides second, then do a final level verification."
 author: "Greg Hoffman"
@@ -58,7 +58,7 @@ Here's the distinction that trips up newcomers: you level side-to-side first, th
 
 **Front-to-back** is easier. On a travel trailer or fifth wheel, you adjust the tongue jack or pin box height. On a motorhome, you use the front or rear jacks, or both.
 
-Once you understand this order, everything moves faster. On a good site I can be level in under 10 minutes. On a sloped gravel site that fights me, maybe 20. It gets faster every time you do it.
+Once you understand this order, everything moves faster. Say a good site takes under 10 minutes, while a sloped gravel site that fights you takes closer to 20 (example times, not a rule). Either way, it gets faster each time you repeat the same sequence: side-to-side, then front-to-back, then verify.
 
 A decent bubble level placed on a countertop works fine for checking your work. I prefer a two-axis level you can leave sitting on the counter and glance at from outside. The [Camco RV Level](https://www.amazon.com/s?k=camco+rv+two+way+level&tag=contentportfo-20) is basic and reliable at about $10. *(This site may earn a commission on qualifying purchases.)*
 
@@ -66,7 +66,7 @@ A decent bubble level placed on a countertop works fine for checking your work. 
 
 ## How to Level a Travel Trailer or Fifth Wheel: Step by Step
 
-This is the process I walk every new towable owner through. It works whether you have a fancy remote-controlled stabilizer system or just a tongue jack and a bag of blocks.
+This process works for any new towable owner. It works whether you have a fancy remote-controlled stabilizer system or just a tongue jack and a bag of blocks.
 
 **What you'll need:**
 - Leveling blocks like [Camco Fasten leveling blocks](https://www.amazon.com/s?k=camco+rv+leveling+blocks&tag=contentportfo-20) are stackable and lock together, making them easy to position and adjust.
@@ -104,11 +104,11 @@ One thing motorhome owners often skip: front-to-back leveling matters even more 
 
 Not every campsite cooperates. Some sites slope in multiple directions, or the gravel has rutted from RVs before you, or the "level" RV pad is anything but level.
 
-Here's what I tell people when they're frustrated with a bad site:
+If a site is frustrating you, try these fixes:
 
 **Stack your blocks higher.** Most leveling block sets top out at about 4 inches of lift. If you need more, run two stacks side by side under each tire, or grab a dedicated ramp-style block like the [Tri-Lynx Lynx Levelers](https://www.amazon.com/s?k=lynx+levelers+rv&tag=contentportfo-20) that stack up quite high. *(This site may earn a commission on qualifying purchases.)*
 
-**Ask to move sites.** It's completely acceptable to ask a campground if there's a more level spot available. I do it regularly without embarrassment.
+**Ask to move sites.** It's completely acceptable to ask a campground if there's a more level spot available. Ask when you check in, before you unhitch, and you'll save yourself the work.
 
 **Use your slideouts strategically.** On a badly sloped site, sometimes extending a slide shifts your weight balance enough to help your level reading. Check after extending.
 
@@ -135,6 +135,6 @@ What you don't need: an expensive app subscription for leveling, a laser level, 
 
 ---
 
-After eight years and somewhere north of 400 campsites, leveling is muscle memory for me. The first few times it felt like a puzzle, especially on terrible sites with no hookups and a rainstorm coming in. Now it's just part of arriving. You'll get there too. Give yourself a few trips to build the habit, and don't skip the five-minute check just because you're tired and it's dark. Your fridge, your back, and your morning coffee will all thank you.
+Leveling feels like a puzzle at first, especially on a bad site with no hookups and a rainstorm coming in. With repetition it becomes part of arriving. Give yourself a few trips to build the habit, and don't skip the five-minute check just because you're tired and it's dark. Your fridge, your back, and your morning coffee will all thank you.
 
 *Photo: [Clément Proust](https://www.pexels.com/@clement-proust-363898785) via Pexels*

@@ -11,7 +11,7 @@ slug: "rv-hookup-water-electric-sewer"
 affiliate_disclosure: false
 faqs:
  - q: "Do I need to use a surge protector at every campground, even nice ones?"
-   a: "Yes. I've blown past this question a lot of times in conversation and I'll say it clearly: the campground's reputation has nothing to do with the condition of their electrical pedestals. A broken ground wire or a reverse-polarity connection is invisible to you without testing equipment. A surge protector or EMS device tests the connection before allowing power in. Use it every single time."
+   a: "Yes. A campground's reputation tells you nothing about the condition of its electrical pedestals. A broken ground wire or a reverse-polarity connection is invisible without testing equipment. A surge protector or EMS device tests the connection before allowing power in. Use it every single time."
  - q: "Can I leave my sewer hose connected the whole time I'm at a site?"
    a: "You can, but don't leave the valves open. Keep the hose connected for convenience, keep the valves closed until you're actively dumping. The one exception some people make is the gray tank on a long stay, but even then, leaving it open means the P-trap in the connection can dry out and you'll get sewer gas smell in the rig."
  - q: "My water pressure feels low even with city water hookup. What's happening?"
@@ -19,7 +19,7 @@ faqs:
  - q: "How often should I dump my black tank?"
    a: "At minimum, when it reaches two-thirds to three-quarters full. If you're on full hookups and staying more than a week, that's typically every three to five days for two people. Always do a tank flush after dumping if your rig has a built-in flush system. If it doesn't, a tank rinser wand that goes in through the toilet works reasonably well. (This site may earn a commission on qualifying purchases.)"
  - q: "Is it okay to drink the water from the campground hookup?"
-   a: "Technically the water is generally potable, but 'potable' is a low bar. Quality varies by location, the hose and fittings sitting outside all season aren't helping anything, and some campgrounds are on municipal water systems while others run wells. I run a filter on all incoming water and use a separate gravity filter for drinking and cooking water. It's a small inconvenience that eliminates a category of problems."
+   a: "Technically the water is generally potable, but 'potable' is a low bar. Quality varies by location, the hose and fittings sitting outside all season aren't helping anything, and some campgrounds are on municipal water systems while others run wells. Run a filter on all incoming water and use a separate gravity filter for drinking and cooking water. It's a small inconvenience that eliminates a category of problems."
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"
@@ -32,7 +32,7 @@ Getting your hookups right isn't complicated once you understand the logic behin
 
 ## The Right Order Actually Matters
 
-Most campground guides won't tell you this directly, but the sequence matters for both safety and cleanliness. Here's the order I use after eight years, and why.
+Most campground guides won't tell you this directly, but the sequence matters for both safety and cleanliness. Here's the order that works best, and why.
 
 **Level first. Always.** Before anything connects to anything, get the rig level. If you're on water when you decide to nudge the rig two feet forward on leveling blocks, you're either yanking a hose or leaving connections half-attached. Level the coach, set your stabilizers, and *then* move on.
 
@@ -67,9 +67,9 @@ One more thing: extension cords. Don't use them. If your cord doesn't reach the 
 
 The city water connection on your RV feeds water directly into your plumbing and bypasses your onboard tank. That's convenient, but it exposes your entire plumbing system to whatever pressure the campground is running.
 
-Campground water pressure ranges from 30 PSI to well over 100 PSI. Your RV's plastic fittings, valves, and water lines are typically rated for 45 to 60 PSI. A [pressure regulator](https://www.amazon.com/s?k=rv+water+pressure+regulator&tag=contentportfo-20) is not optional. I use a dial-type so I can actually see what I'm working with. They cost $15 to $30 and have saved me from at least two fitting failures.
+Campground water pressure ranges from 30 PSI to well over 100 PSI. Your RV's plastic fittings, valves, and water lines are typically rated for 45 to 60 PSI. A [pressure regulator](https://www.amazon.com/s?k=rv+water+pressure+regulator&tag=contentportfo-20) is not optional. A dial-type lets you actually see the incoming pressure, so you can confirm it stays in a safe range at each site. They cost $15 to $30, which is cheap insurance against a fitting failure.
 
-The other piece is filtration. Campground water quality is inconsistent. I run a [two-stage inline filter](https://www.amazon.com/s?k=rv+inline+water+filter&tag=contentportfo-20) between the spigot and my coach. One stage handles sediment, one handles taste and odor. If you're staying anywhere with well water or in areas known for water quality issues, consider a dedicated Berkey or similar gravity filter for drinking water inside. *(This site may earn a commission on qualifying purchases.)*
+The other piece is filtration. Campground water quality is inconsistent. Put a [two-stage inline filter](https://www.amazon.com/s?k=rv+inline+water+filter&tag=contentportfo-20) between the spigot and your coach. One stage handles sediment, one handles taste and odor. If you're staying anywhere with well water or in areas known for water quality issues, consider a dedicated Berkey or similar gravity filter for drinking water inside. *(This site may earn a commission on qualifying purchases.)*
 
 Cold weather riders need to pay attention here. If temperatures are forecast to drop below freezing, disconnect your water hose and store it. Open a faucet briefly to relieve pressure in the line. Use heat tape on any exposed pipes if you're staying put. A burst fitting inside an RV wall is an expensive repair that happens to people who figured they'd be fine for just one night.
 
@@ -87,7 +87,7 @@ The sewer connection is where new full-timers make the mistakes that give them s
 
 The biggest rookie mistake: leaving the black tank valve open continuously. People do this thinking it's easier. What actually happens is the liquids drain away immediately, the solids stay behind, and you end up with what full-timers call "the pyramid of shame." Keep the black tank closed until it's at least two-thirds full, then dump. Keep enough water in the black tank during use so things can move.
 
-Gray tank management is more flexible, but I still leave it closed most of the time and dump it after the black tank. Running gray water through the line after a black tank dump helps rinse the sewer hose.
+Gray tank management is more flexible, but it's still best to leave it closed most of the time and dump it after the black tank. Running gray water through the line after a black tank dump helps rinse the sewer hose.
 
 When you disconnect: close both valves, remove the hose from the cleanout first, then disconnect from the RV. Cap both ends of the hose, rinse it out with the campground hose or a dedicated flush hose, store it in a sealed compartment.
 

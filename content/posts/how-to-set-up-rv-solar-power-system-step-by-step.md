@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most solar guides for RVers start with wattage calculators and end with a parts list. That's backwards. The thing that kills most DIY solar installs isn't undersizing the panels or picking the wrong wire gauge. It's installing components in the wrong order and discovering mid-project that your battery bank doesn't fit where you planned, or that your charge controller needs to be within three feet of your batteries and you've already bolted your panels to the roof.
 
-I've done two full solar builds on my rigs, helped a handful of readers work through theirs over email, and made enough mistakes that I can tell you exactly where this goes sideways. Let's do this right.
+Most solar builds go sideways in a few predictable places: loads that were guessed instead of measured, batteries that don't fit the space planned for them, and panels bolted down before the cable route and controller location were settled. The steps below follow the order that avoids those problems. Before you buy anything, measure your loads, pick the battery location, and decide where the charge controller will sit.
 
 ---
 
@@ -65,7 +65,7 @@ The battery bank determines the charge controller size, which partly determines 
 
 **Batteries:** Lithium iron phosphate (LiFePO4) costs more upfront, but for full-time RVers it wins. You charge faster, discharge deeper, weigh less, and get 3,000-5,000 cycles instead of 400-500 for AGM. Over five years, it's almost always cheaper. If budget is genuinely tight, 6-volt AGM golf cart batteries wired in series-parallel are the next best thing: $120-$160 each at Costco or Sam's Club.
 
-**Charge controller:** MPPT beats PWM every time. The efficiency gain in real conditions (partial shade, cold mornings, panels not at perfect angles) is 15-30%. I run Victron SmartSolar. The 100/30 handles most van and small RV setups. The 100/50 or 150/35 covers larger Class A or fifth wheel builds. Budget $150-$280 depending on the model. Renogy's Wanderer and Rover series are solid alternatives if you're watching costs.
+**Charge controller:** MPPT beats PWM in nearly every RV setup. The efficiency gain in real conditions (partial shade, cold mornings, panels not at perfect angles) is 15-30%. Victron SmartSolar is a common choice. The 100/30 handles most van and small RV setups. The 100/50 or 150/35 covers larger Class A or fifth wheel builds. Budget $150-$280 depending on the model. Renogy's Wanderer and Rover series are solid alternatives if you're watching costs.
 
 **Panels:** For roof mounting, rigid monocrystalline panels are efficient and durable. 200-watt panels are the sweet spot for handling and roof space. If you need flexibility around vents and AC units, arrange 100-watt panels around the obstacles. Flexible panels on a hard roof trap heat underneath and degrade faster. Save flex panels for sprinter vans where weight and profile actually matter.
 
@@ -81,7 +81,7 @@ This is where most guides get vague. Here's the actual sequence.
 
 **1. Mount and wire the batteries first.**
 
-Install your battery bank in its permanent location. Bolt down the batteries, run your main negative cable to the chassis ground if you're supplementing a vehicle system (for trailers, this is less critical but still good practice), and install your main fuse within 18 inches of the positive battery terminal. For a 200Ah lithium bank, a 100-amp ANL fuse is appropriate. For a 400Ah bank, go 200-amp. [Blue Sea Systems](https://www.amazon.com/s?k=Blue+Sea+Systems+ANL+fuse+holder&tag=contentportfo-20) makes the fuse holders I trust most.
+Install your battery bank in its permanent location. Bolt down the batteries, run your main negative cable to the chassis ground if you're supplementing a vehicle system (for trailers, this is less critical but still good practice), and install your main fuse within 18 inches of the positive battery terminal. For a 200Ah lithium bank, a 100-amp ANL fuse is appropriate. For a 400Ah bank, go 200-amp. [Blue Sea Systems](https://www.amazon.com/s?k=Blue+Sea+Systems+ANL+fuse+holder&tag=contentportfo-20) is a well-known maker of marine-grade fuse holders, and a good one should be rated for the amperage and voltage of your system.
 
 **2. Mount the charge controller near the batteries.**
 

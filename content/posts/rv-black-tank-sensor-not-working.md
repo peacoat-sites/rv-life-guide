@@ -65,7 +65,7 @@ Checking the wiring isn't glamorous work. You'll need to trace the sensor wires 
 
 If the wiring checks out, it's time to consider whether your sensor design is ever going to serve you well. Honest answer: for a lot of black tanks, it won't. Not permanently.
 
-## Replacement Options (And the One I Actually Recommend)
+## Replacement Options (And the One Actually Recommended)
 
 Here's where I'm going to give you a real opinion: if you're replacing sensors, strongly consider going with a capacitance-based system rather than replacing like-for-like with another probe sensor.
 

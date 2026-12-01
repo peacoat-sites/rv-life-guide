@@ -25,7 +25,7 @@ author_title: "Trip Planning"
 author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-I watched a couple at a dealership in Phoenix sign papers on a 32-foot Class A motorhome in about 45 minutes flat. They were giddy. They hadn't checked the roof, hadn't run the generator, hadn't filled the fresh water tank to test for leaks. Three weeks later I crossed paths with them at a campground in New Mexico, and that rig was already sitting broken at a mobile RV repair shop with a blown-out slide room seal and a dead inverter. The repair bill was north of $4,000. The honeymoon was over before the end of the first month.
+Picture a couple at a dealership who sign papers on a 32-foot Class A motorhome in about 45 minutes. They are giddy. They haven't checked the roof, haven't run the generator, haven't filled the fresh water tank to test for leaks. Three weeks later, the rig is sitting at a mobile RV repair shop with a blown-out slide room seal and a dead inverter. This is a hypothetical example, but a repair bill north of $4,000 for problems like these is entirely plausible. Every one of those failures could have turned up in a single pre-purchase walkthrough, and the honeymoon doesn't have to end in the first month if you do the inspection before you sign.
 
 Buying an RV is nothing like buying a car. The complexity is closer to buying a house, except this house has an engine, a roof that flexes at highway speed, plumbing that can delaminate your walls from the inside out, and a resale market that punishes naivety hard and fast. Whether you're looking at a used travel trailer on Facebook Marketplace or a brand-new Class C at a megadealer, you need a real checklist before you hand over a single dollar.
 
@@ -41,7 +41,7 @@ Start by answering four concrete questions before you look at a single unit:
 
 **Where are you going?** Boondocking in Utah's canyon country requires solar, large holding tanks, and ideally a four-season package. Full hookup RV parks near the interstate require almost nothing special. These are different rigs.
 
-**What's your real budget, all-in?** The purchase price is maybe 60-70% of the first-year cost for most buyers. Add insurance (plan $1,200 to $3,000 annually depending on rig size and coverage), registration (which can be shocking in states like California or Colorado), campground costs, fuel if it's a motorhome, and an emergency repair fund. I keep a minimum of $5,000 earmarked for repairs at all times, and I've needed it.
+**What's your real budget, all-in?** The purchase price is maybe 60-70% of the first-year cost for most buyers. Add insurance (plan $1,200 to $3,000 annually depending on rig size and coverage), registration (which can be shocking in states like California or Colorado), campground costs, fuel if it's a motorhome, and an emergency repair fund. Set aside a minimum of $5,000 for repairs and keep it untouched. Slide seals, inverters, and roof repairs can show up without warning, and a cushion keeps a surprise bill from becoming a crisis.
 
 ## The Pre-Purchase Inspection: What to Check, Room by Room
 
@@ -88,7 +88,7 @@ For used RVs especially, I'd strongly recommend hiring a professional RV inspect
 | Hidden problems | Possible factory defects | Possible deferred maintenance |
 | Customization | You choose options | You take what's there |
 
-My honest take after 6 years full-timing: I'd almost always buy a used unit that's 3 to 5 years old with a documented service record over a new one. The first owner eats the depreciation and discovers the factory defects. You get the rig after the worst surprises are already sorted, at a price that makes more sense.
+The smart default for most buyers is a used unit that's 3 to 5 years old with a documented service record, rather than a new one. The first owner eats the depreciation and discovers the factory defects. You get the rig after the worst surprises are already sorted, at a price that makes more sense. The exception is if you want to choose your own options or need a full manufacturer warranty, in which case new can justify the premium.
 
 ## The Gear That Should Be in Any RV Before You Move It
 
@@ -120,6 +120,6 @@ Watch for these specific finance office moves:
 - **Extended warranties:** RV extended warranties can be valuable if you're buying used and plan to keep the rig long-term. But read the contract. Understand the deductible, the exclusion list, and which repair facilities are authorized. Never buy one in the heat of the signing moment. Ask them to email it to you so you can read it at home.
 - **Financing through the dealer:** Always come with pre-approval from your own bank or credit union. Dealer financing is a profit center. Your pre-approval gives you negotiating power.
 
-Go slow. The right unit for your situation is out there, and the used market is large enough that you don't have to settle or rush. The couple I mentioned in Phoenix? They eventually sorted out their rig and they're still out here rolling. But they'll tell you themselves: an extra week of homework and $500 for a professional inspection would have saved them the worst month of their RV lives. Don't skip the checklist.
+Go slow. The right unit for your situation is out there, and the used market is large enough that you don't have to settle or rush. Consider the hypothetical couple who rushed a purchase and then paid thousands in repairs within weeks. An extra week of homework and $500 for a professional inspection would have saved them the worst month of their RV lives. Don't skip the checklist.
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

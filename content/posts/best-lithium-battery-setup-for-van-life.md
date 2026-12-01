@@ -24,12 +24,12 @@ faqs:
   - q: "Do I need a pure sine wave inverter or will a modified sine wave work?"
     a: "For anything with a motor (blenders, fans, some CPAP machines), sensitive electronics, or any device with a transformer, get a pure sine wave inverter. Modified sine wave inverters are cheaper but will damage some devices over time and run motors less efficiently. The price difference is small enough that pure sine is almost always worth it."
   - q: "What's the best budget lithium battery for a first van build?"
-    a: "Ampere Time (LiTime) 100Ah cells, currently around $229-$269 each, offer the best value I've seen for someone building their first real system. The BMS is adequate, the cells perform well in moderate temperatures, and the savings over premium brands are substantial. If you're in a cold climate or want a longer warranty, step up to SOK or Battle Born."
+    a: "Ampere Time (LiTime) 100Ah cells, currently around $229-$269 each, offer the best value for someone building their first real system on a budget. The BMS is adequate, the cells perform well in moderate temperatures, and the savings over premium brands are substantial. If you're in a cold climate or want a longer warranty, step up to SOK or Battle Born."
 ---
 
-Most people building out a van electrical system for the first time spend about $800 on AGM batteries, run them down to 20% twice, panic about sulfation damage, and then spend $2,400 replacing everything with lithium six months later anyway. I know because I did exactly that in a Sprinter 2500 back when I first hit the road, and it cost me a summer's worth of savings and a genuinely embarrassing amount of time on YouTube at 2am.
+A common first-build pattern goes like this: spend about $800 on AGM batteries, run them down to 20% twice, worry about sulfation damage, and then spend $2,400 replacing everything with lithium six months later anyway. It is an expensive way to learn the lesson. If you plan to live in the van full-time, price out lithium before you buy anything else, and save yourself the second purchase.
 
-Here's what I've learned after eight years of living this life and three complete electrical rebuilds across two different vans: lithium isn't always the right answer, but for full-time van dwellers, it almost always is. The upfront cost stings. The long-term math doesn't lie.
+Here's the short version: lithium isn't always the right answer, but for full-time van dwellers, it almost always is. The upfront cost stings. The long-term math doesn't lie.
 
 Let me walk you through what a real, functional lithium setup looks like, what it actually costs (not the optimistic version manufacturers advertise), and where most people make decisions they later regret.
 
@@ -45,9 +45,9 @@ SOK deserves a mention too. They publish their BMS specs openly, which is unusua
 
 ## Sizing Your Bank
 
-This is where most first-timers underestimate, and I was no exception. I started with 100Ah thinking I'd be fine "most days." What that actually means is you spend every afternoon doing battery math in your head instead of living your life.
+This is where most first-timers underestimate. Say you start with 100Ah and figure you'll be fine "most days." What that actually means is you spend every afternoon doing battery math in your head instead of enjoying the trip. If you catch yourself rationing power to keep the fridge running, the bank is too small.
 
-The rule I use now: add up your daily watt-hour consumption, double it, then size your battery bank to hold that figure at a 50% depth of discharge. That buffer sounds excessive until the second day of overcast skies in the Pacific Northwest in November.
+A good sizing rule: add up your daily watt-hour consumption, double it, then size your battery bank to hold that figure at a 50% depth of discharge. That buffer sounds excessive until the second day of overcast skies in the Pacific Northwest in November.
 
 A realistic daily load for a full-timer with a 12V compressor fridge (ARB or Iceco, pulling about 30-40Ah/day), a laptop setup, phone charging, LED lighting, a fan or Maxxair vent, and occasional inverter use for small appliances lands somewhere around 80-120Ah per day. That means a 200Ah bank gets uncomfortable fast. 300Ah is the sweet spot most experienced van lifers land on.
 
@@ -55,15 +55,15 @@ A realistic daily load for a full-timer with a 12V compressor fridge (ARB or Ice
 
 Here's the part that doesn't get explained well in most "van build" content. The battery bank is just one piece. You need:
 
-**A solar array** to charge it during the day. For a 200-300Ah bank, 200-400W of panel is reasonable. I run 400W (two 200W Renogy panels) and it's enough for three solid days without needing any other input, which matters in places like Sedona or Moab in July.
+**A solar array** to charge it during the day. For a 200-300Ah bank, 200-400W of panel is reasonable. For example, 400W (two 200W panels) gives you enough margin to ride through several cloudy days when paired with a properly sized bank, which matters in places like Sedona or Moab in July, where heat also cuts panel output.
 
-**A solar charge controller.** Get an MPPT, not PWM. Victron SmartSolar is the industry standard and worth every penny of the ~$180 for the 100/30 model. The Bluetooth monitoring alone has saved me from problems twice, including catching a loose connection before it became a fire risk.
+**A solar charge controller.** Get an MPPT, not PWM. Victron SmartSolar is the industry standard and worth the ~$180 for the 100/30 model. The Bluetooth monitoring lets you spot problems early, such as a charge current that suddenly drops, which can point to a loose connection before it becomes a fire risk.
 
 **A DC-DC charger (also called a battery-to-battery charger or B2B charger)** to charge your lithium bank from your van's alternator while driving. This is genuinely important and a lot of builds skip it. You cannot just run a wire from your starter battery to your lithium bank, lithium's charge profile will hammer your alternator. The Renogy 40A DC-DC charger (~$149) or the Victron Orion-Tr Smart (~$189 for the 12/12-30) are both solid. Driving two hours charges roughly 60-80Ah with a quality 40A unit.
 
 **An inverter** if you need 120V AC output. A 2,000W pure sine wave unit handles most appliances. Renogy makes a decent one around $199. Victron's Multiplus is the premium option and costs accordingly ($600-800), but it also doubles as a shore power charger when you're at a campground with hookups.
 
-**A battery monitor.** The Victron BMV-712 (~$89) is what I use. Knowing exactly how much capacity you have left, down to the amp-hour, changes how you manage your system completely. I thought I could eyeball it for the first year. I couldn't.
+**A battery monitor.** The Victron BMV-712 (~$89) is a popular choice. Knowing exactly how much capacity you have left, down to the amp-hour, changes how you manage your system completely. Eyeballing it from voltage alone is unreliable, because LiFePO4 voltage stays nearly flat through most of the discharge curve.
 
 ## The Cost Breakdown Nobody Shows You
 
@@ -92,7 +92,7 @@ Off-grid heavy user, 400Ah Battle Born + 600W solar + Victron SmartSolar 150/35 
 
 I'll be honest: LiFePO4 has a real weakness and not enough articles take it seriously. These batteries cannot be charged below 32°F without risking permanent damage to the cells. Discharging in cold is mostly fine; charging is not. Some premium batteries (Battle Born's heated models, for example) have internal heaters that run off the battery itself to warm the cells before allowing charge. They cost more. In a cold-climate build, think the Pacific Northwest winters or the Rockies in November, they're worth it.
 
-What surprised me the first winter I spent in Colorado was how often my solar charge controller was producing plenty of power at 7am, but the battery BMS was blocking the charge because the cells were at 28°F. I lost probably 3-4 hours of prime charging time each morning until I figured out the issue and started insulating my battery compartment better. A few inches of Thinsulate and a small self-regulating heat tape (the kind used for pipe freeze protection, about $24 on Amazon) solved most of it.
+A common surprise in cold climates is a solar charge controller producing plenty of power at 7am while the battery BMS blocks the charge because the cells are at 28°F. That can cost you several hours of prime charging time each morning. If your battery isn't self-heating, insulate the battery compartment well. A few inches of Thinsulate and a small self-regulating heat tape (the kind used for pipe freeze protection, about $24 on Amazon) can solve most of it.
 
 ## Sources
 

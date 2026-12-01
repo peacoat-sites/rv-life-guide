@@ -27,11 +27,11 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-You open up your RV after a three-hour drive to a summer campground in 90-degree heat, reach into the fridge for a cold drink, and find everything is warm. The milk is already questionable. That's not a hypothetical. That happened to me on a Friday night outside Moab, Utah, with no parts store or mobile tech within 40 miles. What followed was three hours of troubleshooting by headlamp, and eventually a warm beer, because that's what was left that I wasn't worried about.
+Picture opening your RV after a three-hour drive to a summer campground in 90-degree heat, reaching into the fridge for a cold drink, and finding everything warm. The milk is already questionable. If this happens on a Friday night far from a parts store or mobile tech, you will be troubleshooting by headlamp with limited options. Knowing the likely causes ahead of time, and keeping a few basic tools and a voltmeter on board, turns that night from a loss into a manageable fix.
 
 An RV refrigerator not cooling is one of the most common complaints on the road, and the good news is that the cause is almost always one of a fairly short list of things. The bad news is that some of those things are an easy $15 fix and some of them are a $900 replacement. Knowing the difference before you call a tech can save you a lot of money.
 
-Let me walk you through what I actually check, in the order I check it, and tell you what I've found over the years.
+Here is the order to check things in, starting with the cheapest and easiest causes and moving toward the expensive ones.
 
 ## The Dometic/Norcold Reality Nobody Warns You About
 
@@ -83,7 +83,7 @@ If you've checked everything above and the fridge still isn't cooling, and if yo
 
 A failed cooling unit is not repairable. It has to be replaced. On a Norcold 1200 or Dometic RM2652, you're looking at $600-900 for a new cooling unit plus labor. At that point, you have a real decision to make: pay to replace the cooling unit, buy a rebuilt unit, or replace the whole refrigerator.
 
-This is where I'll give you my honest opinion: if the refrigerator is more than 12-15 years old and the cooling unit is gone, I'd replace the whole unit with a 12V compressor fridge. The technology has genuinely improved over the last several years. Brands like Iceco, Bodega, and Everchill make units that are far more efficient, cool faster, handle off-level situations much better, and don't care about ambient temperature the way absorption units do. I made the switch on my current rig and I won't go back. A solid 12V compressor fridge in the 10-12 cubic foot range runs $500-900 and the installation, while not trivial, is doable for someone comfortable with basic electrical work.
+If the refrigerator is more than 12-15 years old and the cooling unit is gone, replacing the whole unit with a 12V compressor fridge is worth serious consideration. Compressor models from brands like Iceco, Bodega, and Everchill are generally more efficient, cool faster, tolerate being off-level better, and are less affected by ambient temperature than absorption units. A 12V compressor fridge in the 10-12 cubic foot range runs $500-900. Installation is not trivial, but it is doable for someone comfortable with basic electrical work. Compare that total against $600-900 for a new cooling unit plus labor, since a repaired old fridge still has the same heat and leveling weaknesses.
 
 ## Ventilation and Ambient Temperature (Seriously Underrated)
 

@@ -43,7 +43,7 @@ What the showroom often doesn't mention: these generators need regular exercise.
 
 Honda EU2200i, Yamaha EF2200iS, Champion 3500-watt dual-fuel. These are what van dwellers, fifth-wheel campers, and trailer folks rely on. Inverter generators produce clean sine wave power, which actually matters if you're running sensitive electronics. They're also significantly quieter than conventional portables.
 
-The Honda EU2200i at around $1,000 is the one I've personally trusted for years. First pull starts when maintained, runs 8+ hours on a gallon of fuel at 25% load, quiet enough that neighboring campers won't hate you at dawn. The real constraint is wattage. At 2,200 running watts, you can't start a 15,000 BTU rooftop AC unit by itself. You need a soft-start kit on the AC unit (more on that below) or a parallel-capable dual-generator setup. That's a limitation worth understanding before you buy.
+The Honda EU2200i, at around $1,000, is a common pick in this class. It is known for first-pull starts when maintained, runs 8+ hours on a gallon of fuel at 25% load, and is quiet enough that neighboring campers won't hate you at dawn. The real constraint is wattage. At 2,200 running watts, you can't start a 15,000 BTU rooftop AC unit by itself. You need a soft-start kit on the AC unit (more on that below) or a parallel-capable dual-generator setup. That's a limitation worth understanding before you buy. Compare the AC's starting watts on its data plate to the generator's surge rating before you spend anything.
 
 **Dual-Fuel and Propane Portables**
 
@@ -85,7 +85,7 @@ This tells you two things: you need a generator rated for at least 3,500 running
 
 **The Soft-Start Solution**
 
-A soft-start device like the [SoftStartRV](https://www.amazon.com/s?k=softstartRV&tag=contentportfo-20) dramatically reduces the starting surge on your AC compressor, sometimes cutting it by 60-70%. That's the difference between your Honda EU2200i starting your 13,500 BTU AC or failing to do it. I've installed three of these and they work exactly as advertised. Around $150-$200, and it's one of the most practical upgrades a generator-dependent camper can make.
+A soft-start device like the [SoftStartRV](https://www.amazon.com/s?k=softstartRV&tag=contentportfo-20) dramatically reduces the starting surge on your AC compressor, sometimes cutting it by 60-70%. That's the difference between your Honda EU2200i starting your 13,500 BTU AC or failing to do it. Installation is typically a plug-in job at the AC's control box, but turn off all power first and follow the manufacturer's instructions, or hire a tech if you're unsure. After installing, test it with the generator warm and the AC on its lowest setting, and confirm it starts without tripping the generator's overload light. Around $150-$200, it's one of the most practical upgrades a generator-dependent camper can make.
 
 ---
 
@@ -95,7 +95,7 @@ Quality generators can fail quickly through neglect or bad habits. The maintenan
 
 **Fuel Management**
 
-Gasoline goes stale. In a generator that sits between camping trips, untreated fuel can varnish the carburetor in as little as 30 days in hot climates. Use a fuel stabilizer like Sta-Bil in every tank if the generator might sit unused for more than a few weeks. Or run it dry: once you're done camping, run the generator until it stalls on empty fuel. That's my preferred method because it leaves no residue.
+Gasoline goes stale. In a generator that sits between camping trips, untreated fuel can varnish the carburetor in as little as 30 days in hot climates. Use a fuel stabilizer like Sta-Bil in every tank if the generator might sit unused for more than a few weeks. Or run it dry: once you're done camping, shut off the fuel valve and run the generator until it stalls on empty fuel. This leaves little residue in the carburetor, which makes it a good option for long storage. Either way, check the fuel valve position before the next trip so the carburetor refills before you start it.
 
 For propane models, fuel management is essentially zero. One of the legitimate advantages of dual-fuel portables.
 

@@ -54,7 +54,7 @@ That's not necessarily a reason to rush your purchase. Camper Report's June 9, 2
 
 One thing that won't change: if you already own an RV, you're not required to retrofit a GMI. The rule only applies to new rigs. You might eventually want one, and I suspect the aftermarket will respond with retrofit options once the standard matures. But nobody's mandating it for existing owners.
 
-## What I'd Watch for Between Now and 2028
+## What to Watch for Between Now and 2028
 
 The next 18 months are going to be telling. Watch for campground rating systems and apps to start incorporating pedestal grounding status. Watch for GMI-compatible to become a marketing term that parks use to attract the coming wave of compliant rigs. And watch for the first wave of 2028 model year rigs to hit the road and surface any real-world friction between GMI systems and the actual condition of campground infrastructure across the country.
 

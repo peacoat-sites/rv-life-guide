@@ -29,17 +29,17 @@ Most campground listicles rank parks by star ratings and photo appeal. That's us
 
 ## What Makes a Campground Actually Good for Full-Time RVers
 
-Pretty lake views don't pay your bills or keep your slides dry. Here's what I actually evaluate before committing to a spot, especially for anything longer than a week.
+Pretty lake views don't pay your bills or keep your slides dry. Here's what to evaluate before committing to a spot, especially for anything longer than a week.
 
 **Cell and Wi-Fi signal.** Verizon and T-Mobile coverage maps lie. Ask in Facebook groups specific to that region, or check Campendium reviews where people post actual speed tests. A park that advertises "free Wi-Fi" and delivers 2 Mbps isn't a working option if you're on video calls.
 
-**Hookup quality.** Older parks built in the 1970s and 80s were wired for 30-amp service. If you've got a modern rig with two AC units or a washer/dryer combo, you need 50-amp without question. I've popped breakers at otherwise lovely campgrounds because the pedestals couldn't actually deliver what they advertised. A [quality surge protector](https://www.amazon.com/s?k=rv+surge+protector) is non-negotiable before you plug in anywhere new. The site earns a small commission if you buy through that link, but it's gear I actually use.
+**Hookup quality.** Older parks built in the 1970s and 80s were wired for 30-amp service. If you've got a modern rig with two AC units or a washer/dryer combo, you need 50-amp without question. Pedestals at otherwise lovely campgrounds often can't deliver what they advertise, and a worn or overloaded pedestal will trip breakers as soon as both AC units kick on. Ask the office when the electrical was last updated, and check the pedestal for scorched outlets or loose plugs before you connect. A [quality surge protector](https://www.amazon.com/s?k=rv+surge+protector) is non-negotiable before you plug in anywhere new, and one with an error-code display will flag bad wiring or low voltage before it reaches your rig. The site earns a small commission if you buy through that link.
 
 **Extended stay policies.** Many state parks cap you at 14 days. Some private parks quietly enforce "90 days and out" rules for full-timers due to tenant rights laws in their state. Know before you sign.
 
 **Leveling and site surface.** Gravel beats grass. Concrete beats both. A site that looks flat in photos can have a 5-degree cross slope that'll have you stacking [leveling blocks](https://www.amazon.com/s?k=rv+leveling+blocks) four high on one side. Not the end of the world, but good to know in advance.
 
-**Water quality.** Hard water destroys tankless water heaters faster than anything else. I always run through an [inline water filter](https://www.amazon.com/s?k=rv+water+filter) regardless of what the park claims, but if you're staying months, look up the local water report.
+**Water quality.** Hard water destroys tankless water heaters faster than anything else, because mineral scale builds up inside the heat exchanger. Run water through an [inline water filter](https://www.amazon.com/s?k=rv+water+filter) regardless of what the park claims, and if you're staying months, look up the local water report. Hardness is listed there, and a high number means you should plan on descaling the heater regularly.
 
 ## The Best Regions for Full-Time RV Living (Ranked by Livability)
 
@@ -65,7 +65,7 @@ Kerrville-Schreiner Park on the Guadalupe River is one of the better state parks
 
 **3. The Pacific Northwest (Oregon and Washington)**
 
-Oregon's coast is spectacular and genuinely livable May through September. Honeyman State Park near Florence is one of the most consistently well-maintained state parks I've stayed at, with reliable hookups and access to the Oregon Dunes. The trade-off: state park availability is tight and reservation windows open 6 months out. If you're not booking Honeyman in March for an August stay, you're not getting in. Private parks in the Willamette Valley offer more flexibility and strong agricultural scenery without the coastal crowds.
+Oregon's coast is spectacular and genuinely livable May through September. Honeyman State Park near Florence is a strong pick, with reliable hookups and access to the Oregon Dunes. The trade-off: state park availability is tight and reservation windows open 6 months out. If you're not booking Honeyman in March for an August stay, you're not getting in. Private parks in the Willamette Valley offer more flexibility and strong agricultural scenery without the coastal crowds.
 
 **4. The Southeast (Florida, Georgia, Carolinas)**
 
@@ -95,7 +95,7 @@ KOA gets a bad reputation in full-timer circles for being expensive and tourist-
 
 New to this or tired of striking out on reservations? Here's what works.
 
-**Step 1: Start with Recreation.gov and Reserve America.** These cover most federal and state park reservations. Set up accounts on both before you need them. Reservation windows for popular parks open 6 months out. Put the dates in your calendar and set an alarm. I'm not exaggerating when I say the best sites at Glacier are gone within 2 minutes of the window opening.
+**Step 1: Start with Recreation.gov and Reserve America.** These cover most federal and state park reservations. Set up accounts on both before you need them. Reservation windows for popular parks open 6 months out. Put the dates in your calendar and set an alarm. The best sites at popular parks like Glacier can disappear within minutes of the window opening, so have your dates, site choices, and payment details ready before it opens.
 
 **Step 2: Cross-reference with Campendium.** Campendium is the best campground review site for full-timers because reviews come from people who actually care about cell signal, hookup reliability, and noise levels, not just "the pool was nice."
 
@@ -109,9 +109,9 @@ New to this or tired of striking out on reservations? Here's what works.
 
 ## Sources
 
-The biggest mistake I see from people new to full-time living is treating campground research like vacation planning. It's not. You're choosing where you'll work, sleep, cook, and manage your health for weeks or months at a time.
+The biggest mistake new full-timers make is treating campground research like vacation planning. It's not. You're choosing where you'll work, sleep, cook, and manage your health for weeks or months at a time.
 
-Chasing "Top 10 Most Beautiful" lists will burn you out and your fuel budget. Beautiful and livable aren't the same thing. I've stayed in visually stunning campgrounds with no cell signal, 20-amp pedestals, and gravel so deep your leveling blocks sank. I've also stayed at parks that look like a Kmart parking lot that had flawless 50-amp service, 40 Mbps on Verizon, and a hardware store three minutes away.
+Chasing "Top 10 Most Beautiful" lists will burn you out and your fuel budget. Beautiful and livable aren't the same thing. A visually stunning campground can come with no cell signal, 20-amp pedestals, and gravel so deep your leveling blocks sink. A park that looks like a Kmart parking lot can have flawless 50-amp service, fast Verizon speeds, and a hardware store three minutes away. Judge a park by its power, signal, and nearby services first, and the view second.
 
 Also worth saying plainly: the campground community is generally generous and honest. Post in a region-specific Facebook group or on the Escapees RV Club forum asking about a specific park, and you'll get real answers within hours. Use those resources. They're more current than any published guide, including this one.
 

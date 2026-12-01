@@ -25,9 +25,9 @@ author_title: "Trip Planning"
 author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-I've downloaded at least forty apps chasing free camps over eight years. Most are garbage. A few changed how I travel entirely.
+Dozens of free camping apps exist, and most are not worth your phone storage. A handful can change how you route your travel entirely.
 
-If you're reading this, you're probably in one of two places: either you just started living in your rig and someone in a Facebook group told you "just use Campendium" without explanation, or you've been at this long enough to know the big reservation sites are mostly paid and you're hunting for what else exists. Either way, you need a system, not just a list of app names. Here's what I tell people when they ask me in person.
+If you're reading this, you're probably in one of two places: either you just started living in your rig and someone in a Facebook group told you "just use Campendium" without explanation, or you've been at this long enough to know the big reservation sites are mostly paid and you're hunting for what else exists. Either way, you need a system, not just a list of app names. Here's the setup that works for most people who ask.
 
 ---
 
@@ -40,11 +40,11 @@ If you're reading this, you're probably in one of two places: either you just st
  </div>
 </div>
 
-## The App That Actually Changed My Routing
+## The App That Actually Changes Routing
 
-Freecampsites.net exists as a website, but I live in the app. It's not beautiful. The UI looks like nobody's touched it since 2014, and honestly that might be true. But the data is community-sourced and genuinely extensive, covering dispersed camping on BLM land, National Forests, and the weird stuff that doesn't show up anywhere else. A pull-out on some county road in New Mexico that fits a 34-foot fifth wheel with room to spare, for example.
+Freecampsites.net exists as a website, but the app is the better way to use it. It's not beautiful. The UI looks like nobody's touched it since 2014, and honestly that might be true. But the data is community-sourced and genuinely extensive, covering dispersed camping on BLM land, National Forests, and the weird stuff that doesn't show up anywhere else. A pull-out on some county road in New Mexico that fits a 34-foot fifth wheel with room to spare, for example.
 
-Here's my process: before I leave a spot, I punch in my next destination and spend fifteen minutes reading reviews sorted by recent. The date matters enormously. A spot reviewed in 2019 might now have a gate, a fee, or a fire closure. I've rolled up to three spots like that. Now I sort by recency and won't trust anything older than about eight months without cross-referencing somewhere else.
+Here's a process worth copying: before you leave a spot, punch in your next destination and spend fifteen minutes reading reviews sorted by recent. The date matters enormously. A spot reviewed in 2019 might now have a gate, a fee, or a fire closure. Sort by recency and don't trust anything older than about eight months without cross-referencing somewhere else. Otherwise you risk rolling up to a locked gate at dusk with no backup plan.
 
 Most people don't realize that Freecampsites.net also lists Harvest Hosts and Boondockers Welcome spots. You see them on the map but need a membership to access details. That's not a flaw. It just gives you a sense of density and options before you commit to a membership you might not want.
 
@@ -64,17 +64,17 @@ Free to download. Free to use. No paywall.
 
 The Dyrt PRO costs $35.99 a year right now, and I'll say plainly: it's worth it if you're doing this full-time or even half-time.
 
-The free version is a solid campground discovery tool. The PRO version is a different animal. The offline maps are why I pay. I travel in Wyoming, Montana, and northern Nevada regularly, and cell service in those areas isn't something you can plan around. Having fully loaded offline maps with user reviews cached before I lose signal has gotten me into free camps I never would've found otherwise.
+The free version is a solid campground discovery tool. The PRO version is a different animal. The offline maps are the reason to pay. If you travel through places like Wyoming, Montana, and northern Nevada, cell service isn't something you can plan around. Having fully loaded offline maps with user reviews cached before you lose signal can get you into free camps you would never have found otherwise. Download your maps and reviews while you still have a connection, then check they opened offline before you drive out of range.
 
-The Trip Planning feature also works. You map a route and see camps along it, which sounds gimmicky but actually changes how I structure my driving days. Instead of "I need to get from Moab to Grand Junction and then figure out where to sleep," I plan the whole stretch and slot in a camp at the 200-mile mark without improvising at 4 PM when I'm exhausted.
+The Trip Planning feature also works. You map a route and see camps along it, which sounds gimmicky but actually changes how you structure your driving days. Instead of "I need to get from Moab to Grand Junction and then figure out where to sleep," you plan the whole stretch and slot in a camp at the 200-mile mark without improvising at 4 PM when you're exhausted.
 
-The catch: a lot of what shows up in searches includes paid campgrounds, and the sorting doesn't always float free options to the top. You have to filter by "free" and cross-reference with reviews to confirm that's still accurate. Prices change. Fees get added. I treat The Dyrt as discovery and verify before I commit.
+The catch: a lot of what shows up in searches includes paid campgrounds, and the sorting doesn't always float free options to the top. You have to filter by "free" and cross-reference with reviews to confirm that's still accurate. Prices change. Fees get added. Treat The Dyrt as discovery and verify before you commit.
 
 ---
 
 ## Campendium Is Underrated for One Specific Thing
 
-Campendium gets recommended constantly, and it's a good app. The reviews are thorough. The cell signal reports actually matter (they show AT&T, Verizon, and T-Mobile signal reported by actual campers). The photos are better than competing apps. If you work remotely like I do, those signal reports are the difference between a productive work week and driving twenty miles to park outside a Starbucks.
+Campendium gets recommended constantly, and it's a good app. The reviews are thorough. The cell signal reports actually matter (they show AT&T, Verizon, and T-Mobile signal reported by actual campers). The photos are better than competing apps. If you work remotely, those signal reports are the difference between a productive work week and driving twenty miles to park outside a Starbucks.
 
 Where Campendium falls short: density of listings in the Southeast and Midwest. Western data is strong. Southern data is thin in places. Using it alongside Freecampsites.net rather than choosing one can help fill gaps.
 
@@ -88,7 +88,7 @@ No single app covers BLM and National Forest dispersed camping the way the land 
 
 The BLM has MyBLM Lands, and the USFS has the Motor Vehicle Use Maps (MVUM) available through the USDA Forest Service website and through an app called Avenza Maps. Neither is intuitive. Both take time to learn. But they're authoritative. If an MVUM shows a road open to motor vehicles, you can legally camp 150 feet off that road without a permit in most forests. That's dispersed camping, and no commercial app tracks it comprehensively.
 
-My workflow when I'm going deep into National Forest land: download the MVUM onto Avenza before cell range disappears, then cross-reference with iOverlander or Freecampsites.net for specific spots other campers have used. Official road data plus community experience gives you something no single app can.
+A solid workflow for going deep into National Forest land: download the MVUM onto Avenza before cell range disappears, then cross-reference with iOverlander or Freecampsites.net for specific spots other campers have used. Official road data plus community experience gives you something no single app can.
 
 Avenza is free to download with a limited number of free maps. The maps themselves are free from the USDA. Slightly clunky process but worth it.
 
@@ -106,17 +106,9 @@ Know what you're signing up for before you hand over a credit card.
 
 ## The Underused Government Resources
 
-## Sources
+Recreation.gov covers National Park campgrounds, most with fees. But it also lists some first-come, first-served sites at smaller areas that people don't know about. Not free, but often $5 to $10 a night, which starts to matter when you're budgeting $600 to $800 a month for all campsite costs, as many new full-timers do in their first couple of years.
 
-- [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko)
-- gotten me into free camps I never would've
-- is community-sourced and genuinely extensive
-- quality in the American West and border regions is really strong
-- is thin in places
-
-Recreation.gov covers National Park campgrounds, most with fees. But it also lists some first-come, first-served sites at smaller areas that people don't know about. Not free, but often $5 to $10 a night, which starts to matter when you're budgeting $600 to $800 a month for all campsite costs like I was my first two years out.
-
-For genuinely free federal land camping, don't skip the BLM's own website before you start an app search. Go to blm.gov, find the state office for wherever you're headed, and look for their camping or recreation page. I found a stunning pullout spot on BLM land outside Escalante, Utah this way, no app involved, just a PDF map from the Escalante field office. It'd been free for years, had a rock fire ring, and I still think about the canyon view.
+For genuinely free federal land camping, don't skip the BLM's own website before you start an app search. Go to blm.gov, find the state office for wherever you're headed, and look for their camping or recreation page. Many field offices post PDF maps of dispersed camping areas that never show up in apps. Download the map, check it for fire restrictions and stay limits, then look for a pullout that fits your rig's length.
 
 ---
 

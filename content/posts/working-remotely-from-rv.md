@@ -16,9 +16,9 @@ faqs:
  - q: "What's the best RV type for remote work: van, Class B, Class C, or fifth wheel?"
    a: "For remote work specifically: fifth wheels and Class A/C rigs win on livability, dedicated workspace, and solar/battery capacity. Vans and Class Bs win on mobility, stealth camping options, and fuel costs. The honest answer is that your job type matters as much as the rig. If you're on video calls all day, you want a door you can close and a real desk. If you work async with occasional calls, a van is completely viable."
  - q: "How do I handle time zones as a remote worker while traveling?"
-   a: "Stay disciplined about communicating your schedule to your team. I've operated on Pacific time while physically in the Eastern time zone, which gives me mornings free and afternoons for meetings. Most remote teams care about overlap hours, not your location. Set your laptop clock to your employer's time zone to avoid confusion, and put your working hours clearly in your Slack or Teams status. After that, it's mostly a non-issue."
+   a: "Stay disciplined about communicating your schedule to your team. Some remote workers deliberately keep working hours in a different time zone from the one they are parked in. Working Pacific hours while camped in the Eastern zone, for example, frees up mornings and leaves afternoons for meetings. Most remote teams care about overlap hours, not your location. Set your laptop clock to your employer's time zone to avoid confusion, and put your working hours clearly in your Slack or Teams status. After that, it's mostly a non-issue."
  - q: "Can I work from an RV full-time without full hookups?"
-   a: "Yes, but it requires real infrastructure investment. You need 200+ watts of solar, 100Ah minimum of lithium battery storage (200Ah is more realistic), and a quality inverter if you run AC-powered equipment. The laptop itself is efficient; it's your hotspot equipment, monitors, and lighting that add up. I've worked full days off-grid many times, but I keep a consistent eye on my battery monitor and I know exactly which campsites near my route have 30-amp electric hookups as a fallback."
+   a: "Yes, but it requires real infrastructure investment. You need 200+ watts of solar, 100Ah minimum of lithium battery storage (200Ah is more realistic), and a quality inverter if you run AC-powered equipment. The laptop itself is efficient; it's your hotspot equipment, monitors, and lighting that add up. Off-grid workdays are very doable if you check your battery monitor throughout the day and know in advance which campsites along your route have 30-amp electric hookups as a fallback."
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"
@@ -37,7 +37,7 @@ Everything else in your RV setup is negotiable. Internet is not.
 
 The biggest mistake new remote workers make is relying on a single carrier. Verizon dominates the rural West. T-Mobile crushes the Northeast corridor and Pacific Northwest. AT&T fills gaps neither of them covers. No single carrier works everywhere, and "everywhere" is exactly where you'll end up if you're serious about this.
 
-Here's my actual setup: a Verizon hotspot (Jetpack or a recent phone), a T-Mobile backup hotspot, and a WeBoost Drive Reach cellular booster mounted on the roof. That booster has transformed completely unusable 1-bar signals into workable 3-bar connections more times than I can count. In genuinely remote spots, it's saved a client call at least a dozen times over the years.
+A solid setup looks like this: a Verizon hotspot (Jetpack or a recent phone), a T-Mobile backup hotspot, and a WeBoost Drive Reach cellular booster mounted on the roof. A booster can turn a nearly unusable 1-bar signal into a workable 3-bar connection, which is often the difference between finishing a client call and dropping it in a remote spot. Test the whole setup at a campsite before you need it for an important meeting.
 
 For serious remote workers, add Starlink RV to the mix. It's $150/month for the roaming plan as of this writing, and the performance in open-sky locations is legitimately impressive: often 100-200 Mbps down. The catch is real though. It struggles under tree cover, requires a clear view of the northern sky, and the dish takes a few minutes to lock on after you move. Don't treat it as a replacement for cellular in wooded campgrounds. Think of it as a complement.
 
@@ -59,17 +59,17 @@ Shore power at a full-hookup campsite solves most of your problems, but finding 
 
 You need enough power to run your laptop, your monitors if you use them, your hotspot equipment, and basic lighting for 8-10 hours without stress. Shore power? You're fine. No shore power? Battery and solar become your problem.
 
-I run a 200Ah lithium battery bank with 400 watts of solar. On a clear summer day, that handles my workday with power to spare. On overcast November days in the Pacific Northwest, I throttle down to just the laptop and one hotspot and hunt for 30 amps.
+A 200Ah lithium battery bank paired with 400 watts of solar is a workable target. On a clear summer day, that should cover a laptop-based workday with power to spare. On overcast November days in the Pacific Northwest, expect to throttle down to just the laptop and one hotspot, and plan to hunt for a 30-amp site if the gray weather stretches on.
 
 A battery monitor isn't optional if you're working off-grid. You need to know your state of charge in real time. The Victron BMV-712 is what I'd recommend without hesitation. It's accurate, the Bluetooth app actually works well, and it integrates with most lithium setups. [Check pricing on Amazon](https://www.amazon.com/s?k=Victron+BMV-712+battery+monitor&tag=contentportfo-20) *(affiliate link, the site may earn a commission)*.
 
 For solar, 200 watts is the bare minimum for remote work. 400 watts is comfortable. Flexible panels have improved dramatically over the last three years, and rigid panels still deliver better efficiency per dollar if you have roof space.
 
-One more thing: a quality surge protector for shore power hookups. Campground power is notoriously dirty. A bad surge at a cheap campground can fry your laptop, your inverter, your entire setup. The Progressive Industries EMS-PT30X (or the 50-amp equivalent) is the standard recommendation and what I use. [See it on Amazon](https://www.amazon.com/s?k=Progressive+Industries+EMS+PT30X&tag=contentportfo-20) *(affiliate link)*.
+One more thing: a quality surge protector for shore power hookups. Campground power is notoriously dirty. A bad surge at a cheap campground can fry your laptop, your inverter, your entire setup. The Progressive Industries EMS-PT30X (or the 50-amp equivalent) is the standard recommendation. [See it on Amazon](https://www.amazon.com/s?k=Progressive+Industries+EMS+PT30X&tag=contentportfo-20) *(affiliate link)*.
 
 ## Your Workspace Setup
 
-Working from your dinette for eight hours will give you a back problem. I know because I did it for four months before I got serious.
+Working from your dinette for eight hours will likely give you a back problem. Dinette tables are usually too low and the bench seats offer no lumbar support, so you end up hunched over a laptop. If you notice neck tightness, lower back pain, or numb hands after a few workdays, treat it as a sign to fix your setup before it becomes a bigger issue.
 
 Your setup doesn't need to be elaborate, but it needs a few things: a surface at the right height, a chair with actual support, a way to elevate your laptop screen to eye level, and enough separation from the living space that you can mentally clock in and clock out.
 
@@ -94,7 +94,7 @@ Before booking any campground, check these things:
 
 That last one gets overlooked constantly. If checkout is 11am and you have calls until noon, you either book an extra night or have a plan for where you're working during that gap.
 
-Keep a running list of campgrounds where work actually happened. I have a note in my phone called "Good Work Spots" that's been invaluable for planning routes. Best finds so far: state forest campgrounds in the Ozarks (cheap, surprisingly solid Verizon), COE (Corps of Engineers) campgrounds near major reservoirs (often full hookups at $20-28/night), and KOA sites near college towns (generally decent cell infrastructure nearby).
+Keep a running list of campgrounds where work actually happened. A simple note in your phone called "Good Work Spots" is invaluable for planning routes. Record the carrier that worked, the hookups, and the speeds you saw. Good categories to look at: state forest campgrounds in the Ozarks (cheap, often solid Verizon), COE (Corps of Engineers) campgrounds near major reservoirs (often full hookups at $20-28/night), and KOA sites near college towns (generally decent cell infrastructure nearby).
 
 ## The Real Budget: What Nobody Publishes
 
@@ -116,7 +116,7 @@ Here are actual numbers instead of the vague "it depends" answer most articles h
 
 That range is wide because your choices drive the cost. Full-hookup RV parks every night in popular areas run $50-80/night. Mix in boondocking and state parks and your campground spend drops dramatically.
 
-The number most people underestimate is maintenance. RVs are driven vehicles that are also homes. Things break. I budget $200-400/month and I've needed every bit of it over eight years. Wheel bearings. Water pump failures. Slide-out motor issues. A refrigerator that quit in Arizona in July. None of that is hypothetical. Plan for it financially before it happens, not after.
+The number most people underestimate is maintenance. RVs are driven vehicles that are also homes. Things break. Budget $200-400/month for it. Typical repairs include wheel bearings, water pump failures, slide-out motor issues, and refrigerator failures in the middle of summer heat. Plan for it financially before it happens, not after.
 
 ---
 

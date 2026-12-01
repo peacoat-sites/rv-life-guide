@@ -45,7 +45,7 @@ Recreation.gov is the central reservation platform for most national park campgr
 
 Most reservations open six months in advance, at 7 a.m. Eastern time. The most popular parks, Yellowstone, Yosemite, Glacier, the Grand Canyon, sell out within minutes. Not hours. Minutes. Sites can disappear from your cart before checkout completes. The system gets overwhelmed, and it's genuinely frustrating.
 
-Here's what I tell people who are trying to get into a high-demand park:
+Here's how to improve your odds if you're trying to get into a high-demand park:
 
 - Create your Recreation.gov account well ahead of time and have your payment info saved.
 - Know exactly which campground and site type you want before the clock hits 7:00.
@@ -53,7 +53,7 @@ Here's what I tell people who are trying to get into a high-demand park:
 - If you miss the initial release, check back. Cancellations happen daily. People's plans change, spots open up, sometimes 24 to 48 hours before the date.
 - For Yosemite specifically, Valley campgrounds use a lottery system now, separate from Recreation.gov's standard release. Check the park's website directly.
 
-Some campgrounds in less-trafficked parks like Big Bend or Guadalupe Mountains operate on a first-come, first-served basis. If you're flexible and can arrive on a Tuesday in late September, you'd be surprised what's available. I've walked into Great Smoky Mountains campgrounds mid-week in October without a reservation and had my pick of sites. Timing matters more than luck in those situations.
+Some campgrounds in less-trafficked parks like Big Bend or Guadalupe Mountains operate on a first-come, first-served basis. If you're flexible and can arrive on a Tuesday in late September, you may be surprised what's available. Midweek arrivals in shoulder season, such as October at Great Smoky Mountains, are your best shot at finding open sites without a reservation. Arrive early in the day, have a backup campground in mind, and check the park's website for current status before you drive. Timing matters more than luck in those situations.
 
 ## Knowing Your Rig's Real Limits Before You Book
 
@@ -71,11 +71,11 @@ This is where people get into trouble. Literal, stuck-in-a-loop, blocking-traffi
 
 National park campgrounds typically post a length limit per site, but that number isn't always enforced the same way, and it's often measured with some generosity. Still, you need to know your actual rig length, with tow vehicle attached if you're pulling a trailer, and match it honestly to the posted limit.
 
-**Generator rules.** Many national park campgrounds have designated quiet hours from 8 p.m. to 8 a.m. and prohibit generators outside those windows. Some prohibit them entirely. If you're solar-only or have a large battery bank, this isn't a problem. If you rely on a generator for air conditioning, plan accordingly. I run a 200Ah lithium setup with 400 watts of solar and a quality battery monitor, which lets me stay comfortable without touching a generator most nights. A [battery monitor like the Victron BMV-712](https://www.amazon.com/s?k=victron+bmv+712+battery+monitor&tag=contentportfo-20) is worth every penny for knowing exactly where you stand. *(Disclosure: this site may earn a commission on qualifying purchases.)*
+**Generator rules.** Many national park campgrounds have designated quiet hours from 8 p.m. to 8 a.m. and prohibit generators outside those windows. Some prohibit them entirely. If you're solar-only or have a large battery bank, this isn't a problem. If you rely on a generator for air conditioning, plan accordingly. A setup with a 200Ah lithium bank and 400 watts of solar, paired with a quality battery monitor, can keep many rigs comfortable without a generator on most nights. A [battery monitor like the Victron BMV-712](https://www.amazon.com/s?k=victron+bmv+712+battery+monitor&tag=contentportfo-20) is worth every penny for knowing exactly where you stand. *(Disclosure: this site may earn a commission on qualifying purchases.)*
 
 **Hookups, or the lack thereof.** Most national park campgrounds are dry camping, meaning no water, electric, or sewer at the site. There are exceptions: Assateague Island offers water and electric, Shenandoah's Mathews Arm has electric only, a handful of others throw you a bone. But if you're expecting to plug in at Glacier's Apgar Campground, you're going to be disappointed. Know what you're actually booking.
 
-**Dump stations.** Most larger national park campgrounds have at least one dump station on-site, but they can have lines. Plan your tank capacity accordingly. I try to never arrive at a national park campground with tanks over 50 percent full.
+**Dump stations.** Most larger national park campgrounds have at least one dump station on-site, but they can have lines. Plan your tank capacity accordingly. A good rule is to arrive with tanks no more than about 50 percent full, so you have room for the first days of your stay and aren't forced into a long dump station wait right away.
 
 **Electrical hookups, where they exist.** Bring a [quality surge protector](https://www.amazon.com/s?k=rv+surge+protector+30+amp&tag=contentportfo-20). Older campground pedestals in national parks can have wiring issues, including voltage drops that damage appliances. Don't skip this.
 
@@ -83,7 +83,7 @@ National park campgrounds typically post a length limit per site, but that numbe
 
 Dry camping at a national park means thinking ahead in ways new RVers often underestimate.
 
-Most national park campgrounds have potable water spigots somewhere in the loop, even without site hookups. But water quality varies, and filling a 100-gallon fresh tank from a campground spigot with nothing between it and your faucet is something I stopped doing years ago. I run a [dedicated inline water filter](https://www.amazon.com/s?k=rv+inline+water+filter&tag=contentportfo-20) every time I fill up. It takes 30 seconds to attach and it protects your tank from sediment and your family from whatever's been sitting in that hose all summer.
+Most national park campgrounds have potable water spigots somewhere in the loop, even without site hookups. But water quality varies, and filling a 100-gallon fresh tank from a campground spigot with nothing between it and your faucet is a habit worth skipping. Use a [dedicated inline water filter](https://www.amazon.com/s?k=rv+inline+water+filter&tag=contentportfo-20) every time you fill up. It takes 30 seconds to attach and it protects your tank from sediment and your family from whatever's been sitting in that hose all summer.
 
 Gray water is the more immediate concern for most people. With no sewer hookup, you're managing your gray tank's capacity across however many days you're booked. Cooking habits matter here: washing a big pot of pasta every night will fill your gray tank faster than you expect. Simpler meals mean slower fill rates. It's not glamorous advice, but it's real.
 

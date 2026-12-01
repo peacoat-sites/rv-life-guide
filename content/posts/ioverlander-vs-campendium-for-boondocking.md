@@ -72,7 +72,7 @@ A few things in that table need a word of explanation. The offline maps situatio
 
 The road condition notes gap is worth flagging for truck-camper and van people specifically. iOverlander's community is much more likely to leave detailed notes about "requires high clearance past the second wash" or "gate is locked November through April." Campendium reviews trend toward "beautiful spot, very quiet", more lifestyle, less logistics.
 
-## How I actually use them together
+## How to actually use them together
 
 A practical workflow: start with Campendium filtered by free sites and your rig length, then cross-reference shortlisted sites in iOverlander for road condition and access notes. Recent check-ins with positive reports suggest a good site. If the last visit was many months ago with no notes, treat it as a yellow flag.
 

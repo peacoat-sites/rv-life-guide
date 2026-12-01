@@ -43,7 +43,7 @@ The U.S. has roughly 245 million acres of BLM land. Most of it allows dispersed 
 
 The best apps are iOverlander, FreeRoam, and the Dyrt (free tier plus paid). Campendium is solid too, with user photos so you can actually see a spot before you commit. For coordinates and real community feedback, iOverlander and FreeRoam together cover most boondocking areas.
 
-Call the local BLM field office before your first trip to any new area. I've gotten better intel from a five-minute phone call than from two hours online. The staff tell you which roads work, where the good spots are, and if there are seasonal closures.
+Call the local BLM field office before your first trip to any new area. A five-minute phone call can tell you more than two hours of online research, because the staff know current conditions. Ask which roads are passable for your rig right now, where the usable spots are, and whether any seasonal closures or fire restrictions apply. Write down the answers and compare them with what recent app reviews say.
 
 ## Power Management: The Real Limiting Factor
 

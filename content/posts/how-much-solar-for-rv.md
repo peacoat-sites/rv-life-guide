@@ -14,9 +14,9 @@ faqs:
  - q: "Is 400Ah of lithium battery enough for full-time RV living?"
    a: "It depends entirely on your consumption. For a moderate full-time setup drawing 1,500-2,000 Wh per day, 400Ah at 12V gives you roughly 4,800 Wh of storage, which is 2.5 to 3 days of capacity. That's a solid buffer. If your daily load is 3,000+ Wh, you'll feel constrained on cloudy days without a generator backup."
  - q: "Do I really need lithium batteries or will AGM work?"
-   a: "AGM works. It's heavier, has half the usable capacity per pound, charges more slowly, and doesn't tolerate deep discharges as well. If you're a weekend camper, a good AGM bank is fine and costs less upfront. If you're full-timing, the weight penalty and reduced lifespan of AGM usually make lithium the better total investment over 3-5 years. I made the switch to LiFePO4 in year three and haven't looked back."
+   a: "AGM works. It's heavier, has half the usable capacity per pound, charges more slowly, and doesn't tolerate deep discharges as well. If you're a weekend camper, a good AGM bank is fine and costs less upfront. If you're full-timing, the weight penalty and reduced lifespan of AGM usually make lithium the better total investment over 3-5 years. If you start with AGM, plan the switch to LiFePO4 for when the bank wears out, and buy a charge controller and inverter that already support lithium so you only replace the batteries."
  - q: "What's the best solar panel brand for RVs?"
-   a: "I've had good experiences with Renogy and Rich Solar for panel quality at reasonable price points. SunPower makes excellent high-efficiency panels if roof space is your constraint. For charge controllers and monitoring, Victron is the gold standard and worth the premium. Avoid the no-name panels on discount sites. The savings aren't worth the uncertainty when you're relying on them daily."
+   a: "Renogy and Rich Solar are common choices for panel quality at reasonable price points. SunPower makes high-efficiency panels if roof space is your constraint. For charge controllers and monitoring, Victron is widely regarded as the standard and is worth the premium. Avoid no-name panels on discount sites. Before buying any panel, check for a published spec sheet, a stated warranty, and a safety listing such as UL, because the savings aren't worth the uncertainty when you're relying on them daily."
  - q: "Can I run air conditioning on solar?"
    a: "Yes, but it's expensive to do right. A rooftop RV AC unit draws 1,300-1,800 watts while running and cycles frequently. Running it for 8 hours could consume 7,000-10,000+ Wh in a day. To support that on solar alone, you'd need 4,000+ watts of panels and a substantial battery bank, plus you'd need peak sun hours to align with peak cooling demand. Some full-timers make it work with large lithium banks and 3,000-4,000 watts of solar. Most use solar to offset the generator load rather than eliminate it entirely. It's a system design question, not a simple yes or no. The honest bottom line: most peo"
 author: "Tony Reeves"
@@ -35,7 +35,7 @@ Before you buy a single panel, you need a consumption number. Not a guess. A rea
 
 Every device in your rig has a wattage. Run it for however many hours per day. Multiply those together and you get watt-hours. Add everything up and you have your daily load. That's the foundation of every solar decision you'll make.
 
-Here's a realistic breakdown from my own 40-foot fifth wheel during a typical full-time desert summer:
+Here's a realistic example breakdown for a 40-foot fifth wheel during a typical full-time desert summer:
 
 | Device | Watts | Hours/Day | Daily Watt-Hours |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Using the 2,815 Wh/day example:
 
 2,815 x 1.4 = roughly **3,940 watts of solar panel capacity**
 
-Nearly 4,000 watts. For full-time desert living without a generator running constantly, that's not unreasonable. I currently run 2,400 watts on the roof and supplement with 30-amp shore power hookup a few nights a week. It works. You make peace with some limits.
+Nearly 4,000 watts. For full-time desert living without a generator running constantly, that's not unreasonable. If your roof only fits something like 2,400 watts (an example figure), you can close the gap with 30-amp shore power hookup a few nights a week. It works. You make peace with some limits.
 
 **Tier 1: Weekend and part-time use (100-400 watts)**
 
@@ -86,11 +86,11 @@ Most full-timers start here. Comfortable in spring and fall. Summers in the dese
 
 **Tier 4: Full-time living, year-round serious use (1,600-3,000+ watts)**
 
-Remote work, residential appliances, electric pressure cooker, high-consumption everything. This is where I live. Roof space becomes your constraint before your budget does.
+Remote work, residential appliances, electric pressure cooker, high-consumption everything. This tier is built for that kind of load. Roof space becomes your constraint before your budget does.
 
 ## Battery Bank Sizing: Solar Without Enough Storage Is Useless
 
-Solar panels generate power during daylight. You live around the clock. The battery bank is the bridge between those two realities, and undersizing it is the most common mistake I see from people who did their research but didn't think it through.
+Solar panels generate power during daylight. You live around the clock. The battery bank is the bridge between those two realities, and undersizing it is the most common mistake people make after doing their research but not thinking it through. Check your plan by asking how many cloudy days of consumption your bank can cover.
 
 For lithium iron phosphate (LiFePO4) batteries, the math is straightforward: size your bank to hold at least 1.5 to 2 days of consumption, usable. LiFePO4 batteries run at 100% usable capacity, so a 200Ah 12V battery holds 2,400 Wh.
 
@@ -98,7 +98,7 @@ For the 2,815 Wh/day example: two days of storage = 5,630 Wh. You'd need roughly
 
 Still running AGM batteries? Use 50% of rated capacity as your usable number. A 200Ah AGM = 100Ah usable. You'd need roughly 940Ah of AGM to match 470Ah of LiFePO4. That's four to five heavy AGM batteries versus two lithium. The weight difference alone is worth the lithium price premium if you're full-timing.
 
-A [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentportfo-20) is non-negotiable. Guessing your state of charge by voltage is like driving without a fuel gauge. I use a Victron BMV-712 and trust it completely.
+A [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentportfo-20) is non-negotiable. Guessing your state of charge by voltage is like driving without a fuel gauge. Look for a shunt-based monitor, such as the Victron BMV-712, which counts amp-hours in and out and reads state of charge directly.
 
 ## Charge Controllers and Inverters: Don't Cut Corners Here
 
@@ -124,6 +124,6 @@ A standard RV roof yields somewhere between 15 and 30 square feet of workable pa
 
 **Tilting panel mounts** can increase production 15-25% compared to flat-mounted panels in northern latitudes, especially in winter. If your panels are fixed flat, you're leaving production on the table from November through February.
 
-**A generator as part of the system** is not a failure. I run a Honda EU2200i for 2-3 hours on heavy cloudy days and it tops off the batteries faster than a full day of weak sun. Purists will disagree. Purists also run out of power. A generator is a tool, not a crutch, when it's part of a planned system.
+**A generator as part of the system** is not a failure. A small inverter generator such as a Honda EU2200i, run for 2-3 hours on heavy cloudy days, can top off the batteries faster than a full day of weak sun. Purists will disagree. Purists also run out of power. A generator is a tool, not a crutch, when it's part of a planned system.
 
 *Photo: [Los Muertos Crew](https://www.pexels.com/@cristian-rojas) via Pexels*

@@ -10,24 +10,24 @@ date: 2026-06-28
 lastmod: 2026-11-16T16:00:00Z
 faqs:
  - q: "Why does my Class A get worse MPG than advertised?"
-   a: "Advertised specs assume highway cruising at optimal RPM. Reality: loaded tanks, air conditioning, headwinds, and hills all reduce economy 20-40%. I averaged 6.5 MPG on my previous Class A; the brochure claimed 8 MPG."
+   a: "Advertised specs assume highway cruising at optimal RPM. In real use, loaded tanks, air conditioning, headwinds, and hills all reduce economy 20-40%. Say a brochure claims 8 MPG on a Class A. A 20-40% drop puts you at roughly 4.8 to 6.4 MPG, so budget with the lower figure and confirm it by logging your own fill-ups and miles."
  - q: "Is diesel really cheaper than gas when you factor in the premium?"
    a: "Barely. My diesel pusher averages 10 MPG at $4.83/gal = $0.48/mile. A gas Class A gets 8 MPG at $3.91/gal = $0.49/mile. The cost per mile is nearly identical. Diesel wins on range (larger tanks, longer between fill-ups)."
  - q: "Should I tow or motorhome?"
    a: "Class B van: $0.24/mile (most efficient). Towing trailer: $0.43/mile. Class A: $0.48/mile. If fuel cost matters, go small. If comfort and living space matter, motorhome costs the extra $0.20-0.24/mile."
  - q: "How much does speed affect towing MPG?"
-   a: "Dramatically. At 60 mph I tow at 13 MPG; at 70 mph I'm down to 8 MPG. That's a 40% efficiency loss from 10 extra mph. If you're towing, slower saves serious money."
+   a: "Dramatically. In the typical towing example, 60 mph gets 13 MPG and 70 mph drops to 8 MPG. That's a 38% efficiency loss from 10 extra mph. If you're towing, slower saves serious money."
  - q: "What's the best time of year to RV for fuel savings?"
    a: "Winter (December-February) has the lowest fuel prices (we hit $2.88/gal average in Feb 2026). Spring summer prices spike, April-May peaked at $4.50/gal. Winter RVing = 35-40% fuel savings if you can handle cold weather."
 categories: ["costs"]
 keywords: ["RV fuel cost", "motorhome MPG", "trip cost calculator", "diesel vs gasoline RV", "towing fuel economy"]
 featured_depth: true
 ---
-I spent $8,400 on fuel for a 5,000-mile trip last summer. I was shocked. After 8 years full-time, I should've known better.
+Say you budget a 5,000-mile summer trip at $2,500 and the fuel bill comes in at $8,400. That kind of shock usually comes from a rough guess, not from bad luck. Even experienced full-timers get caught when they skip the math.
 
-The problem: I had a rough estimate in my head ("Class A at 8 MPG, gas at $4/gallon = about $2,500"), but I didn't account for price variation by region, actual economy in mountainous terrain, or the way rising fuel costs compound on long trips. I also didn't factor in that I was towing a cargo trailer, which killed my economy even worse.
+The problem is the rough estimate in your head ("Class A at 8 MPG, gas at $4/gallon = about $2,500"). It ignores price variation by region, actual economy in mountainous terrain, and the way rising fuel costs compound on long trips. It also ignores any extra load, such as a cargo trailer, which cuts economy even further.
 
-That trip became my wake-up call to actually *calculate* RV trips instead of guessing. This calculator, plus the real fuel price data behind it, is what I wish I'd had before that expensive summer.
+The fix is to actually *calculate* RV trips instead of guessing. This calculator, plus the real fuel price data behind it, gives you a number you can plan around before you leave.
 
 ## Your RV Fuel Cost Breakdown Starts Here
 
@@ -56,11 +56,11 @@ California will *wreck* your budget. West Coast diesel averages $5.81/gal, that'
 - **West Coast** (most expensive): 500 gal × $5.81 = **$2,905** fuel cost
 - **Difference:** $695 more for the exact same trip, same RV.
 
-This isn't theoretical. I routed my winter trips through the South and Southwest specifically to avoid California fuel prices. It adds driving days but saves real money.
+This isn't theoretical. Routing winter trips through the South and Southwest to avoid California fuel prices adds driving days but saves real money. Price out both routes before you commit.
 
 ## Class A vs. Class B vs. Towing: The Actual Numbers
 
-Here's what first-hand experience with three different RVs taught me:
+Here's how the numbers compare across three common setups:
 
 **Class A Motorhome (Diesel, 10 years old):**
 - Real-world MPG: 7-9 (not the 10-12 brochure promised)
@@ -90,16 +90,16 @@ Here's what first-hand experience with three different RVs taught me:
 
 ## The Speed Penalty: Why 60 MPH Beats 70 MPH
 
-I learned this the hard way on my second full-time year. I was running behind schedule [towing a trailer](/what-truck-to-tow-fifth-wheel/), pushed to 70 mph most of the day, and my fuel log showed 7 MPG. Same trailer, same truck, same route, but two months earlier at 60 mph I'd averaged 11 MPG.
+Speed is the easiest fuel cost to control, and it's easy to ignore when you're running behind schedule. Picture [towing a trailer](/what-truck-to-tow-fifth-wheel/) at 70 mph most of the day and seeing 7 MPG on the fuel log. The same trailer, truck, and route at 60 mph can return around 11 MPG. Track your MPG at different speeds and you'll see the gap yourself.
 
 **The math:** Speed creates exponential aerodynamic drag. The difference between 60 and 70 mph is only 17% faster, but you lose 35-40% of your fuel economy.
 
-**Real example from my logs:**
+**Worked example:**
 - 3,000 miles at 60 mph average = 231 gallons at 13 MPG = $903 fuel cost
 - 3,000 miles at 70 mph average = 375 gallons at 8 MPG = $1,466 fuel cost
 - **Difference: $563 for the same trip, 10 mph faster**
 
-For towing specifically, I now budget 60 mph as my "cruise speed." Yes, it adds 30 minutes to a 5-hour drive. But over a 2,000-mile trip with multiple refueling stops anyway, you're adding maybe 3-4 hours for $500+ in savings. That's a trade I take every time.
+For towing specifically, set 60 mph as your cruise speed. Yes, it adds 30 minutes to a 5-hour drive. But over a 2,000-mile trip with multiple refueling stops anyway, you're adding maybe 3-4 hours for $500+ in savings. That's a trade worth taking every time.
 
 ## Regional Pricing: Where To Fill Up (And Where To Avoid)
 
@@ -115,7 +115,7 @@ If you plan your refueling stops by price, you can save hundreds:
 - Hawaii: $7.01/gal (don't even ask)
 - California: $6.47/gal
 
-**Pro move:** When I approach California from Arizona, I top off in Nevada or Arizona. It costs 90 cents/gallon less. On a 150-gallon fill-up that's $135 saved, worth 30 minutes of driving out of the way.
+**Pro move:** When you approach California from Arizona, top off in Nevada or Arizona. It costs about 90 cents/gallon less. On a 150-gallon fill-up that's $135 saved, worth 30 minutes of driving out of the way.
 
 For gasoline towing, the spread is equally dramatic ($3.23 in Indiana, $5.46 in California).
 

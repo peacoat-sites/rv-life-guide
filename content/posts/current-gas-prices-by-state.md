@@ -44,7 +44,7 @@ The practical move is simple. When your route crosses a region border, top off o
 
 ## Building fuel into your real cost per mile
 
-Here is the math I run before every long trip. Take your rig's honest miles per gallon, not the brochure number. A big gas Class A might get 7 to 9 miles per gallon. A diesel pusher might see 9 to 12. A van build could hit the high teens. Divide the current price per gallon by your real MPG and you get your fuel cost per mile. At 8 MPG and 3.83 a gallon, that is about 48 cents a mile in fuel alone, before you have paid for a single night of camping. Knowing that number turns a vague "this trip feels expensive" into a plan you can actually budget.
+Run this math before every long trip. Take your rig's honest miles per gallon, not the brochure number. A big gas Class A might get 7 to 9 miles per gallon. A diesel pusher might see 9 to 12. A van build could hit the high teens. Divide the current price per gallon by your real MPG and you get your fuel cost per mile. At 8 MPG and 3.83 a gallon, that is about 48 cents a mile in fuel alone, before you have paid for a single night of camping. To find your real MPG, fill the tank, reset the trip odometer, and divide miles driven by gallons added at the next fill-up. Knowing that number turns a vague "this trip feels expensive" into a plan you can actually budget.
 
 ## A few habits that quietly save money
 

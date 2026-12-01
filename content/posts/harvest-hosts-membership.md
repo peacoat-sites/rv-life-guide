@@ -12,20 +12,20 @@ faqs:
  - q: "Is Harvest Hosts really free, or are there hidden fees?"
    a: "The membership costs $99 per year (standard) or $135 for the Plus tier. The stays themselves have no nightly fee charged through Harvest Hosts. The implicit expectation is that you purchase something from the host business, which typically runs $15 to $40 depending on the location. There's no booking fee, no reservation deposit, nothing beyond the annual membership."
  - q: "Can I bring my pets to Harvest Hosts locations?"
-   a: "Many hosts are pet-friendly, but it varies by location. The listing page for each host shows their pet policy. In my experience, wineries and farms in particular tend to be pet-welcoming, but always check before you show up with three dogs. Some hosts have livestock and a strange dog off-leash would be genuinely disruptive."
+   a: "Many hosts are pet-friendly, but it varies by location. The listing page for each host shows their pet policy. Wineries and farms often have outdoor space where pets are fine, but always check before you show up with three dogs. Some hosts have livestock, and a strange dog off-leash would be genuinely disruptive. Keep pets leashed, pick up after them, and ask the host where they want dogs walked."
  - q: "What if a host cancels or the stay isn't what the listing described?"
    a: "This happens occasionally. A host might close unexpectedly, or the parking situation might be different than pictured. The Harvest Hosts support team is responsive, and the reviews usually surface issues fairly quickly. If a stay doesn't match the listing, you can report it and Harvest Hosts will follow up with the host. Have a backup plan for the night whenever you can."
  - q: "Do you actually have to buy something, or can you just park?"
    a: "Technically nobody is going to chase you down if you don't buy anything. But the entire program is built on the social contract that you will. Hosts can leave you a review too, and they can remove themselves from the program if guests routinely show up and don't patronize the business. If the host's business genuinely doesn't have anything you want, at minimum have a conversation and be a friendly, respectful guest. The 'buy something' expectation is real and you should honor it."
  - q: "Can I use Harvest Hosts in a van or smaller rig, or is it only for big RVs?"
-   a: "Van dwellers and small rig travelers are fully welcome. In fact, at some locations with tighter access, a smaller rig is actually an advantage. The only requirement is that you're self-contained. If you're in a converted van with a composting toilet and a small solar setup, you qualify. Some of the best Harvest Hosts stays I've heard about from the van living community were at small urban breweries where a large Class A simply couldn't have fit."
+   a: "Van dwellers and small rig travelers are fully welcome. In fact, at some locations with tighter access, a smaller rig is actually an advantage. The only requirement is that you're self-contained. If you're in a converted van with a composting toilet and a small solar setup, you qualify. Small urban breweries are a good example of a stop where a van fits easily and a large Class A simply couldn't maneuver, so check the listing's notes on access and parking before you book."
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"
 author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people think Harvest Hosts is just a fancy campground discount club. I thought the same thing when a fellow full-timer mentioned it at a dump station in eastern Tennessee about five years ago. I nodded politely and moved on. Six months later, broke down in rural New Mexico and killing time scrolling forums at 11pm, I finally looked it up properly. What I found was nothing like what I'd assumed, and I'll be honest: skipping it for those six months was a genuine mistake.
+Most people think Harvest Hosts is just a fancy campground discount club. It's easy to see why: a mention in passing at a dump station or a quick glance at the website doesn't explain how different it is. Look at it properly and it turns out to be nothing like a campground club. Putting off a real look is a mistake, because every month without it is a month of overnight stays paid for at full campground rates.
 
 Harvest Hosts isn't a campground network. That's the biggest thing people get wrong right out of the gate. It's a membership that lets self-contained RVers stay overnight, usually for free, at wineries, breweries, farms, distilleries, museums, golf courses, and other working businesses that have opted into the program. As of 2024 there are over 5,000 host locations across North America. You're not parking in a gravel lot next to hookups and a laundry room. You're parking in a vineyard, or behind a working lavender farm, or next to a small-batch whiskey distillery in the hill country of Texas. It's categorically different from anything else in the RV space.
 
@@ -33,7 +33,7 @@ Harvest Hosts isn't a campground network. That's the biggest thing people get wr
 
 Let's be real about the mechanics first, because a few things'll trip you up if you go in with the wrong expectations.
 
-You need to be self-contained. Your rig needs to hold its own water, manage its own waste, and not need shore power to survive the night. If you're running a 45-foot diesel pusher with six slide-outs and a residential refrigerator that dies without 30-amp service, Harvest Hosts stays are going to be a problem. Most host locations offer zero hookups. Some have electricity, but you can't count on it. I run a 27-foot travel trailer with 400 watts of solar and a 200Ah lithium battery setup, and I've never had an issue. If you're still figuring out the power side of boondocking, a solid [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentportfo-20) will change how confidently you manage overnight stays without hookups. (This site may earn a commission on qualifying purchases.)
+You need to be self-contained. Your rig needs to hold its own water, manage its own waste, and not need shore power to survive the night. If you're running a 45-foot diesel pusher with six slide-outs and a residential refrigerator that dies without 30-amp service, Harvest Hosts stays are going to be a problem. Most host locations offer zero hookups. Some have electricity, but you can't count on it. A setup like a 27-foot travel trailer with 400 watts of solar and a 200Ah lithium battery bank is an example of a rig that handles a no-hookup night comfortably. If you're still figuring out the power side of boondocking, a solid [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentportfo-20) will change how confidently you manage overnight stays without hookups. (This site may earn a commission on qualifying purchases.)
 
 You're expected to be a patron. This is the part the membership page glosses over a little. Harvest Hosts operates on an implicit social contract: the business hosts you for free, and you buy something from them. A bottle of wine, a six-pack, some farm stand produce, a round of golf. The expectation isn't stated as a hard rule, but it's culturally baked in, and if you park at a family winery and leave without buying a single thing, you're being a jerk. Budget $20 to $40 per stop as a patron contribution, and think of it as what you'd otherwise spend on a campground fee.
 
@@ -45,17 +45,17 @@ The membership runs $99 per year for the standard tier (as of this writing, they
 
 On a per-stay basis, if you use Harvest Hosts 10 times in a year, you've paid roughly $10 per night in membership cost, plus your patron purchase. That's still well under $30 total per stay at most locations, versus the $45 to $75 you'd spend at an average private campground. If you're doing 20 or more Harvest Hosts nights a year, the math gets almost embarrassing in your favor.
 
-I tracked my usage over one 14-month stretch: 34 Harvest Hosts nights. My average spend per stop (patron purchase plus the prorated membership cost) was $19. The campgrounds I skipped would've averaged around $52 per night. That's roughly $1,100 saved, and honestly the stays were more memorable than any campground I'd have used instead.
+Here's a hypothetical example of how the math can work. Say you use Harvest Hosts for 34 nights over 14 months, and your average spend per stop, patron purchase plus the prorated membership cost, comes to $19. If the campgrounds you skipped would have averaged around $52 per night, that's $33 saved per night, or roughly $1,100 over 34 nights. To check your own numbers, track each stay's purchase, add your prorated membership cost, and compare the total to what a nearby campground would have charged.
 
 ## The Hosts Themselves: What the Experience Is Like on the Ground
 
-What surprised me most wasn't the savings. It was how good the actual stays are.
+The savings are only part of the appeal. The bigger surprise is how good the actual stays can be.
 
-I've stayed at a working apple orchard in the Finger Lakes where the owner spent 45 minutes showing me the pressing operation. I've parked behind a small museum in Kansas that had nothing to do with RVs but was fascinating. I've woken up in the middle of a lavender field in Oregon with nobody around for half a mile. These aren't experiences you stumble into at an RV park.
+The stays tend to be memorable in ways an RV park rarely is. A working apple orchard owner might offer a walk through the pressing operation. A small museum with nothing to do with RVs can turn out to be fascinating. A lavender farm can put you in the middle of a field with nobody around for half a mile. Read each host's listing for tours, tastings, or other activities, and ask when you check in. These aren't experiences you stumble into at an RV park.
 
 The booking process is straightforward: you browse hosts on the app or website, filter by location and amenities, and request a stay. The host confirms. You show up, check in, buy something, and you're done. Most interactions are warm and relaxed because these hosts opted into the program voluntarily. They want you there. The vibe is genuinely different from checking into a campground where you're just another site number.
 
-But I'll be honest about the variance. Some locations are incredible. Some are fine but unremarkable. A few have felt a little awkward, especially at busy wineries during tasting room hours when you can tell the staff wasn't expecting you or didn't quite know what to do with an RV parked in the back lot. The host quality is uneven, and the reviews on the app are genuinely useful for sorting this out. Read them. A location with 15 reviews averaging 4.8 stars is probably going to be great. A location with 2 reviews and a vague description, harder to predict.
+Expect some variance. Some locations are incredible. Some are fine but unremarkable. A few can feel a little awkward, especially at busy wineries during tasting room hours when the staff may not have been expecting you or may not know quite what to do with an RV parked in the back lot. The host quality is uneven, and the reviews on the app are genuinely useful for sorting this out. Read them. A location with 15 reviews averaging 4.8 stars is probably going to be great. A location with 2 reviews and a vague description is harder to predict.
 
 ## Harvest Hosts vs. Boondockers Welcome vs. Passport America
 
@@ -76,7 +76,7 @@ The Harvest Hosts Plus plan ($135/year as of 2024) bundles Harvest Hosts and Boo
 
 If you join and just browse casually, you'll use it three times a year and wonder if it was worth it. Here's how to actually extract value.
 
-**Plan your route around hosts, not the other way around.** The biggest shift in how I use the app was starting my route planning inside Harvest Hosts, then filling in the gaps with campgrounds. Instead of "I need to be in Asheville by Friday, let me find a campground Thursday night," it became "there's an incredible cidery 40 miles east of Asheville, let me structure Thursday around that."
+**Plan your route around hosts, not the other way around.** Start your route planning inside Harvest Hosts, then fill in the gaps with campgrounds. Instead of "I need to be in Asheville by Friday, let me find a campground Thursday night," try "there's an incredible cidery 40 miles east of Asheville, let me structure Thursday around that."
 
 **Book early, especially at popular locations.** A well-reviewed winery in wine country during fall harvest gets booked up fast. Don't assume you can book day-of.
 
@@ -86,7 +86,7 @@ If you join and just browse casually, you'll use it three times a year and wonde
 
 **Carry cash or be ready to buy intentionally.** Some farm stands are cash-only. Some small wineries are too. Don't be the person who shows up and has to awkwardly explain you only have Venmo.
 
-If you're doing a lot of Harvest Hosts nights without hookups, think about water filtration and power. I run an [inline water filter](https://www.amazon.com/s?k=rv+inline+water+filter&tag=contentportfo-20) anytime I'm filling from an unfamiliar source, and a [solar panel setup](https://www.amazon.com/s?k=rv+solar+panel+kit&tag=contentportfo-20) makes no-hookup nights genuinely comfortable rather than just survivable.
+If you're doing a lot of Harvest Hosts nights without hookups, think about water filtration and power. Run an [inline water filter](https://www.amazon.com/s?k=rv+inline+water+filter&tag=contentportfo-20) any time you're filling from an unfamiliar source, and consider a [solar panel setup](https://www.amazon.com/s?k=rv+solar+panel+kit&tag=contentportfo-20), which makes no-hookup nights genuinely comfortable rather than just survivable.
 
 ## Who This Is Actually For (And Who Should Skip It)
 
@@ -98,4 +98,4 @@ It's not a good fit if you need hookups every night. It's not ideal if you're tr
 
 I'm not saying that as a judgment. Different travel styles are real. But be honest with yourself about which category you fall into before you spend the $99.
 
-Five years after blowing off that conversation at the dump station in Tennessee, Harvest Hosts has become one of maybe three memberships I'd pay for without a second thought. The money math is straightforward, but the real value is harder to quantify: the stories you come home with, the people you meet, the nights that feel like something other than just logistics. If you're already living on the road or seriously planning to, it's worth the $99 to find out for yourself.
+For the right traveler, Harvest Hosts is one of the few memberships worth paying for without a second thought. The money math is straightforward, but the real value is harder to quantify: the stories you come home with, the people you meet, the nights that feel like something other than just logistics. If you're already living on the road or seriously planning to, it's worth the $99 to find out for yourself.

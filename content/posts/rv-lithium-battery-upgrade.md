@@ -37,7 +37,7 @@ Do the math on a typical setup. A lot of full-timers run 200Ah of AGM, which giv
 
 There's also the charging speed difference. AGMs accept charge slowly, especially in the final 20-30% of capacity. Lithium batteries charge fast and efficiently, which matters enormously if you're relying on solar or a generator you want to run for the shortest time possible.
 
-The weight difference is real and it matters. I replaced 400Ah of AGM in my Class C with 200Ah of lithium and dropped over 130 pounds from the rear compartment. My fuel economy improved slightly and my handling noticeably changed, especially on winding roads.
+The weight difference is real and it matters. Say you replace 400Ah of AGM with 200Ah of lithium. Since 400Ah of AGM only gives you about 200 usable amp-hours, the usable capacity is similar, but the weight can drop by well over 100 pounds in the rear compartment. Less weight back there can mean slightly better fuel economy and steadier handling on winding roads. Check your rig's cargo carrying capacity (CCC) sticker before and after, since battery weight counts against it.
 
 ## What to Actually Look for When Buying Lithium Batteries
 
@@ -45,7 +45,7 @@ You might be wondering whether all lithium batteries are created equal. They're 
 
 The chemistry you want is lithium iron phosphate, or LiFePO4. Not lithium cobalt oxide (the stuff in laptops and phones). LiFePO4 is thermally stable, meaning it doesn't carry the same fire risk that makes some people nervous about lithium. It also has a much longer cycle life, typically 2,000 to 5,000 cycles versus 300 to 500 for AGM.
 
-Here's what I tell people to look for specifically:
+Here's what to look for specifically:
 
 **Built-in Battery Management System (BMS).** This is non-negotiable. A BMS protects the battery from overcharge, over-discharge, short circuit, and excessive temperatures. Every reputable lithium battery for RV use should have one integrated. If a battery doesn't clearly state it has a BMS, walk away.
 
@@ -93,7 +93,7 @@ This is where things get real. The good news is that for most RVs with a standar
 
 **Step 3: Choose your battery bank size and brand.** Based on your audit and calculation, decide on your target capacity. Don't just match what you had in AGM. Remember the usable capacity difference means you might actually need fewer amp-hours than you think. A [Renogy 200Ah 12V LiFePO4 battery](https://www.amazon.com/s?k=renogy+200ah+lifepo4+lithium+battery&tag=contentportfo-20) is a solid mid-range option to consider. *(Note: this site may earn a commission on purchases.)*
 
-**Step 4: Upgrade your charger/converter if needed.** Check your existing unit's documentation. If it doesn't have a lithium charging profile, replace it now. The [AIMS Power lithium charger](https://www.amazon.com/s?k=AIMS+Power+lithium+battery+charger&tag=contentportfo-20) is one I've recommended to several people in my community with good results. *(Commissions may apply.)*
+**Step 4: Upgrade your charger/converter if needed.** Check your existing unit's documentation. If it doesn't have a lithium charging profile, replace it now. The [AIMS Power lithium charger](https://www.amazon.com/s?k=AIMS+Power+lithium+battery+charger&tag=contentportfo-20) is one option to compare, so check its output amperage and charge profile against your battery maker's specs. *(Commissions may apply.)*
 
 **Step 5: Check your solar charge controller.** If you're running solar, your charge controller also needs a lithium profile. Most MPPT controllers from the last five years have one. PWM controllers, especially older ones, may not.
 
@@ -113,8 +113,8 @@ Lithium batteries read voltage differently than AGM. Your existing battery gauge
 
 Cold weather genuinely matters. Below 32°F, do not charge your lithium batteries without a heating solution. If you're parked in freezing temps, either use a battery with a built-in heater, add an external battery blanket, or simply don't charge until temperatures rise. Discharging in cold is fine. Charging is the problem.
 
-You might get frustrated when your generator runs for only 45 minutes instead of two hours to top off the bank. That's actually the system working correctly. Lithium accepts charge so fast that you need less generator time. It took me a couple of weeks to stop second-guessing it.
+You might get frustrated when your generator runs for only 45 minutes instead of two hours to top off the bank. That's actually the system working correctly. Lithium accepts charge so fast that you need less generator time. If the shorter run time makes you doubt it, check your battery monitor: if it shows the bank at or near 100% and the charge current has tapered off, the job is done and you can shut the generator off.
 
 Your neighbors will occasionally ask why your generator isn't running. That question never gets old.
 
-The lithium upgrade isn't a magic fix for everything, but after eight years of full-timing, I can tell you it changed my daily experience more than almost any other single upgrade. Less generator noise, more freedom to park off-grid, and a battery monitor that actually tells me something useful. If you're serious about boondocking or long-term living in your rig, this is one of those upgrades you'll wonder how you ever managed without.
+The lithium upgrade isn't a magic fix for everything, but for full-timers it can change daily life more than almost any other single upgrade. Less generator noise, more freedom to park off-grid, and a battery monitor that actually tells you something useful. If you're serious about boondocking or long-term living in your rig, this is one of those upgrades you'll likely be glad you made.

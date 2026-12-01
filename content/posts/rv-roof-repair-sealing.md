@@ -25,7 +25,7 @@ author_title: "RV Maintenance"
 author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-If you've noticed a soft spot near your slide-out, a brown water stain creeping across your ceiling, or a smell somewhere between wet cardboard and mildew, something's wrong. What you might not know yet is how far the damage has actually gone. Roof leaks in RVs are sneaky. By the time you see evidence inside, water's often been sitting in your walls or subflooring for weeks, sometimes months. I've pulled back ceiling panels on rigs that looked totally fine from outside and found rot that went six inches in every direction from a pinhole-sized crack in the sealant. That's the bad news. The good news is that sealing an RV roof is genuinely a DIY job, and catching it early makes an enormous difference.
+If you've noticed a soft spot near your slide-out, a brown water stain creeping across your ceiling, or a smell somewhere between wet cardboard and mildew, something's wrong. What you might not know yet is how far the damage has actually gone. Roof leaks in RVs are sneaky. By the time you see evidence inside, water's often been sitting in your walls or subflooring for weeks, sometimes months. A rig can look totally fine from outside while a pinhole-sized crack in the sealant lets water spread rot through the panels and framing behind the ceiling. That's the bad news. The good news is that sealing an RV roof is genuinely a DIY job, and catching it early makes an enormous difference.
 
 ## Understanding What Kind of Roof You Have
 
@@ -37,7 +37,7 @@ If you've noticed a soft spot near your slide-out, a brown water stain creeping 
 | Aluminum | Metallic | Pinholes, seam separation | Aluminum-compatible | EternaBond tape, sealant |
 | Dicor-coated | Varies (coated membrane) | Same as base material | Match base material | Original coating type |
 
-Before you buy a single tube of sealant, you need to know your roof material. This sounds obvious, but I've talked to people who slapped the wrong product on their roof and made the situation worse. There are four main types you'll encounter.
+Before you buy a single tube of sealant, you need to know your roof material. This sounds obvious, but a wrong guess is a common way to make a leak worse, because a product that doesn't bond to your membrane can peel, trap water, or damage the surface. There are four main types you'll encounter.
 
 **TPO and EPDM rubber** are the most common on modern rigs. TPO is a white or light gray thermoplastic membrane. EPDM is usually darker gray or black, more rubbery in texture, and has been around since the 1980s. Both are relatively forgiving to repair.
 
@@ -51,7 +51,7 @@ Run your hand across the roof (carefully, more on that in a minute) and look at 
 
 ## Where Leaks Actually Come From
 
-Here's what I tell people who ask me to help them track down a leak: water never enters where it exits. The stain on your ceiling might be two feet away from the actual breach. But RV roofs leak in predictable places, which makes inspection manageable.
+Here's the rule to keep in mind when tracking down a leak: water rarely enters where it shows up inside. The stain on your ceiling might be two feet away from the actual breach, so trace it back uphill and along the roof seams toward the nearest penetration. RV roofs also leak in predictable places, which makes inspection manageable.
 
 **Sealant around every penetration.** Every vent, skylight, A/C unit, antenna, and solar panel mount is a hole in your roof. Each one is sealed with caulk that dries out, shrinks, and cracks over time, usually in three to five years depending on your climate. Desert heat and UV exposure speed this up dramatically.
 
@@ -127,7 +127,7 @@ If your membrane is aged and the entire surface looks worn, a liquid RV roof coa
 
 A basic resealing job you do yourself might run $50-150 in materials. A full rubber roof replacement at a dealership or RV repair shop can run $3,000 to $8,000 depending on the rig size. If there's subfloor rot involved, add more.
 
-Here's the calculus I give people: if the damage is isolated to failed sealant with no structural rot underneath, DIY is a reasonable call. If you're finding soft spots in the roof decking, water damage in walls, or any sign of delamination on the exterior sidewalls, get a professional involved before you seal over the top of a bigger problem. Sealing over wet rot accelerates the damage. The moisture gets trapped and has nowhere to go.
+Here's a simple way to decide: if the damage is isolated to failed sealant with no structural rot underneath, DIY is a reasonable call. If you're finding soft spots in the roof decking, water damage in walls, or any sign of delamination on the exterior sidewalls, get a professional involved before you seal over the top of a bigger problem. Sealing over wet rot accelerates the damage. The moisture gets trapped and has nowhere to go.
 
 A moisture meter is genuinely useful here. You can get a basic one for under $20 and probe the ceiling and wall panels near any stain to see if moisture is still present. If readings are high, you haven't found the source yet.
 

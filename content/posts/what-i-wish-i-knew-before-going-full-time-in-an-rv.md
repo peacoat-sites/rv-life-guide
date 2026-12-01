@@ -70,7 +70,7 @@ Mail forwarding services (America's Mailbox, Escapees Mail Service, and St. Bren
 
 Health insurance is where this gets genuinely hard. If you're under 65 and not covered through a remote employer, your options are ACA marketplace plans, which are often cheaper than you'd expect if your income is modest, or a health-sharing ministry, which is not insurance but can work for generally healthy people who want catastrophic coverage. It's complicated, the costs vary enormously by state and income, and reasonable choices can still backfire. Talk to an independent insurance broker who specializes in nomad coverage before you commit to anything.
 
-## Solar and Batteries: The Upgrade That Actually Changed My Life
+## Solar and Batteries: The Upgrade With the Biggest Impact
 
 I resisted going solar for two full years because I thought it was a luxury for people who had more money than sense. I was wrong, and it cost me probably $4,000 in campground fees over those two years because I kept paying for hookups I didn't need.
 

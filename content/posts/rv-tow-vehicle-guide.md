@@ -41,7 +41,7 @@ Here are the four specs you need to know before you buy anything:
 
 **Tongue Weight Capacity:** Every hitch has a tongue weight rating. Every truck has one too. Both matter, and you need to stay under both.
 
-The most common mistake I see: someone buys a half-ton truck, loads it with two adults, 500 lbs of gear, a 400 lb weight distribution hitch, then hooks up a trailer with 1,200 lbs of tongue weight. The payload's blown before they leave the driveway.
+The most common mistake is stacking up loads without adding them together. For example, say someone buys a half-ton truck with a 2,000 lb payload, loads it with two adults (about 350 lbs combined in this example), 500 lbs of gear, and a 400 lb weight distribution hitch, then hooks up a trailer with 1,200 lbs of tongue weight. That adds up to 2,450 lbs, which is 450 lbs over the payload before leaving the driveway. Run this addition with your own numbers before you buy.
 
 ## Half-Ton, Three-Quarter-Ton, or One-Ton: What Do You Actually Need?
 

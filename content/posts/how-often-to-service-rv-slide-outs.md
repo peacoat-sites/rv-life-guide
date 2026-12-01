@@ -108,7 +108,7 @@ Result: Roller replaced in two hours, $220 including labor. If he'd run it for a
 
 ---
 
-## The Products I Actually Use
+## The Products Actually Worth Using
 
 I'm not going to list twelve options. Here's what's in my bay right now.
 
