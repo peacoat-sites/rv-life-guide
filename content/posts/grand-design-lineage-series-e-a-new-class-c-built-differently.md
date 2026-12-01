@@ -71,7 +71,7 @@ Grand Design entering the Class C market at the exact moment the segment is unde
 - [Grand Design RV Unveils the All-New Lineage Series E (GlobeNewswire)](https://www.globenewswire.com/news-release/2026/07/08/3324216/0/en/grand-design-rv-unveils-the-all-new-lineage-series-e-redefining-innovation-in-motorized-rv-travel.html) (July 8, 2026)
 - [Grand Design RV Launches Lineage Series E Class C Motorhome (Camper Report)](https://camperreport.com/grand-design-rv-launches-lineage-series-e-class-c-motorhome/) (July 8, 2026)
 - [Grand Design's Lineage Series E Motorhome Debuts With Features the Class C Market Hasn't Seen Before (autoevolution)](https://www.autoevolution.com/news/grand-design-s-lineage-series-e-motorhome-debuts-with-features-the-class-c-market-hasn-t-seen-before-272630.html) (July 2026)
-- [Grand Design Reveals New Lineage Series E (RV PRO)](https://rv-pro.com/news/grand-design-reveals-new-lineage-series-e/) (July 8, 2026)
+- [RV PRO, Grand Design Reveals New Lineage Series E](https://rv-pro.com/news/grand-design-reveals-new-lineage-series-e/): Trade news on Grand Design's new Lineage Series E launch
 - [RV News – RV Industry in Peril? – July 2026 (John Marucci)](https://johnmarucci.com/2026/07/02/rv-news-rv-industry-in-peril-july-2026/) (July 2, 2026)
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

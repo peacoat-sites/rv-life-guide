@@ -102,11 +102,10 @@ For full-timers running in areas with solid cell coverage, enabling live traffic
 
 ## Sources
 
-- Garmin Ltd.: Product documentation and vehicle profile setup guides for the RV 895, RV 1095, and RV 795 series (available at garmin.com/en-US/c/sports-recreation/recreational-vehicles/)
-- Federal Highway Administration (FHWA): Bridge and tunnel clearance data standards, available through the National Bridge Inventory at fhwa.dot.gov
-- Rand McNally: RV GPS product specifications and map update policies at randmcnally.com/rvgps
-- ALK Technologies (makers of CoPilot): CoPilot RV app documentation and vehicle profile configuration at copilot.com
-- RV Industry Association (RVIA): RV dimension standards and GVWR placard requirements referenced in owner documentation for all RVIA-certified RVs
+- [Garmin RV 895 / RV 1095 Owner's Manual](https://www8.garmin.com/manuals/webhelp/GUID-03E29042-23C8-4418-8521-2AAEA94C7400/EN-US/RV-Camper_895_1095_OM_EN-US.pdf): Official Garmin manual including vehicle profile setup.
+- [Federal Highway Administration (FHWA)](https://www.fhwa.dot.gov): Federal agency site; source for bridge and tunnel clearance information.
+- [Rand McNally: RV GPS updates FAQ](https://www.randmcnally.com/support/faqs/what-updates-are-included-with-my-rv-gps-and-how-often-are-they-available): Rand McNally support page on what updates RV GPS units include and how often they are available.
+- [RV Industry Association (RVIA)](https://www.rvia.org/): Trade association for the RV industry; resources on RV standards and certification.
 
 ---
 

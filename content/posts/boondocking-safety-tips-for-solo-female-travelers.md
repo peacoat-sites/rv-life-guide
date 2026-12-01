@@ -90,11 +90,10 @@ Planning your power carefully eliminates a whole category of anxiety. Knowing yo
 
 ## Sources
 
-- **Bureau of Land Management (BLM)**: Recreation and dispersed camping rules, available at blm.gov; look up specific field office regulations for areas you plan to visit.
-- **National Fire Protection Association (NFPA)**: NFPA 1192, Standard on Recreational Vehicles, covers CO detector requirements and placement.
-- **Garmin**: inReach product documentation and satellite plan details at garmin.com/inReach.
-- **Freecampsites.net**: User-submitted free and dispersed camping locations with recent condition reports.
-- **National Park Service (NPS)**: Firearms policy on federal lands, nps.gov/subjects/law/firearms.htm.
+- [Bureau of Land Management (BLM)](https://www.blm.gov/): Official BLM site; look up recreation and dispersed camping rules for specific field offices in areas you plan to visit.
+- [National Fire Protection Association (NFPA)](https://www.nfpa.org/): Publisher of NFPA 1192, Standard on Recreational Vehicles, which covers CO detector requirements and placement.
+- [Garmin inReach Satellite Communicators](https://www.garmin.com/en-US/c/outdoor-recreation/satellite-communicators/): Garmin inReach product information and satellite plan details.
+- [Freecampsites.net](https://freecampsites.net/): User-submitted free and dispersed camping locations with recent condition reports.
 
 ---
 

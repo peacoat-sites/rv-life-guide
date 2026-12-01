@@ -47,6 +47,5 @@ State DOTs adjust these codes periodically, and special permits can raise severa
 
 ## Sources
 
-- State Department of Transportation size-and-weight codes, all 50 states plus DC (2026)
 - [Federal Highway Administration: vehicle size and weight regulations](https://ops.fhwa.dot.gov/freight/sw/) (current)
 - [RV Industry Association: maximum RV length by state reference](https://www.rvia.org/) (2026)

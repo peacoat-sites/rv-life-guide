@@ -149,4 +149,3 @@ RV maintenance isn't a mystery. It doesn't have to be a financial nightmare. It 
 ## Sources
 
 - [AI25.Studio Studio](https://www.pexels.com/@ai25studioai)
-- Hey, plan on spending another $3,000 to $5,000 a year just keeping this thing running right. For

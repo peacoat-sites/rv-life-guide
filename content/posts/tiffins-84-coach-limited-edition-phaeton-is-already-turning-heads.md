@@ -72,6 +72,6 @@ The 84-unit run will sell. That part isn't really in question. The question is w
 - [VIDEO: Walkthrough of the Bob Tiffin Limited Edition Phaeton, RV News](https://www.rvnews.com/video-walkthrough-of-the-bob-tiffin-limited-edition-phaeton/) (November 20, 2026)
 - [RV News Roundup: Limited-Edition Tiffin, New Truck Campers, and Dark Sky Award, Camper Report](https://camperreport.com/rv-news-tiffin-bunkhouse-dark-sky/) (November 13, 2026)
 - [RV News: Tiffin Reveals Limited Edition Phaeton, RV.com](https://rv.com/rv/rv-news-tiffin-reveals-limited-edition-phaeton-ford-has-a-one-off-expedition-overland-vehicle-and-more/) (November 13, 2026)
-- [Tiffin Motorhomes Honors Founder With Limited Edition Phaeton, RV Pro](https://rv-pro.com/news/tiffin-motorhomes-honors-founder-with-limited-edition-phaeton/) (November 10, 2026)
+- [RV PRO, Tiffin Motorhomes Honors Founder With Limited Edition Phaeton](https://rv-pro.com/news/tiffin-motorhomes-honors-founder-with-limited-edition-phaeton/): Report on the Bob Tiffin limited edition Phaeton
 
 *Photo: [Rockwell branding agency](https://www.pexels.com/@rockwell-branding-agency-85164430) via Pexels*

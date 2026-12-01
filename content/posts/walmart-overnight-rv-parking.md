@@ -83,9 +83,8 @@ Here's a comparison of what Walmart overnight offers versus a few common alterna
 
 - [Freecampsites.net](https://freecampsites.net): Community-sourced database of free and low-cost camping spots including Walmart locations, updated by user reports
 - [Campendium](https://www.campendium.com): User review platform for RV camping spots with verified Walmart overnight reports and recent approval/denial data
-- Walmart Corporate Communications: Official stance confirms overnight parking policy is set at the store-manager and local-ordinance level, not corporate
 - [RV Life App](https://rvlife.com): Trip planning platform with Walmart and free camping filter; data aggregated from community members as of 2026
-- National Conference of State Legislatures (NCSL): Tracking of state and municipal vehicle habitation and anti-camping ordinances, relevant to overnight parking eligibility
+- [National Conference of State Legislatures (NCSL)](https://www.ncsl.org/): Legislative news, studies and analysis on state policy, including vehicle habitation and anti-camping ordinances.
 
 ---
 

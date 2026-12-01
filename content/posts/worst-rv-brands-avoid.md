@@ -93,11 +93,9 @@ Where this goes wrong: buyers get emotionally attached to a unit before the insp
 
 ## Sources
 
-- [RV Consumer Group]: Independent ratings and owner surveys on RV quality by brand and model line
-- [NRVIA (National RV Inspectors Association)]: Certifying body for RV inspectors; nrvia.org has a searchable inspector directory
-- [NHTSA (National Highway Traffic Safety Administration)]: Federal recall database covering motorhomes and towed vehicles
-- [iRV2 Forums]: Large owner community with model-specific threads documenting real-world defects and warranty experiences
-- [RV Talk Forums]: Owner discussions covering brand reliability, dealer experiences, and repair documentation
+- [NRVIA (National RV Inspectors Association)](https://nrvia.org/): Organization for RV inspectors and inspector certification.
+- [NHTSA (National Highway Traffic Safety Administration)](https://www.nhtsa.gov): Federal agency site with vehicle safety recall information.
+- [RV Talk Forums](https://www.rvtalk.com): RV owner discussion forums covering brands, dealer experiences and repairs.
 
 ---
 

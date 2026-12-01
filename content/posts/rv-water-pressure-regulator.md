@@ -84,7 +84,6 @@ Store your regulator in a small zip-lock bag inside a dedicated hookup kit bin, 
 - [Watts Water Technologies Product Documentation](https://www.watts.com): Specifications and pressure ratings for LF263A and residential pressure regulators.
 - [Camco Manufacturing Product Data](https://www.camco.net): Flow-through regulator specs and recommended replacement intervals.
 - [International Plumbing Code (IPC) 2024 Edition](https://www.iccsafe.org): Residential water supply pressure standards used as reference baseline for RV systems.
-- Woodall's Campground Directory (current as of July 2026): Field data on campground hookup infrastructure variability across U.S. parks.
 
 ---
 

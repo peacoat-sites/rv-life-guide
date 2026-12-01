@@ -74,6 +74,6 @@ The honest summary is this: the conditions that make RV camping a legitimate Wor
 - [How to Avoid FIFA World Cup Hotel Prices and See the Games by RV, Matador Network](https://matadornetwork.com/read/fifa-world-cup-by-rv/) (November 25, 2025)
 - [Plan an Epic RV Road Trip for 2026 Soccer, Outdoorsy](https://www.outdoorsy.com/blog/rv-soccer-road-trip) (May 5, 2026)
 - [Top 10 RV Industry News of June 2026, Go RV Rentals](https://gorvrentals.com/blog/latest-rv-news-june-2026) (June 2026)
-- [Upcoming FIFA World Cup Triples RV Park Supply Near US Host Cities, RV PRO](https://rv-pro.com/news/upcoming-fifa-world-cup-triples-rv-park-supply-near-us-host-cities/) (May 20, 2026)
+- [RV PRO, Upcoming FIFA World Cup Triples RV Park Supply Near US Host Cities](https://rv-pro.com/news/upcoming-fifa-world-cup-triples-rv-park-supply-near-us-host-cities/): Report on RV park supply near World Cup host cities
 
 *Photo: [KEREM TAŞER](https://www.pexels.com/@keremtaser) via Pexels*

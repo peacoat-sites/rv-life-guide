@@ -100,7 +100,6 @@ A common surprise in cold climates is a solar charge controller producing plenty
 - [Victron Energy MPPT Solar Charger Manual](https://www.victronenergy.com): Charge algorithm documentation, lithium battery profiles, Orion DC-DC specs
 - [NFPA 1192 Standard on Recreational Vehicles](https://www.nfpa.org): Electrical installation standards relevant to van and RV builds
 - [Renogy Product Specifications and User Guides](https://www.renogy.com): Current pricing and technical specs for solar panels, charge controllers, and DC-DC chargers
-- Bloomfield, J. et al., "Cycle Performance of LiFePO4 Cells Under Partial State of Charge" (Journal of Power Sources, 2021): Empirical cycle data for LFP chemistry under real-world partial charge conditions
 
 ---
 

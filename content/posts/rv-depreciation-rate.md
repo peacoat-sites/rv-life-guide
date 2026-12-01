@@ -91,11 +91,7 @@ Brand choice at purchase matters for resale. Thor, Coachmen, and Forest River mi
 
 ## Sources
 
-- NADA Guides (RV Valuations, 2026): Industry-standard vehicle pricing resource used by dealers and banks for RV loan and resale valuation.
-- RV Industry Association (RVIA) Annual Industry Report (2025): Annual production, sales, and market data for the U.S. RV industry.
-- J.D. Power RV Dependability Study (2025): Brand-level reliability ratings for motorized and towable RVs; influences resale value by brand reputation.
-- iRV2 Forums Resale Value Discussion Threads (ongoing, 2024-2026): Aggregated real-world sale data from full-time RV owners documenting actual transaction prices.
-- Black Book RV Value Report (Q2 2026): Wholesale and retail used RV pricing trends by class and model year.
+- [RV Industry Association (2025), RV Shipments End 2025](https://www.rvia.org/reports-trends/rv-shipment-reports/2025-12/rv-shipments-end-2025-342220-units-modest-25-growth-over-2024): RVIA shipment report; 342,220 wholesale units in 2025.
 
 ---
 

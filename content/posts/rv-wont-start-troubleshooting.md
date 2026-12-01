@@ -103,8 +103,8 @@ Check the negative battery terminal first. It should be tight and clean. Then fo
 ## Sources
 
 - [RV Industry Association (RVIA)](https://www.rvia.org): Industry data including technician survey findings on common failure categories.
-- [Cummins Engine Service Manual, ISB/ISC/ISL series]: Manufacturer documentation on diesel priming procedures and fault modes.
-- [Freightliner Custom Chassis Owner's Manual, XC/XCR chassis]: Start-inhibit conditions, sensor fault behavior, and chassis wiring diagrams.
+- [Cummins ISC/ISL Service Manual (CM2150)](https://www.truckmanuals.com/product/cummins-isc-isl-service-manual-cm2150/): Third-party listing of a Cummins service manual for ISC/ISL engines with fuel system content.
+- [Freightliner Custom Chassis, Recreational Vehicle Chassis Maintenance Manual](https://dtnacontent-dtna.prd.freightliner.com/content/dam/public/dtna-servicelit/dtna/pdfs/en_us/fccc/manuals/Recreational%20Vehicle%20Chassis%20Maintenance%20Manual_.pdf): Official Freightliner maintenance manual for RV chassis.
 - [NOCO Company product documentation](https://no.co): Jump starter ratings and compatibility for diesel applications.
 - [Battery Council International (BCI)](https://batterycouncil.org): Battery testing standards and CCA rating methodology.
 

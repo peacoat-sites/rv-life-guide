@@ -70,7 +70,7 @@ The market right now is confusing precisely because it has two things happening 
 
 ## Sources
 
-- [Pre-Owned RV Prices Up 23% YOY, NPA Reports](https://rv-pro.com/news/pre-owned-rv-prices-up-23-yoy-npa-reports/) (November 4, 2026)
+- [RV PRO, Pre-Owned RV Prices Up 23% YOY, NPA Reports](https://rv-pro.com/news/pre-owned-rv-prices-up-23-yoy-npa-reports/): Report on NPA pre-owned RV price data
 - [NPA Report Finds Higher Wholesale Prices Slowing in Fall](https://www.rvnews.com/npa-report-finds-higher-wholesale-prices-slowing-in-fall/) (November 2026)
 - [NPA Pre-Owned RV Reports (November 2026)](https://www.npauctions.com/cp/npa-rv-preowned-report) (November 2026)
 - [2026 RV Regulations: What's New for RV Owners and Renters](https://rvshare.com/blog/new-rv-regulations/) (2026)

@@ -94,14 +94,6 @@ Scenario: Say your slideout motor won't retract and you assume the motor has fai
 
 Scenario: Different situation, a full-time family in a 2020 Grand Design Solitude. Refrigerator randomly stopping on electric mode while plugged in at a campground. Action taken: plugged in Progressive Industries surge protector, discovered campground voltage was dropping to 104V in the afternoons during peak AC demand. Result: they moved to a different site with a direct-run pedestal, problem gone. Zero parts cost.
 
-## Sources
-
-- [RV Industry Association (2024)]: Member survey data on roadside service call categories, citing electrical failures as the leading cause at approximately 70% of calls.
-- [Lippert Components Technical Bulletin (2023)]: Internal analysis attributing 38-42% of reported 12V failures to corroded or loose battery terminals requiring no parts replacement.
-- [National Fire Protection Association (2022)]: "Home Structure Fires" and RV fire analysis report identifying electrical distribution and lighting failures as responsible for approximately 29% of RV fires.
-- [Progressive Dynamics, Inc.]: Manufacturer documentation on converter charging profiles and voltage specifications for WFCO and PD converter comparison.
-- [Victron Energy product documentation (2025-2026)]: Inverter/charger specifications and installation guidelines for MultiPlus and Phoenix series units.
-
 ---
 
 The electrical stuff will keep coming up. That's just RV life. But once you understand the logic of it, most problems stop being mysterious and start being just another thing you can handle yourself on a Tuesday afternoon at a campground in the middle of nowhere. Which, honestly, is a pretty good feeling.
