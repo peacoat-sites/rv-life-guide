@@ -51,6 +51,7 @@
   {
     "label": "National Park Crowds by Month",
     "url": "/national-park-crowds-by-month/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "national park",
