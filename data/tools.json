@@ -47,5 +47,18 @@
       "capacity"
     ],
     "desc": "Check whether your vehicle can safely tow the trailer you want."
+  },
+  {
+    "label": "National Park Crowds by Month",
+    "url": "/national-park-crowds-by-month/",
+    "icon": "📊",
+    "match": [
+      "national park",
+      "campground",
+      "crowd",
+      "trip",
+      "reservation"
+    ],
+    "desc": "Busiest and quietest months for all 63 national parks."
   }
 ]

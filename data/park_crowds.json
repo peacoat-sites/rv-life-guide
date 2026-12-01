@@ -1,0 +1,747 @@
+{
+ "title": "National Park Crowds by Month, 2025",
+ "as_of": "NPS visitor use statistics for 2025 and 2024, retrieved 2026-12-01",
+ "source": "National Park Service Visitor Use Statistics (IRMA)",
+ "source_url": "https://irma.nps.gov/Stats/",
+ "findings": [
+  "The 63 national parks recorded 93.9 million recreation visits in 2025, down 0.4% from 2024. All National Park Service sites combined drew 323.0 million.",
+  "Busiest parks in 2025: Great Smoky Mountains (11.5 million), Zion (5.0 million), Yellowstone (4.8 million).",
+  "July is the peak month across the parks, with 15% of the year's visits; January is the quietest at 3%. June through August together account for 41%.",
+  "Summer crowding is most extreme at Denali (79%), Crater Lake (70%), Mount Rainier (68%), where that share of the year's visits arrives in June, July and August.",
+  "Summer is not peak season everywhere: 7 of the 20 most-visited parks were busiest outside June through August, including Great Smoky Mountains (October), Zion (May), Grand Canyon (May), Joshua Tree (March)."
+ ],
+ "bars": {
+  "title": "Most-visited national parks, 2025 (millions of recreation visits)",
+  "items": [
+   {
+    "label": "Great Smoky Mountains",
+    "value": 11.53,
+    "display": "11.5M"
+   },
+   {
+    "label": "Zion",
+    "value": 4.98,
+    "display": "5.0M"
+   },
+   {
+    "label": "Yellowstone",
+    "value": 4.76,
+    "display": "4.8M"
+   },
+   {
+    "label": "Grand Canyon",
+    "value": 4.43,
+    "display": "4.4M"
+   },
+   {
+    "label": "Yosemite",
+    "value": 4.28,
+    "display": "4.3M"
+   },
+   {
+    "label": "Rocky Mountain",
+    "value": 4.17,
+    "display": "4.2M"
+   },
+   {
+    "label": "Acadia",
+    "value": 4.08,
+    "display": "4.1M"
+   },
+   {
+    "label": "Grand Teton",
+    "value": 3.8,
+    "display": "3.8M"
+   },
+   {
+    "label": "Olympic",
+    "value": 3.58,
+    "display": "3.6M"
+   },
+   {
+    "label": "Glacier",
+    "value": 3.14,
+    "display": "3.1M"
+   },
+   {
+    "label": "Cuyahoga Valley",
+    "value": 3.03,
+    "display": "3.0M"
+   },
+   {
+    "label": "Joshua Tree",
+    "value": 2.93,
+    "display": "2.9M"
+   }
+  ]
+ },
+ "note": "Recreation visits are the National Park Service's official count of entries for recreation, so one person entering on three days counts three times. Peak share is the busiest month's share of the year's visits. Summer share covers June through August. The quietest month is often quiet for a reason, such as closed roads, snow or extreme heat, so check the park's own site for road, campground and weather conditions before you go. Large one-year swings at a single park can reflect wildfire, road work, closures or a change in how the park counts visitors.",
+ "search_placeholder": "Search a park or state…",
+ "columns": [
+  {
+   "key": "park",
+   "label": "National park",
+   "primary": true
+  },
+  {
+   "key": "state",
+   "label": "State"
+  },
+  {
+   "key": "tot",
+   "label": "Visits 2025"
+  },
+  {
+   "key": "chg",
+   "label": "vs 2024"
+  },
+  {
+   "key": "peak",
+   "label": "Busiest month"
+  },
+  {
+   "key": "peak_sh",
+   "label": "Peak share"
+  },
+  {
+   "key": "summer",
+   "label": "Summer share"
+  },
+  {
+   "key": "low",
+   "label": "Quietest month"
+  }
+ ],
+ "rows": [
+  {
+   "park": "Great Smoky Mountains",
+   "state": "TN, NC",
+   "tot": "11,527,939",
+   "chg": "-5%",
+   "peak": "October",
+   "peak_sh": "14%",
+   "summer": "33%",
+   "low": "January"
+  },
+  {
+   "park": "Zion",
+   "state": "UT",
+   "tot": "4,984,525",
+   "chg": "+1%",
+   "peak": "May",
+   "peak_sh": "12%",
+   "summer": "32%",
+   "low": "January"
+  },
+  {
+   "park": "Yellowstone",
+   "state": "WY, MT, ID",
+   "tot": "4,762,988",
+   "chg": "+0%",
+   "peak": "July",
+   "peak_sh": "20%",
+   "summer": "58%",
+   "low": "November"
+  },
+  {
+   "park": "Grand Canyon",
+   "state": "AZ",
+   "tot": "4,430,653",
+   "chg": "-10%",
+   "peak": "May",
+   "peak_sh": "11%",
+   "summer": "30%",
+   "low": "January"
+  },
+  {
+   "park": "Yosemite",
+   "state": "CA",
+   "tot": "4,278,413",
+   "chg": "+4%",
+   "peak": "July",
+   "peak_sh": "14%",
+   "summer": "42%",
+   "low": "February"
+  },
+  {
+   "park": "Rocky Mountain",
+   "state": "CO",
+   "tot": "4,171,431",
+   "chg": "+0%",
+   "peak": "July",
+   "peak_sh": "18%",
+   "summer": "49%",
+   "low": "January"
+  },
+  {
+   "park": "Acadia",
+   "state": "ME",
+   "tot": "4,079,318",
+   "chg": "+3%",
+   "peak": "August",
+   "peak_sh": "21%",
+   "summer": "56%",
+   "low": "February"
+  },
+  {
+   "park": "Grand Teton",
+   "state": "WY",
+   "tot": "3,800,648",
+   "chg": "+5%",
+   "peak": "July",
+   "peak_sh": "21%",
+   "summer": "58%",
+   "low": "January"
+  },
+  {
+   "park": "Olympic",
+   "state": "WA",
+   "tot": "3,584,187",
+   "chg": "-4%",
+   "peak": "August",
+   "peak_sh": "16%",
+   "summer": "41%",
+   "low": "January"
+  },
+  {
+   "park": "Glacier",
+   "state": "MT",
+   "tot": "3,136,557",
+   "chg": "-2%",
+   "peak": "July",
+   "peak_sh": "24%",
+   "summer": "66%",
+   "low": "February"
+  },
+  {
+   "park": "Cuyahoga Valley",
+   "state": "OH",
+   "tot": "3,025,325",
+   "chg": "+4%",
+   "peak": "August",
+   "peak_sh": "13%",
+   "summer": "35%",
+   "low": "February"
+  },
+  {
+   "park": "Joshua Tree",
+   "state": "CA",
+   "tot": "2,932,644",
+   "chg": "-2%",
+   "peak": "March",
+   "peak_sh": "14%",
+   "summer": "15%",
+   "low": "July"
+  },
+  {
+   "park": "Indiana Dunes",
+   "state": "IN",
+   "tot": "2,629,497",
+   "chg": "-3%",
+   "peak": "June",
+   "peak_sh": "16%",
+   "summer": "47%",
+   "low": "February"
+  },
+  {
+   "park": "Hot Springs",
+   "state": "AR",
+   "tot": "2,494,611",
+   "chg": "+1%",
+   "peak": "June",
+   "peak_sh": "14%",
+   "summer": "36%",
+   "low": "January"
+  },
+  {
+   "park": "Gateway Arch",
+   "state": "MO",
+   "tot": "2,209,028",
+   "chg": "-14%",
+   "peak": "July",
+   "peak_sh": "22%",
+   "summer": "46%",
+   "low": "January"
+  },
+  {
+   "park": "Bryce Canyon",
+   "state": "UT",
+   "tot": "1,967,367",
+   "chg": "-21%",
+   "peak": "September",
+   "peak_sh": "13%",
+   "summer": "36%",
+   "low": "January"
+  },
+  {
+   "park": "New River Gorge",
+   "state": "WV",
+   "tot": "1,958,440",
+   "chg": "+8%",
+   "peak": "August",
+   "peak_sh": "14%",
+   "summer": "41%",
+   "low": "January"
+  },
+  {
+   "park": "Hawaii Volcanoes",
+   "state": "HI",
+   "tot": "1,877,854",
+   "chg": "+31%",
+   "peak": "January",
+   "peak_sh": "10%",
+   "summer": "27%",
+   "low": "October"
+  },
+  {
+   "park": "Shenandoah",
+   "state": "VA",
+   "tot": "1,682,152",
+   "chg": "-2%",
+   "peak": "October",
+   "peak_sh": "20%",
+   "summer": "34%",
+   "low": "January"
+  },
+  {
+   "park": "Mount Rainier",
+   "state": "WA",
+   "tot": "1,635,342",
+   "chg": "+1%",
+   "peak": "August",
+   "peak_sh": "26%",
+   "summer": "68%",
+   "low": "February"
+  },
+  {
+   "park": "Arches",
+   "state": "UT",
+   "tot": "1,511,740",
+   "chg": "+3%",
+   "peak": "May",
+   "peak_sh": "13%",
+   "summer": "32%",
+   "low": "January"
+  },
+  {
+   "park": "Capitol Reef",
+   "state": "UT",
+   "tot": "1,388,476",
+   "chg": "-2%",
+   "peak": "May",
+   "peak_sh": "16%",
+   "summer": "29%",
+   "low": "January"
+  },
+  {
+   "park": "Sequoia",
+   "state": "CA",
+   "tot": "1,378,337",
+   "chg": "+5%",
+   "peak": "July",
+   "peak_sh": "15%",
+   "summer": "40%",
+   "low": "February"
+  },
+  {
+   "park": "Death Valley",
+   "state": "CA, NV",
+   "tot": "1,320,134",
+   "chg": "-8%",
+   "peak": "April",
+   "peak_sh": "11%",
+   "summer": "20%",
+   "low": "June"
+  },
+  {
+   "park": "Redwood",
+   "state": "CA",
+   "tot": "1,202,480",
+   "chg": "+93%",
+   "peak": "June",
+   "peak_sh": "18%",
+   "summer": "49%",
+   "low": "December"
+  },
+  {
+   "park": "Badlands",
+   "state": "SD",
+   "tot": "1,139,361",
+   "chg": "+4%",
+   "peak": "July",
+   "peak_sh": "20%",
+   "summer": "59%",
+   "low": "January"
+  },
+  {
+   "park": "Haleakala",
+   "state": "HI",
+   "tot": "853,711",
+   "chg": "+17%",
+   "peak": "July",
+   "peak_sh": "11%",
+   "summer": "29%",
+   "low": "October"
+  },
+  {
+   "park": "Saguaro",
+   "state": "AZ",
+   "tot": "847,749",
+   "chg": "-10%",
+   "peak": "March",
+   "peak_sh": "16%",
+   "summer": "13%",
+   "low": "August"
+  },
+  {
+   "park": "Canyonlands",
+   "state": "UT",
+   "tot": "796,057",
+   "chg": "-3%",
+   "peak": "May",
+   "peak_sh": "15%",
+   "summer": "27%",
+   "low": "January"
+  },
+  {
+   "park": "Kings Canyon",
+   "state": "CA",
+   "tot": "779,791",
+   "chg": "+11%",
+   "peak": "July",
+   "peak_sh": "16%",
+   "summer": "47%",
+   "low": "February"
+  },
+  {
+   "park": "Everglades",
+   "state": "FL",
+   "tot": "778,198",
+   "chg": "+5%",
+   "peak": "March",
+   "peak_sh": "13%",
+   "summer": "23%",
+   "low": "October"
+  },
+  {
+   "park": "Glacier Bay",
+   "state": "AK",
+   "tot": "740,044",
+   "chg": "+1%",
+   "peak": "July",
+   "peak_sh": "22%",
+   "summer": "62%",
+   "low": "February"
+  },
+  {
+   "park": "Theodore Roosevelt",
+   "state": "ND",
+   "tot": "729,893",
+   "chg": "-0%",
+   "peak": "July",
+   "peak_sh": "21%",
+   "summer": "60%",
+   "low": "January"
+  },
+  {
+   "park": "Mammoth Cave",
+   "state": "KY",
+   "tot": "660,734",
+   "chg": "-12%",
+   "peak": "July",
+   "peak_sh": "16%",
+   "summer": "42%",
+   "low": "October"
+  },
+  {
+   "park": "White Sands",
+   "state": "NM",
+   "tot": "659,742",
+   "chg": "-6%",
+   "peak": "March",
+   "peak_sh": "14%",
+   "summer": "28%",
+   "low": "October"
+  },
+  {
+   "park": "Crater Lake",
+   "state": "OR",
+   "tot": "632,242",
+   "chg": "+25%",
+   "peak": "August",
+   "peak_sh": "30%",
+   "summer": "70%",
+   "low": "February"
+  },
+  {
+   "park": "Wind Cave",
+   "state": "SD",
+   "tot": "606,258",
+   "chg": "+24%",
+   "peak": "July",
+   "peak_sh": "18%",
+   "summer": "53%",
+   "low": "February"
+  },
+  {
+   "park": "Big Bend",
+   "state": "TX",
+   "tot": "568,104",
+   "chg": "+1%",
+   "peak": "March",
+   "peak_sh": "19%",
+   "summer": "12%",
+   "low": "August"
+  },
+  {
+   "park": "Denali",
+   "state": "AK",
+   "tot": "543,300",
+   "chg": "+17%",
+   "peak": "July",
+   "peak_sh": "28%",
+   "summer": "79%",
+   "low": "October"
+  },
+  {
+   "park": "Lassen Volcanic",
+   "state": "CA",
+   "tot": "504,777",
+   "chg": "+41%",
+   "peak": "July",
+   "peak_sh": "22%",
+   "summer": "61%",
+   "low": "February"
+  },
+  {
+   "park": "Biscayne",
+   "state": "FL",
+   "tot": "486,567",
+   "chg": "-5%",
+   "peak": "May",
+   "peak_sh": "11%",
+   "summer": "28%",
+   "low": "October"
+  },
+  {
+   "park": "Virgin Islands",
+   "state": "VI",
+   "tot": "471,074",
+   "chg": "+11%",
+   "peak": "March",
+   "peak_sh": "12%",
+   "summer": "24%",
+   "low": "October"
+  },
+  {
+   "park": "Mesa Verde",
+   "state": "CO",
+   "tot": "463,130",
+   "chg": "-4%",
+   "peak": "June",
+   "peak_sh": "18%",
+   "summer": "49%",
+   "low": "January"
+  },
+  {
+   "park": "Great Sand Dunes",
+   "state": "CO",
+   "tot": "432,498",
+   "chg": "-1%",
+   "peak": "June",
+   "peak_sh": "17%",
+   "summer": "49%",
+   "low": "January"
+  },
+  {
+   "park": "Kenai Fjords",
+   "state": "AK",
+   "tot": "425,369",
+   "chg": "+1%",
+   "peak": "July",
+   "peak_sh": "31%",
+   "summer": "82%",
+   "low": "November"
+  },
+  {
+   "park": "Carlsbad Caverns",
+   "state": "NM",
+   "tot": "410,778",
+   "chg": "-11%",
+   "peak": "March",
+   "peak_sh": "13%",
+   "summer": "34%",
+   "low": "October"
+  },
+  {
+   "park": "Pinnacles",
+   "state": "CA",
+   "tot": "343,208",
+   "chg": "-3%",
+   "peak": "March",
+   "peak_sh": "13%",
+   "summer": "25%",
+   "low": "October"
+  },
+  {
+   "park": "Petrified Forest",
+   "state": "AZ",
+   "tot": "315,951",
+   "chg": "-44%",
+   "peak": "June",
+   "peak_sh": "14%",
+   "summer": "36%",
+   "low": "October"
+  },
+  {
+   "park": "Congaree",
+   "state": "SC",
+   "tot": "287,833",
+   "chg": "+19%",
+   "peak": "May",
+   "peak_sh": "12%",
+   "summer": "24%",
+   "low": "January"
+  },
+  {
+   "park": "Black Canyon of the Gunnison",
+   "state": "CO",
+   "tot": "250,086",
+   "chg": "-26%",
+   "peak": "June",
+   "peak_sh": "22%",
+   "summer": "38%",
+   "low": "December"
+  },
+  {
+   "park": "Channel Islands",
+   "state": "CA",
+   "tot": "227,186",
+   "chg": "-13%",
+   "peak": "July",
+   "peak_sh": "13%",
+   "summer": "35%",
+   "low": "October"
+  },
+  {
+   "park": "Guadalupe Mountains",
+   "state": "TX",
+   "tot": "206,423",
+   "chg": "-9%",
+   "peak": "March",
+   "peak_sh": "15%",
+   "summer": "16%",
+   "low": "January"
+  },
+  {
+   "park": "Voyageurs",
+   "state": "MN",
+   "tot": "206,326",
+   "chg": "+4%",
+   "peak": "August",
+   "peak_sh": "21%",
+   "summer": "61%",
+   "low": "April"
+  },
+  {
+   "park": "Great Basin",
+   "state": "NV",
+   "tot": "161,210",
+   "chg": "+6%",
+   "peak": "July",
+   "peak_sh": "23%",
+   "summer": "52%",
+   "low": "December"
+  },
+  {
+   "park": "Wrangell-St. Elias",
+   "state": "AK",
+   "tot": "108,840",
+   "chg": "+33%",
+   "peak": "July",
+   "peak_sh": "34%",
+   "summer": "87%",
+   "low": "January"
+  },
+  {
+   "park": "Dry Tortugas",
+   "state": "FL",
+   "tot": "89,355",
+   "chg": "+5%",
+   "peak": "May",
+   "peak_sh": "11%",
+   "summer": "26%",
+   "low": "September"
+  },
+  {
+   "park": "North Cascades",
+   "state": "WA",
+   "tot": "46,925",
+   "chg": "+185%",
+   "peak": "July",
+   "peak_sh": "36%",
+   "summer": "72%",
+   "low": "December"
+  },
+  {
+   "park": "National Park of American Samoa",
+   "state": "AS",
+   "tot": "43,258",
+   "chg": "+92%",
+   "peak": "April",
+   "peak_sh": "23%",
+   "summer": "26%",
+   "low": "October"
+  },
+  {
+   "park": "Katmai",
+   "state": "AK",
+   "tot": "34,479",
+   "chg": "-5%",
+   "peak": "July",
+   "peak_sh": "39%",
+   "summer": "83%",
+   "low": "January"
+  },
+  {
+   "park": "Isle Royale",
+   "state": "MI",
+   "tot": "29,091",
+   "chg": "+1%",
+   "peak": "August",
+   "peak_sh": "31%",
+   "summer": "82%",
+   "low": "January"
+  },
+  {
+   "park": "Lake Clark",
+   "state": "AK",
+   "tot": "19,778",
+   "chg": "+7%",
+   "peak": "July",
+   "peak_sh": "36%",
+   "summer": "92%",
+   "low": "January"
+  },
+  {
+   "park": "Gates of the Arctic",
+   "state": "AK",
+   "tot": "14,923",
+   "chg": "+25%",
+   "peak": "July",
+   "peak_sh": "33%",
+   "summer": "81%",
+   "low": "January"
+  },
+  {
+   "park": "Kobuk Valley",
+   "state": "AK",
+   "tot": "7,786",
+   "chg": "-55%",
+   "peak": "July",
+   "peak_sh": "37%",
+   "summer": "75%",
+   "low": "December"
+  }
+ ]
+}

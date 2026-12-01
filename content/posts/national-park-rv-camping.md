@@ -31,7 +31,7 @@ Let me walk you through what you actually need to know.
 
 ## Why National Parks Are Different From Every Other Campground
 
-Private campgrounds and state parks are generally built with modern RVs in mind. National park campgrounds often aren't. Many were designed decades ago, when the average RV was a 20-foot travel trailer and slide-outs didn't exist. The National Park Service has updated some sites, but a lot of them haven't changed much since the Nixon administration.
+Private campgrounds and state parks are generally built with modern RVs in mind. National park campgrounds often aren't. Many were designed decades ago, when the average RV was a 20-foot travel trailer and slide-outs didn't exist. The National Park Service has updated some sites, but a lot of them haven't changed much since the Nixon administration. To pick a month with fewer crowds, see our [national park crowds by month](/national-park-crowds-by-month/) table from Park Service visitor counts.
 
 What that means practically: tight loops, low-hanging trees, narrow entry roads, and sites with uneven gravel pads that slope in directions that will test every leveling block you own. Scout a loop on foot before pulling your rig in. Always.
 
