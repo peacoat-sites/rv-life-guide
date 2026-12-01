@@ -47,7 +47,7 @@ A used RV that's been properly maintained often comes with this advantage: the e
 
 That's the concept experienced RVers call "buying past the problems." New RVs have systems that fail in the first year or two: slide seals dry out, fan motors die, LP regulators act up, water heaters develop igniter issues. If you buy a rig that's three to five years old and has been properly maintained, a lot of those early failures are already in the rearview mirror.
 
-Used also means you can get significantly more rig for your money. A five-year-old [Class A diesel pusher](/class-a-vs-class-b-vs-class-c-rv/) that retailed new for $250,000 might be available for $110,000 to $130,000 today. That's a real number, not a hypothetical. You're buying a nicer unit than you could otherwise afford.
+Used also means you can get significantly more rig for your money. A five-year-old Class A diesel pusher that retailed new for $250,000 might be available for $110,000 to $130,000 today. That's a real number, not a hypothetical. You're buying a nicer unit than you could otherwise afford.
 
 The risks are real, though. Roof damage and water intrusion are the biggest killers of used RVs. A roof that's been leaking slowly for two seasons can mean rotted sidewalls, damaged subfloor, and mold, and you might not see any of it without a professional inspection. Delamination (when the fiberglass sidewall separates from the underlying structure) is another one to watch for. Run your hand along the exterior sides and look for bubbles or soft spots.
 

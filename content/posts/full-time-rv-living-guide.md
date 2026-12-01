@@ -58,7 +58,7 @@ Health insurance deserves its own mention because it genuinely surprises people.
 
 There is no perfect RV. There's only the compromise that works best for your specific situation.
 
-[Class A motorhomes](/class-a-vs-class-b-vs-class-c-rv/) are spacious and feel like a rolling apartment. They average 7 to 10 miles per gallon and cost a fortune to repair when the engine, transmission, and living space all share the same chassis. Class B vans are incredibly versatile, get better fuel economy, and fit into regular parking spots. The tradeoff is roughly 70 square feet of living space, which is romantic for about three weeks and then becomes a study in what truly irritates you about your travel partner.
+Class A motorhomes are spacious and feel like a rolling apartment. They average 7 to 10 miles per gallon and cost a fortune to repair when the engine, transmission, and living space all share the same chassis. Class B vans are incredibly versatile, get better fuel economy, and fit into regular parking spots. The tradeoff is roughly 70 square feet of living space, which is romantic for about three weeks and then becomes a study in what truly irritates you about your travel partner.
 
 Class C motorhomes split the difference reasonably well. [Fifth wheels](/best-fifth-wheels-full-time/) offer the most residential feel of any towable option. That's what I started with. The stability on the road is excellent compared to a bumper-pull travel trailer, but you need a pickup truck with a proper payload rating, and most half-ton trucks are actually underpowered for a serious fifth wheel.
 

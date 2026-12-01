@@ -49,7 +49,7 @@ What's in the 30DC is genuinely well-considered for people who actually live in 
 
 The induction cooktop signals something. Propane-free cooking means no propane system to maintain and no propane safety concerns in enclosed spaces. Paired with 310 Ah of Lithionics lithium (a quality battery brand, not a generic cell pack), the electrical system is clearly designed for people who camp without hookups regularly. The 6KW generator backs that up when solar or shore power isn't available.
 
-The 43-gallon gray tank is actually bigger than the fresh [water tank](/rv-water-tank-management/), which is the right call. Running out of gray capacity before fresh water is one of the more annoying constraints in everyday RV living, and most manufacturers get this backwards.
+The 43-gallon gray tank is actually bigger than the fresh water tank, which is the right call. Running out of gray capacity before fresh water is one of the more annoying constraints in everyday RV living, and most manufacturers get this backwards.
 
 ## The Warranty and the Trust Problem
 

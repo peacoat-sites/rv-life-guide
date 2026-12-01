@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 My dogs have been in this rig longer than some people have owned cars. Eight years, two dogs (one passed, one current), four different rigs, and more campgrounds than I can count. Most advice you'll find about full-timing with dogs is written by people who took one camping trip. It shows.
 
-Here's what that advice gets wrong: it focuses almost entirely on logistics. Crates, leashes, paw wipes. Fine, you need all of that. But the harder stuff, the stuff that will actually make or break your [life on the road](/rv-life-with-pets/) with a dog, is about routines, vet strategy, and what happens when your dog gets sick at 7pm in a town where the nearest emergency animal hospital is 90 minutes away. That's where we're starting.
+Here's what that advice gets wrong: it focuses almost entirely on logistics. Crates, leashes, paw wipes. Fine, you need all of that. But the harder stuff, the stuff that will actually make or break your life on the road with a dog, is about routines, vet strategy, and what happens when your dog gets sick at 7pm in a town where the nearest emergency animal hospital is 90 minutes away. That's where we're starting.
 
 ## The Vet Situation Is the Thing Nobody Prepares For
 

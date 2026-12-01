@@ -124,7 +124,7 @@ A good entry-level toolkit includes a lap sealant like Dicor (self-leveling for 
 | Class A Gas | $3,000 to $7,000 | Tires, roof, slideouts | Medium-Low |
 | Class A Diesel | $4,000 to $10,000+ | Diesel drivetrain, tires, DPF | Low |
 
-If you're still deciding which platform fits your lifestyle and budget, comparing [Class A vs Class B vs Class C](/class-a-vs-class-b-vs-class-c-rv/) options with maintenance costs in mind is smart before you commit.
+If you're still deciding which platform fits your lifestyle and budget, comparing Class A vs Class B vs Class C options with maintenance costs in mind is smart before you commit.
 
 ## Building a Maintenance Reserve Fund That Actually Works
 

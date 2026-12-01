@@ -3,7 +3,7 @@ title: "Best Composting Toilets for Van Life: Tested Options"
 date: 2026-07-24T20:09:52.470645+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Find the right composting toilet for full-time van living. Compare top models, capacity, odor control, and maintenance to keep your mobile home fresh."
 image: "/img/heroes/33054908.jpg"
 categories: ["setup"]

@@ -124,7 +124,7 @@ But boondocking isn't entirely free. You'll use more propane (no electric hookup
 
 Not all RVs boondock equally. A 45-foot diesel pusher with residential everything requires serious solar and battery investment. Smaller rigs have a natural advantage.
 
-Class B campervans are probably the best boondocking vehicles available. Compact. Easy to fit into dispersed sites. Small enough that power and water needs stay manageable. Our deep dive on [the best Class B vans for full-time living](/best-class-b-van-for-full-time/) covers top options in detail.
+Class B campervans are probably the best boondocking vehicles available. Compact. Easy to fit into dispersed sites. Small enough that power and water needs stay manageable.
 
 A well-chosen travel trailer or Class C works excellently too. Look for large freshwater tanks (40+ gallons), decent solar prep, and battery compartment space for lithium upgrades. Our coverage of [the best travel trailers for full-time living](/best-travel-trailers-full-time/) highlights models actually built for extended off-grid use.
 

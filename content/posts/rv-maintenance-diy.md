@@ -2,7 +2,7 @@
 title: "Keep Your RV Running: Essential DIY Maintenance Tasks"
 date: 2026-06-22T21:30:30.092585+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn essential RV maintenance DIY tips to save money and keep your rig road-ready. Covers roof seals, plumbing, electrical, and more for every skill level."
 image: "/img/heroes/36833085.jpg"
 categories: ["maintenance"]

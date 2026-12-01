@@ -57,7 +57,7 @@ Here's what I tell people who ask me to help them track down a leak: water never
 
 **Seams along the roof edges.** Where the roof membrane meets the sidewall caps or front and rear caps, there's a seam sealed with lap sealant. These are high-flex zones that move every time the rig rolls down the road. They crack.
 
-**[Around slide-out toppers](/rv-slide-room-maintenance/).** If you have slides, the area directly above the slide mechanism is constantly under mechanical stress. The seals there take a beating.
+**Around slide-out toppers.** If you have slides, the area directly above the slide mechanism is constantly under mechanical stress. The seals there take a beating.
 
 **Bubbles or blisters in the membrane.** A bubble under the rubber means water's already gotten in and is trapped. That moisture keeps migrating and doing damage even after you seal the entry point.
 

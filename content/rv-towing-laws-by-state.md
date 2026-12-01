@@ -33,7 +33,7 @@ This table gives the four figures that actually govern a route: maximum single-t
 
 For most travelers the **maximum combined length** is the controlling limit, because it measures the whole setup, tow vehicle and trailer together, or motorhome and towed car. It ranges from a tight 50 feet in New Jersey and 53 feet in Mississippi up to 75 feet or more across much of the West, with Wyoming's 85 feet the most generous in the country. A 40-foot fifth-wheel behind a full-size truck runs close to 60 feet combined, which clears most states but bumps against the low-cap states, so a coast-to-coast route needs planning around them.
 
-The **trailer-length** column matters mainly for very long fifth-wheels and toy haulers. Where a state shows "Not set," it regulates the combination rather than the trailer alone, so the combined column is your real limit. **Width** is nearly universal at 8 feet 6 inches, so it rarely constrains anyone; mirrors and awnings do not count against it. Run the numbers for your specific setup with our [towing capacity calculator](/rv-towing-capacity-calculator/) and read [how to calculate towing capacity correctly](/towing-capacity-calculator/) so weight, not just length, stays legal and safe.
+The **trailer-length** column matters mainly for very long fifth-wheels and toy haulers. Where a state shows "Not set," it regulates the combination rather than the trailer alone, so the combined column is your real limit. **Width** is nearly universal at 8 feet 6 inches, so it rarely constrains anyone; mirrors and awnings do not count against it. Run the numbers for your specific setup with our [towing capacity calculator](/rv-towing-capacity-calculator/), ensuring that weight, not just length, stays legal and safe.
 
 ## Triple towing: legal in about half the country
 
@@ -41,7 +41,7 @@ Triple towing, pulling a second trailer behind your fifth-wheel or travel traile
 
 ## Route planning around the strictest state
 
-The rule that trips people up is jurisdiction: while you are in a state, that state's limits apply, no matter what is legal back home. So the practical method is simple. List the states your route crosses, find the lowest combined-length cap and the triple-towing status among them, and build to that. If one state on the line is stricter than your rig allows, either reroute or check whether it offers an oversize trip permit. Our [RV towing safety tips](/rv-towing-safety-tips/) and [weight-distribution hitch guide](/rv-weight-distribution-hitch/) cover the handling side once the legal side checks out.
+The rule that trips people up is jurisdiction: while you are in a state, that state's limits apply, no matter what is legal back home. So the practical method is simple. List the states your route crosses, find the lowest combined-length cap and the triple-towing status among them, and build to that. If one state on the line is stricter than your rig allows, either reroute or check whether it offers an oversize trip permit. Our RV towing safety tips and weight-distribution hitch guide cover the handling side once the legal side checks out.
 
 State DOTs adjust these codes periodically, and special permits can raise several of the limits shown. I keep this table aligned with the published size-and-weight codes, and the note above it carries the caveats. When in doubt for a specific trip, the state DOT's oversize-permit page is the definitive source.
 

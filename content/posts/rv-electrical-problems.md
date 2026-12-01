@@ -41,7 +41,7 @@ Your RV is not running one electrical system. It's running two, and they interac
 
 The 12-volt DC system runs off your house batteries. It powers your lights, slides, water pump, fans, and most of your control boards. It gets charged by your [tow vehicle](/rv-tow-vehicle-guide/) or engine alternator, by solar panels, and by your converter when you're plugged into shore power. This system operates constantly, whether or not you're hooked up to anything.
 
-The 120-volt AC system is what runs your [air conditioner](/rv-air-conditioner-repair/), microwave, outlets, and electric water heater. It comes either from shore power (the 30 or 50-amp pedestal at the campground) or from your inverter converting 12V DC to 120V AC. When you're dry camping, everything that needs 120V has to go through the inverter, which pulls hard from your batteries.
+The 120-volt AC system is what runs your air conditioner, microwave, outlets, and electric water heater. It comes either from shore power (the 30 or 50-amp pedestal at the campground) or from your inverter converting 12V DC to 120V AC. When you're dry camping, everything that needs 120V has to go through the inverter, which pulls hard from your batteries.
 
 Most diagnostic confusion happens because people don't know which system a component lives on. Your refrigerator might run on both (propane plus 12V control board), which means it can fail in two completely different ways for two completely different reasons.
 

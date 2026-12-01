@@ -86,7 +86,7 @@ Here's what first-hand experience with three different RVs taught me:
 - Pro: Lower purchase price, truck doubles as daily vehicle, trailer stays at site
 - Con: Towing takes practice, hitch setup takes time, gas prices scale with truck capacity
 
-**My honest assessment:** The [Class B campervan wins](/best-class-b-van-for-full-time/) on fuel cost by a huge margin, half the per-mile expense of a Class A. But if you're a family that needs space, the $0.20/mile premium for a Class A is worth it.
+**My honest assessment:** The Class B campervan wins on fuel cost by a huge margin, half the per-mile expense of a Class A. But if you're a family that needs space, the $0.20/mile premium for a Class A is worth it.
 
 ## The Speed Penalty: Why 60 MPH Beats 70 MPH
 

@@ -37,7 +37,7 @@ Let me walk you through what a real, functional lithium setup looks like, what i
 
 ## Why LiFePO4 Specifically
 
-Not all lithium is the same, and this matters more than most YouTube videos let on. Lithium Iron Phosphate (LiFePO4) is the chemistry you want for [van life](/how-much-does-van-life-cost-per-month/). Not NMC (lithium nickel manganese cobalt), not the lithium-ion cells in your phone. LiFePO4 runs cooler, handles deeper discharge cycles, is far more stable chemically (lower fire risk in a hot van), and lasts longer. We're talking 2,000 to 4,000 cycles at 80% depth of discharge versus maybe 300-500 for AGM at the same depth.
+Not all lithium is the same, and this matters more than most YouTube videos let on. Lithium Iron Phosphate (LiFePO4) is the chemistry you want for van life. Not NMC (lithium nickel manganese cobalt), not the lithium-ion cells in your phone. LiFePO4 runs cooler, handles deeper discharge cycles, is far more stable chemically (lower fire risk in a hot van), and lasts longer. We're talking 2,000 to 4,000 cycles at 80% depth of discharge versus maybe 300-500 for AGM at the same depth.
 
 Renogy, Battle Born, Battleborn, Ampere Time (formerly LiTime), and SOK are the names you'll actually encounter. Battle Born 100Ah batteries run about $949 each as of mid-2026. Ampere Time's 100Ah units come in around $229-$269 depending on where you buy, which is a dramatic price difference. The BMS isn't quite as sophisticated, and their cold-weather performance is slightly worse below 25°F, but for someone building their first real system on a budget, they're genuinely solid.
 

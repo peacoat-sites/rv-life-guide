@@ -71,7 +71,7 @@ These get overlooked by full-timers who think bigger is automatically better. Do
 
 For budget-conscious full-timers, a travel trailer under 30 feet towed by a mid-size truck can cut your fuel costs substantially compared to pulling a large fifth wheel.
 
-**[Converted Vans and Skoolies](/full-time-rv-living-vs-van-life-pros-and-cons/)**
+**Converted Vans and Skoolies**
 
 I'll mention these because they're real options for solo travelers willing to trade space for flexibility. A professionally built Sprinter van conversion runs $60,000 to $100,000. A DIY build can be done for $15,000-$25,000 if you have skills and time. You won't have a bathroom most full-timers would recognize, but you can park almost anywhere, your fuel costs are manageable, and stealth camping in cities becomes possible. This is a genuinely different lifestyle than traditional RVing, and it's not for everyone.
 
