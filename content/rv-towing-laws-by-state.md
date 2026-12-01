@@ -4,7 +4,7 @@ slug: "rv-towing-laws-by-state"
 date: 2026-07-19
 author: "Sandra Park"
 author_slug: "sandra-park"
-author_title: "Trip Planner"
+author_title: "Trip Planning"
 description: "Maximum trailer length, maximum combined length, maximum width, and triple-towing legality for all 50 states plus DC, so you can plan a route without running afoul of a state size limit."
 categories: ["towing"]
 featured_depth: true
