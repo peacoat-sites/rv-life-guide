@@ -1,186 +1,227 @@
-{{/* RV trip fuel-cost calculator. Prices from EIA (data/fuel_prices.json, national + per-state).
-     Optional A->B route planner via Geoapify when site.Params.geoapify_key is set. Usage: {{< fuel-calc >}} */}}
-{{ $d := site.Data.fuel_prices }}
-{{ $gas := 3.20 }}{{ $diesel := 3.65 }}{{ $date := "recently" }}{{ $src := "U.S. EIA" }}
-{{ with $d }}{{ $gas = .gas }}{{ $diesel = .diesel }}{{ $date = .date }}{{ $src = .source }}{{ end }}
-{{ $geokey := site.Params.geoapify_key | default "" }}
-<div class="fuelcalc" style="margin:32px 0;border:1px solid var(--border,#e7e5e4);border-radius:14px;overflow:hidden">
-  <div style="padding:16px 20px;background:var(--surface2,#f5f2ec);font-weight:700;font-size:1.05rem">RV Trip Fuel Cost Calculator</div>
-  <div style="padding:20px">
+<style>
+.twcalc{margin:30px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
+.twcalc-head{padding:15px 20px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.1rem;color:var(--text,#1a1a18)}
+.twcalc-body{padding:20px}
+.twcalc-section{margin-bottom:20px;padding:16px;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:12px;background:var(--surface,#fff)}
+.twcalc-section-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted,#6b6860);margin-bottom:14px}
+.twcalc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px;margin-bottom:0}
+.twcalc-label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted,#6b6860)}
+.twcalc-label small{font-size:11px;font-weight:400;color:var(--stone,#a09c94)}
+.twcalc input{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s}
+.twcalc input:focus{outline:none;border-color:var(--accent,#c2410c);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
+.twcalc-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
+.rc{background:var(--surface2,#f5f2ec);border-radius:12px;padding:14px 16px;text-align:center}
+.rl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b6860)}
+.rv{display:block;font-size:1.7rem;font-weight:800;color:var(--accent,#c2410c);line-height:1.15;margin:2px 0}
+.rs{display:block;font-size:11.5px;color:var(--muted,#6b6860)}
+.twcalc-checks{margin-top:20px;display:flex;flex-direction:column;gap:10px}
+.twcheck{display:flex;align-items:flex-start;gap:12px;padding:12px 16px;border-radius:10px;font-size:14px;line-height:1.4}
+.twcheck.pass{background:#f0fdf4;border:1px solid #bbf7d0}
+.twcheck.warn{background:#fffbeb;border:1px solid #fde68a}
+.twcheck.fail{background:#fff1f2;border:1px solid #fecdd3}
+.twcheck.neutral{background:var(--surface2,#f5f2ec);border:1px solid var(--border,rgba(0,0,0,.1))}
+.twcheck-icon{flex-shrink:0;font-size:16px;margin-top:1px}
+.twcheck-text b{display:block;font-size:13px;font-weight:700;margin-bottom:2px}
+.twcalc-verdict{margin-top:20px;padding:16px 20px;border-radius:12px;font-size:1rem;font-weight:700;text-align:center}
+.twcalc-verdict.go{background:#f0fdf4;border:2px solid #16a34a;color:#15803d}
+.twcalc-verdict.stop{background:#fff1f2;border:2px solid #dc2626;color:#dc2626}
+.twcalc-verdict.warn{background:#fffbeb;border:2px solid #d97706;color:#b45309}
+.twcalc-note{margin:16px 0 0;font-size:12px;color:var(--stone,#a09c94);line-height:1.5}
+@media(max-width:560px){.rv{font-size:1.4rem}}
+</style>
 
-    {{ if $geokey }}
-    <!-- Route planner (Geoapify) -->
-    <div style="margin-bottom:18px;padding:16px;border:1px solid var(--border,#e7e5e4);border-radius:12px;background:#fff">
-      <div style="font-size:13px;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:7px">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent,#c2410c)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        Plan a route &mdash; we&rsquo;ll fill in the distance
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px">
-        <div style="position:relative">
-          <label style="font-size:12px;font-weight:600;color:var(--muted,#6b7280)">From
-            <input id="fc-from" type="text" autocomplete="off" placeholder="City, State"></label>
-          <ul id="fc-from-sg" class="fc-suggest" style="display:none"></ul>
-        </div>
-        <div style="position:relative">
-          <label style="font-size:12px;font-weight:600;color:var(--muted,#6b7280)">To
-            <input id="fc-to" type="text" autocomplete="off" placeholder="City, State"></label>
-          <ul id="fc-to-sg" class="fc-suggest" style="display:none"></ul>
-        </div>
-      </div>
-      <div style="display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap">
-        <button id="fc-route-btn" type="button" style="background:var(--accent,#c2410c);color:#fff;border:0;border-radius:8px;padding:9px 18px;font-size:14px;font-weight:600;cursor:pointer">Calculate driving distance</button>
-        <span id="fc-route-msg" style="font-size:13px;color:var(--muted,#6b7280)"></span>
+<div class="twcalc">
+  <div class="twcalc-head">RV Towing Capacity &amp; Weight Safety Calculator</div>
+  <div class="twcalc-body">
+
+    <div class="twcalc-section">
+      <div class="twcalc-section-title">Section A &mdash; Tow Vehicle</div>
+      <div class="twcalc-grid">
+        <label class="twcalc-label">GVWR of Tow Vehicle (lbs)<small>e.g. F-150: 7,000&ndash;10,000 lbs</small>
+          <input type="number" id="tw-gvwr" min="0" placeholder="7000" value="" oninput="twCalc()">
+        </label>
+        <label class="twcalc-label">Curb Weight of Vehicle (lbs)<small>From manufacturer specs</small>
+          <input type="number" id="tw-curb" min="0" placeholder="4800" value="" oninput="twCalc()">
+        </label>
+        <label class="twcalc-label">Max Tow Rating (lbs)<small>Door placard or owner&rsquo;s manual</small>
+          <input type="number" id="tw-tow-rating" min="0" placeholder="11000" value="" oninput="twCalc()">
+        </label>
+        <label class="twcalc-label">Max Payload Capacity (lbs)<small>Door placard (GVWR &minus; curb weight)</small>
+          <input type="number" id="tw-payload" min="0" placeholder="2000" value="" oninput="twCalc()">
+        </label>
       </div>
     </div>
-    {{ end }}
 
-    <!-- Price cards (update when a state is selected) -->
-    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px">
-      <div style="flex:1;min-width:150px;background:var(--surface2,#f5f2ec);border-radius:10px;padding:12px 14px">
-        <div style="font-size:11px;color:var(--muted,#6b7280);text-transform:uppercase;letter-spacing:.05em">Avg Regular Gas</div>
-        <div style="font-size:1.5rem;font-weight:800;color:var(--accent,#c2410c)">$<span id="fc-card-gas">{{ printf "%.2f" $gas }}</span><span style="font-size:13px;font-weight:500;color:var(--muted,#6b7280)">/gal</span></div>
+    <div class="twcalc-section">
+      <div class="twcalc-section-title">Section B &mdash; RV / Trailer</div>
+      <div class="twcalc-grid">
+        <label class="twcalc-label">Dry Weight of Trailer (lbs)<small>From manufacturer specs</small>
+          <input type="number" id="tw-dry" min="0" placeholder="8000" value="" oninput="twCalc()">
+        </label>
+        <label class="twcalc-label">Tongue Weight (lbs)<small>Stamped on VIN plate or ~10&ndash;15% of trailer weight</small>
+          <input type="number" id="tw-tongue" min="0" placeholder="1000" value="" oninput="twCalc()">
+        </label>
+        <label class="twcalc-label">Cargo &amp; Gear in Trailer (lbs)<small>Water, food, clothes, equipment</small>
+          <input type="number" id="tw-cargo-trailer" min="0" placeholder="1500" value="" oninput="twCalc()">
+        </label>
       </div>
-      <div style="flex:1;min-width:150px;background:var(--surface2,#f5f2ec);border-radius:10px;padding:12px 14px">
-        <div style="font-size:11px;color:var(--muted,#6b7280);text-transform:uppercase;letter-spacing:.05em">Avg Diesel</div>
-        <div style="font-size:1.5rem;font-weight:800;color:var(--accent,#c2410c)">$<span id="fc-card-diesel">{{ printf "%.2f" $diesel }}</span><span style="font-size:13px;font-weight:500;color:var(--muted,#6b7280)">/gal</span></div>
+    </div>
+
+    <div class="twcalc-section">
+      <div class="twcalc-section-title">Section C &mdash; Passengers &amp; Cargo in Tow Vehicle</div>
+      <div class="twcalc-grid">
+        <label class="twcalc-label">Passengers + Cargo in Vehicle (lbs)<small>People, pets, luggage, gear in cab</small>
+          <input type="number" id="tw-passengers" min="0" placeholder="400" value="" oninput="twCalc()">
+        </label>
       </div>
     </div>
-    <p style="font-size:12px;color:var(--muted,#6b7280);margin:0 0 18px" id="fc-price-note"><span id="fc-loc-label">National averages</span> for the week of {{ $date }} &middot; Source: {{ $src }}. Pick your state for a closer estimate, or edit the price for your local pumps.</p>
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px">
-      <label style="font-size:13px;font-weight:600;display:block">Your state
-        <select id="fc-state"><option value="">National average</option></select></label>
-      <label style="font-size:13px;font-weight:600;display:block">Trip distance (miles)
-        <input id="fc-miles" type="number" value="500" min="0"></label>
-      <label style="font-size:13px;font-weight:600;display:block">RV fuel economy (MPG)
-        <input id="fc-mpg" type="number" value="10" min="1" step="0.5"></label>
-      <label style="font-size:13px;font-weight:600;display:block">Fuel type
-        <select id="fc-type">
-          <option value="gas">Regular gas</option><option value="diesel">Diesel</option></select></label>
-      <label style="font-size:13px;font-weight:600;display:block">Price per gallon ($)
-        <input id="fc-price" type="number" value="{{ printf "%.2f" $gas }}" min="0" step="0.01"></label>
+    <div class="twcalc-results" id="tw-results" style="display:none">
+      <div class="rc"><span class="rl">Actual Trailer Weight</span><span class="rv" id="tw-r-actual">—</span><span class="rs">dry + cargo</span></div>
+      <div class="rc"><span class="rl">Payload Used</span><span class="rv" id="tw-r-payload-used">—</span><span class="rs">passengers + tongue</span></div>
+      <div class="rc"><span class="rl">Payload Remaining</span><span class="rv" id="tw-r-payload-rem">—</span><span class="rs">of max payload</span></div>
+      <div class="rc"><span class="rl">Tow Ratio</span><span class="rv" id="tw-r-ratio">—</span><span class="rs">of max tow rating</span></div>
     </div>
 
-    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:20px">
-      <div style="flex:1;min-width:110px;text-align:center;padding:14px;border:1px solid var(--border,#e7e5e4);border-radius:10px">
-        <div style="font-size:12px;color:var(--muted,#6b7280)">Fuel needed</div>
-        <div id="fc-gal" style="font-size:1.4rem;font-weight:800">&mdash;</div></div>
-      <div style="flex:1;min-width:110px;text-align:center;padding:14px;border:1px solid var(--border,#e7e5e4);border-radius:10px">
-        <div style="font-size:12px;color:var(--muted,#6b7280)">Total fuel cost</div>
-        <div id="fc-cost" style="font-size:1.4rem;font-weight:800;color:var(--accent,#c2410c)">&mdash;</div></div>
-      <div style="flex:1;min-width:110px;text-align:center;padding:14px;border:1px solid var(--border,#e7e5e4);border-radius:10px">
-        <div style="font-size:12px;color:var(--muted,#6b7280)">Cost per mile</div>
-        <div id="fc-cpm" style="font-size:1.4rem;font-weight:800">&mdash;</div></div>
+    <div class="twcalc-checks" id="tw-checks" style="display:none">
+      <div class="twcheck neutral" id="twc-tow"><span class="twcheck-icon">⚖️</span><div class="twcheck-text"><b id="twc-tow-title">Trailer weight vs max tow rating</b><span id="twc-tow-detail"></span></div></div>
+      <div class="twcheck neutral" id="twc-payload"><span class="twcheck-icon">📦</span><div class="twcheck-text"><b id="twc-payload-title">Tongue weight vs payload capacity</b><span id="twc-payload-detail"></span></div></div>
+      <div class="twcheck neutral" id="twc-tongue"><span class="twcheck-icon">🔗</span><div class="twcheck-text"><b id="twc-tongue-title">Tongue weight 10&ndash;15% of trailer weight</b><span id="twc-tongue-detail"></span></div></div>
+      <div class="twcheck neutral" id="twc-ratio80"><span class="twcheck-icon">🚛</span><div class="twcheck-text"><b id="twc-ratio80-title">Trailer-to-vehicle weight ratio (&le;80%)</b><span id="twc-ratio80-detail"></span></div></div>
     </div>
+
+    <div class="twcalc-verdict" id="tw-verdict" style="display:none"></div>
+
+    <p class="twcalc-note">Always verify weights with a certified scale before your trip. Load distribution affects handling significantly. Consider a weight distribution hitch for trailers over 5,000 lbs and a sway bar for additional stability.</p>
   </div>
 </div>
-<style>
-.fuelcalc .fc-suggest{list-style:none;margin:2px 0 0;padding:4px;position:absolute;z-index:30;left:0;right:0;background:#fff;border:1px solid var(--border,#d6d3d1);border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.12);max-height:230px;overflow:auto}
-.fuelcalc .fc-suggest li{padding:8px 10px;font-size:13px;border-radius:6px;cursor:pointer}
-.fuelcalc .fc-suggest li:hover,.fuelcalc .fc-suggest li.act{background:var(--surface2,#f5f2ec)}
-.fuelcalc #fc-route-btn:hover{filter:brightness(.94)}
-.fuelcalc input,.fuelcalc select{width:100%;margin-top:6px;padding:13px 14px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:11px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s}
-.fuelcalc input::placeholder{color:var(--stone,#a09c94)}
-.fuelcalc input:hover,.fuelcalc select:hover{border-color:var(--accent,#c2410c)}
-.fuelcalc input:focus,.fuelcalc select:focus{outline:none;border-color:var(--accent,#c2410c);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
-.fuelcalc select{appearance:none;-webkit-appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236b6860' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:34px;text-overflow:ellipsis}
-</style>
-<div id="fc-data" data-cfg='{{ dict "fuel" $d "geokey" $geokey | jsonify }}' style="display:none"></div>
+
 <script>
-(function(){
-  var _el=document.getElementById('fc-data'),_cfg={};
-  try{_cfg=JSON.parse((_el&&_el.getAttribute('data-cfg'))||'{}');}catch(e){}
-  var FUEL=_cfg.fuel||{}, GEOKEY=_cfg.geokey||"";
-  var STATES=FUEL.states||{}, NAT_GAS=FUEL.gas||3.20, NAT_DIESEL=FUEL.diesel||3.65;
-  var US={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"Washington DC",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
-  function $(id){return document.getElementById(id);}
-  var miles=$('fc-miles'),mpg=$('fc-mpg'),type=$('fc-type'),price=$('fc-price'),
-      gal=$('fc-gal'),cost=$('fc-cost'),cpm=$('fc-cpm'),stateSel=$('fc-state'),
-      cardGas=$('fc-card-gas'),cardDiesel=$('fc-card-diesel'),locLabel=$('fc-loc-label');
+function twCalc(){
+  var gvwr=+document.getElementById('tw-gvwr').value||0;
+  var curb=+document.getElementById('tw-curb').value||0;
+  var towRating=+document.getElementById('tw-tow-rating').value||0;
+  var maxPayload=+document.getElementById('tw-payload').value||0;
+  var dry=+document.getElementById('tw-dry').value||0;
+  var tongue=+document.getElementById('tw-tongue').value||0;
+  var cargoTrailer=+document.getElementById('tw-cargo-trailer').value||0;
+  var passengers=+document.getElementById('tw-passengers').value||0;
 
-  // Populate state dropdown (all states; pricing falls back to national where EIA lacks data)
-  Object.keys(US).sort(function(a,b){return US[a]<US[b]?-1:1;}).forEach(function(code){
-    var o=document.createElement('option');o.value=code;o.textContent=US[code];stateSel.appendChild(o);
-  });
+  var hasInput=towRating>0||dry>0||maxPayload>0;
+  if(!hasInput){
+    document.getElementById('tw-results').style.display='none';
+    document.getElementById('tw-checks').style.display='none';
+    document.getElementById('tw-verdict').style.display='none';
+    return;
+  }
 
-  function curPrices(){
-    var code=stateSel.value, s=code&&STATES[code];
-    if(s){
-      var lbl=s.level==='state'?(s.name+' average'):(s.level==='region'?(s.region+' average'):'National average');
-      return {gas:s.gas,diesel:s.diesel,label:lbl};
+  var actualTrailer=dry+cargoTrailer;
+  var payloadUsed=passengers+tongue;
+  var payloadRem=maxPayload-payloadUsed;
+  var towRatio=towRating>0?actualTrailer/towRating*100:0;
+
+  document.getElementById('tw-r-actual').textContent=actualTrailer.toLocaleString()+' lbs';
+  document.getElementById('tw-r-payload-used').textContent=payloadUsed.toLocaleString()+' lbs';
+  document.getElementById('tw-r-payload-rem').textContent=(payloadRem>=0?'+':'')+payloadRem.toLocaleString()+' lbs';
+  document.getElementById('tw-r-ratio').textContent=towRating>0?towRatio.toFixed(1)+'%':'—';
+
+  document.getElementById('tw-results').style.display='grid';
+  document.getElementById('tw-checks').style.display='flex';
+  document.getElementById('tw-verdict').style.display='block';
+
+  var dangers=[];
+  var warnings=[];
+
+  // Check 1: Trailer weight vs tow rating
+  var c1=document.getElementById('twc-tow');
+  if(towRating>0){
+    if(towRatio>100){
+      setCheck(c1,'fail','⛔','DANGER: Exceeds max tow rating','Actual trailer weight ('+actualTrailer.toLocaleString()+' lbs) exceeds your vehicle\'s max tow rating ('+towRating.toLocaleString()+' lbs). Do not tow.');
+      dangers.push('trailer weight exceeds max tow rating');
+    } else if(towRatio>90){
+      setCheck(c1,'warn','⚠️','CAUTION: Near max tow rating','At '+towRatio.toFixed(1)+'% of capacity. Consider removing weight from the trailer.');
+      warnings.push('near max tow rating');
+    } else {
+      setCheck(c1,'pass','✅','SAFE: Trailer weight OK','At '+towRatio.toFixed(1)+'% of your '+towRating.toLocaleString()+' lb tow rating.');
     }
-    return {gas:NAT_GAS,diesel:NAT_DIESEL,label:'National averages'};
+  } else {
+    setCheck(c1,'neutral','⚖️','Trailer weight vs max tow rating','Enter max tow rating to check.');
   }
-  function applyPrices(setField){
-    var p=curPrices();
-    cardGas.textContent=p.gas.toFixed(2);
-    cardDiesel.textContent=p.diesel.toFixed(2);
-    locLabel.textContent=p.label;
-    if(setField) price.value=(type.value==='diesel'?p.diesel:p.gas).toFixed(2);
-  }
-  function calc(){
-    var mi=parseFloat(miles.value)||0,mg=parseFloat(mpg.value)||0,pr=parseFloat(price.value)||0;
-    var g=mg>0?mi/mg:0,c=g*pr;
-    gal.textContent=g?g.toFixed(1)+' gal':'—';
-    cost.textContent=c?'$'+c.toFixed(2):'—';
-    cpm.textContent=mi>0?'$'+(c/mi).toFixed(2):'—';
-  }
-  stateSel.addEventListener('change',function(){applyPrices(true);calc();});
-  type.addEventListener('change',function(){applyPrices(true);calc();});
-  [miles,mpg,price].forEach(function(el){el.addEventListener('input',calc);});
 
-  // ---- Route planner (Geoapify) ----
-  if(GEOKEY){
-    var coords={from:null,to:null};
-    function setupAC(inputId,sgId,key){
-      var inp=$(inputId),sg=$(sgId),t=null;
-      inp.addEventListener('input',function(){
-        coords[key]=null; var q=inp.value.trim();
-        clearTimeout(t);
-        if(q.length<3){sg.style.display='none';return;}
-        t=setTimeout(function(){
-          fetch('https://api.geoapify.com/v1/geocode/autocomplete?text='+encodeURIComponent(q)+'&format=json&limit=5&filter=countrycode:us&apiKey='+GEOKEY)
-            .then(function(r){return r.json();})
-            .then(function(d){
-              var res=(d&&d.results)||[]; sg.innerHTML='';
-              if(!res.length){sg.style.display='none';return;}
-              res.forEach(function(it){
-                var li=document.createElement('li');li.textContent=it.formatted;
-                li.addEventListener('mousedown',function(e){
-                  e.preventDefault();inp.value=it.formatted;coords[key]=[it.lat,it.lon];sg.style.display='none';
-                });
-                sg.appendChild(li);
-              });
-              sg.style.display='block';
-            }).catch(function(){sg.style.display='none';});
-        },250);
-      });
-      inp.addEventListener('blur',function(){setTimeout(function(){sg.style.display='none';},150);});
+  // Check 2: Tongue weight vs payload
+  var c2=document.getElementById('twc-payload');
+  if(maxPayload>0){
+    if(payloadUsed>maxPayload){
+      setCheck(c2,'fail','⛔','DANGER: Payload capacity exceeded','You\'re using '+payloadUsed.toLocaleString()+' lbs of payload but max is '+maxPayload.toLocaleString()+' lbs. Reduce passengers, cargo, or tongue weight.');
+      dangers.push('payload capacity exceeded');
+    } else {
+      var pct=payloadUsed/maxPayload*100;
+      setCheck(c2,'pass','✅','SAFE: Within payload capacity','Using '+payloadUsed.toLocaleString()+' of '+maxPayload.toLocaleString()+' lbs ('+pct.toFixed(0)+'%). '+payloadRem.toLocaleString()+' lbs remaining.');
     }
-    setupAC('fc-from','fc-from-sg','from');
-    setupAC('fc-to','fc-to-sg','to');
-    var btn=$('fc-route-btn'),msg=$('fc-route-msg');
-    btn.addEventListener('click',function(){
-      if(!coords.from||!coords.to){msg.style.color='#b91c1c';msg.textContent='Pick both locations from the dropdown suggestions.';return;}
-      msg.style.color='var(--muted,#6b7280)';msg.textContent='Calculating…';btn.disabled=true;
-      var wp=coords.from[0]+','+coords.from[1]+'|'+coords.to[0]+','+coords.to[1];
-      fetch('https://api.geoapify.com/v1/routing?waypoints='+wp+'&mode=drive&apiKey='+GEOKEY)
-        .then(function(r){return r.json();})
-        .then(function(d){
-          btn.disabled=false;
-          var f=d&&d.features&&d.features[0];
-          if(!f||!f.properties||f.properties.distance==null){msg.style.color='#b91c1c';msg.textContent='Could not find a driving route between those points.';return;}
-          var mi=f.properties.distance/1609.344;
-          miles.value=Math.round(mi);
-          var hrs=f.properties.time?(f.properties.time/3600):0;
-          msg.style.color='var(--muted,#6b7280)';
-          msg.textContent='≈ '+Math.round(mi).toLocaleString()+' miles'+(hrs?' · ~'+hrs.toFixed(1)+' h drive':'')+' (one way)';
-          calc();
-        }).catch(function(){btn.disabled=false;msg.style.color='#b91c1c';msg.textContent='Routing failed — try again.';});
-    });
+  } else {
+    setCheck(c2,'neutral','📦','Tongue weight vs payload','Enter max payload capacity to check.');
   }
 
-  applyPrices(false);
-  calc();
-})();
+  // Check 3: Tongue weight 10-15%
+  var c3=document.getElementById('twc-tongue');
+  if(tongue>0&&actualTrailer>0){
+    var tongPct=tongue/actualTrailer*100;
+    if(tongPct<10){
+      setCheck(c3,'warn','⚠️','CAUTION: Tongue weight too light ('+tongPct.toFixed(1)+'%)','Under 10% tongue weight can cause trailer sway. Shift cargo forward in the trailer.');
+      warnings.push('tongue weight below 10%');
+    } else if(tongPct>15){
+      setCheck(c3,'warn','⚠️','CAUTION: Tongue weight heavy ('+tongPct.toFixed(1)+'%)','Over 15% tongue weight stresses hitch and rear suspension. Shift some cargo rearward.');
+      warnings.push('tongue weight above 15%');
+    } else {
+      setCheck(c3,'pass','✅','SAFE: Tongue weight in range ('+tongPct.toFixed(1)+'%)','Ideal 10–15% range. Good load balance for stability.');
+    }
+  } else {
+    setCheck(c3,'neutral','🔗','Tongue weight 10–15%','Enter tongue weight and cargo to check.');
+  }
+
+  // Check 4: 80% rule (trailer to vehicle GVWR)
+  var c4=document.getElementById('twc-ratio80');
+  if(towRating>0&&actualTrailer>0){
+    var ratio80=actualTrailer/towRating*100;
+    if(ratio80>100){
+      setCheck(c4,'fail','⛔','DANGER: Exceeds tow rating','Trailer weight is '+ratio80.toFixed(0)+'% of tow rating. Do not tow.');
+      // already captured above
+    } else if(ratio80>80){
+      setCheck(c4,'warn','⚠️','CAUTION: Above 80% guideline ('+ratio80.toFixed(0)+'%)','For safest control, trailers should be under 80% of tow rating. Use extra caution in crosswinds and mountains.');
+      warnings.push('trailer above 80% of tow rating');
+    } else {
+      setCheck(c4,'pass','✅','SAFE: Under 80% guideline ('+ratio80.toFixed(0)+'%)','Excellent ratio for stable towing and good vehicle control.');
+    }
+  } else {
+    setCheck(c4,'neutral','🚛','Trailer-to-vehicle ratio','Enter tow rating and trailer weight to check.');
+  }
+
+  // Verdict
+  var verdict=document.getElementById('tw-verdict');
+  if(dangers.length>0){
+    verdict.className='twcalc-verdict stop';
+    verdict.innerHTML='⛔ DO NOT TOW &mdash; '+dangers.map(function(d){return d.charAt(0).toUpperCase()+d.slice(1)}).join('; ')+'. Address safety issues before departure.';
+  } else if(warnings.length>0){
+    verdict.className='twcalc-verdict warn';
+    verdict.innerHTML='⚠️ PROCEED WITH CAUTION &mdash; Review warnings above before towing.';
+  } else if(towRating>0&&actualTrailer>0){
+    verdict.className='twcalc-verdict go';
+    verdict.innerHTML='✅ GO &mdash; All checks passed. Safe to tow with these weights.';
+  } else {
+    verdict.className='twcalc-verdict warn';
+    verdict.textContent='Fill in all fields above to get a complete safety verdict.';
+  }
+}
+
+function setCheck(el,cls,icon,title,detail){
+  el.className='twcheck '+cls;
+  el.querySelector('.twcheck-icon').textContent=icon;
+  el.querySelector('b').textContent=title;
+  el.querySelector('span:not(b)').textContent=detail;
+}
 </script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .fuelcalc .fc-suggest { background: color-mix(in srgb, #fff 10%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>

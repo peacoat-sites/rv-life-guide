@@ -220,3 +220,13 @@ function setCheck(el,cls,icon,title,detail){
   el.querySelector('span:not(b)').textContent=detail;
 }
 </script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .twcheck.pass { background: color-mix(in srgb, #f0fdf4 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .twcheck.warn { background: color-mix(in srgb, #fffbeb 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .twcheck.fail { background: color-mix(in srgb, #fff1f2 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .twcalc-verdict.go { background: color-mix(in srgb, #f0fdf4 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .twcalc-verdict.stop { background: color-mix(in srgb, #fff1f2 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .twcalc-verdict.warn { background: color-mix(in srgb, #fffbeb 10%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>
