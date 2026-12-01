@@ -16,7 +16,7 @@ faqs:
  - q: "My RV ceiling has a brown stain but the roof looks okay from outside. What's going on?"
    a: "The stain inside almost always means water has been entering and traveling before you see it. A roof that 'looks okay' on the surface can have sealant that's cracked just enough to let water wick in during heavy rain. Check every single penetration and seam around the area above that stain. Use a hose with a helper inside while you systematically wet each section to locate the entry point."
  - q: "Is EternaBond tape a permanent fix or a temporary patch?"
-   a: "EternaBond is genuinely durable when applied correctly to a clean, prepared surface. It's not a band-aid. I've seen 10-year-old EternaBond repairs still holding on roofs that had been recoated multiple times around them. That said, proper surface prep is non-negotiable. Stick it on a dusty or damp surface and it'll fail."
+   a: "EternaBond is genuinely durable when applied correctly to a clean, prepared surface. It's not a band-aid: a well-applied EternaBond patch can outlast several recoats of the roof around it. That said, proper surface prep is non-negotiable. Stick it on a dusty or damp surface and it'll fail."
  - q: "What happens if I ignore a small RV roof leak?"
    a: "The honest answer is that small leaks become large structural problems faster than most people expect. Water in an RV doesn't drain the way it might in a house. It saturates the wood framing, the lauan underlayment, the subflooring. Once rot sets in, you're not fixing a leak anymore, you're doing a partial deconstruction and rebuild. A $15 tube of sealant applied at the right moment can genuinely save you several thousand dollars. This isn't an exaggeration."
 author: "Tony Reeves"
