@@ -85,7 +85,7 @@ Consider a few warning signs before you book a campground. If the site listing d
 
 ## Practical prep for Colorado altitude
 
-Before you leave, check [tire pressure](/rv-tire-pressure-guide/) against the load and the manufacturer's recommendation, since cold mornings and high elevation both affect readings. Confirm your brakes and trailer brake controller are working, because long descents from passes like Trail Ridge Road or Independence Pass demand them.
+Before you leave, check tire pressure against the load and the manufacturer's recommendation, since cold mornings and high elevation both affect readings. Confirm your brakes and trailer brake controller are working, because long descents from passes like Trail Ridge Road or Independence Pass demand them.
 
 Bring a leveling system. Mountain campgrounds are often sloped, and a set of leveling blocks is cheap insurance. A decent set of leveling blocks is one of the least expensive upgrades you can make. [Browse RV leveling blocks on Amazon](https://www.amazon.com/s?k=rv+leveling+blocks). This site may earn a commission on purchases.
 
