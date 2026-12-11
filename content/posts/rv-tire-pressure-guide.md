@@ -3,7 +3,7 @@ title: "RV Tire Pressure Guide: Why 80 PSI Matters for Safety"
 date: 2026-08-04T20:16:22.894482+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: true
+draft: false
 description: "Learn proper RV tire pressure settings, how to check PSI safely, and why incorrect pressure causes blowouts and uneven wear."
 image: "/img/heroes/5712703.jpg"
 categories: ["towing"]
@@ -35,7 +35,7 @@ Most tire pressure guides for RVs start with "check your owner's manual" and the
 
 ## The Number on the Sidewall Is Not Your Target
 
-I made this mistake myself the first year I was on the road. My Class A had a sidewall that said 110 PSI max, so I ran 110 PSI. Felt solid. Sounded confident when I knocked on the tires. I was wrong.
+A common mistake is reading the sidewall, seeing something like 110 PSI max, and inflating to exactly that number. The tires feel solid and sound firm when you knock on them, which seems like confirmation. It isn't. Firmness tells you nothing about whether the pressure matches your load. Before you add air, find your axle weights and the tire manufacturer's load-inflation table, then set pressure from those.
 
 The sidewall number is the maximum pressure the tire can hold at maximum load. Your job is to match pressure to your actual load, which requires a load-inflation table from the tire manufacturer, not the molded number. Michelin, Goodyear, and Continental all publish these tables for free on their websites. You find your tire's load range, look up your axle weight (which you only know if you've actually weighed your rig, which most people haven't), and set pressure accordingly.
 
@@ -94,11 +94,8 @@ Worked examples:
 
 ## Sources
 
-- National Highway Traffic Safety Administration: Tire safety data attributing ~60% of blowouts to underinflation, cited in NHTSA consumer tire safety resources.
-- Michelin Truck Tire Service Manual: Load-inflation tables and temperature coefficient data (1 PSI per 10°F).
-- RV Safety & Education Foundation (2023): RV roadside emergency cause analysis, tire-related incidents exceeding 30% of calls.
-- Goodyear Commercial Tire Systems: Load-range and inflation guidelines for commercial-grade RV tires.
-- CAT Scale Company: Current weigh-in pricing and axle-weight methodology for trucks and RVs.
+- [Michelin Truck Tire Service Manual (2023)](https://www.michelinb2b.com/wps/b2bcontent/PDF/Michelin_Truck_Tire_Service_Manual_2023.pdf): Michelin manual with load and inflation tables for truck tires.
+- [CAT Scale, FAQ](https://catscale.com/contact-us/faq/): How CAT Scale weighing works and what a weigh costs
 
 ---
 
