@@ -107,8 +107,6 @@ Take those length limits seriously, especially Glacier's Apgar. Rangers will tur
 
 ## Making Dry Camping Actually Comfortable
 
-## Sources
-
 If you've mostly camped with hookups, dry camping in a national park can feel like a step backward. It doesn't have to.
 
 Temperature control is harder. If you're camping somewhere hot and you rely on air conditioning, dry camping without a generator is a genuine challenge. My honest advice: schedule national park trips for shoulder seasons. May, September, early October. The crowds are thinner, the reservation system is less brutal, the temperatures are manageable, and the light is better for photos. Summer at a national park is peak crowds plus peak heat. It's not the sweet spot unless your kids are out of school and you have no choice.

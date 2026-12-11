@@ -118,8 +118,6 @@ Well-equipped trailers and van conversions tend to work well for boondocking. Mo
 
 ## Resale Value and Long-Term Depreciation
 
-## Sources
-
 Neither RVs nor travel trailers are investments. Let's be honest about that upfront.
 
 RVs depreciate hard. A new motorhome can lose 20 to 30 percent of its value in the first two years. Travel trailers aren't much better, though their lower starting price means the raw dollar loss is smaller.

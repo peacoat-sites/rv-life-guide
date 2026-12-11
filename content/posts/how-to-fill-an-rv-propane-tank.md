@@ -94,11 +94,9 @@ Also skip the DIY adapters and the refill kits sold online that promise to trans
 
 ## Sources
 
-- [NFPA]: NFPA 58, Liquefied Petroleum Gas Code, which sets the fill limits and handling rules that most state and local codes reference.
-- [U.S. Department of Transportation, Pipeline and Hazardous Materials Safety Administration]: Hazardous materials regulations covering cylinder requalification and retirement, found in 49 CFR.
-- [Propane Education & Research Council]: Public safety guidance on handling, storing, and filling propane cylinders.
-- Your RV manufacturer: The owner's manual for your coach's propane system, including the tank type, fill instructions, and gauge operation.
-- Your propane supplier: Their fill procedures and cylinder acceptance policy, which set what they'll actually do at the counter.
+- [NFPA 58, Liquefied Petroleum Gas Code](https://www.nfpa.org/product/nfpa-58-liquefied-petroleum-gas-code/p0058code): NFPA 58, Liquefied Petroleum Gas Code, which sets the fill limits and handling rules that most state and local codes reference.
+- [PHMSA – Cylinder Requalification (49 CFR Part 180)](https://www.phmsa.dot.gov/hazmat/pressure-vessels-approvals/visual-only-cylinder-requalification): Hazardous materials regulations covering cylinder requalification and retirement, found in 49 CFR.
+- [Propane Education & Research Council](https://propane.com): Public safety guidance on handling, storing, and filling propane cylinders.
 
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

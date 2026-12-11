@@ -107,8 +107,6 @@ New to this or tired of striking out on reservations? Here's what works.
 
 ## What Full-Timers Get Wrong About Campground Planning
 
-## Sources
-
 The biggest mistake new full-timers make is treating campground research like vacation planning. It's not. You're choosing where you'll work, sleep, cook, and manage your health for weeks or months at a time.
 
 Chasing "Top 10 Most Beautiful" lists will burn you out and your fuel budget. Beautiful and livable aren't the same thing. A visually stunning campground can come with no cell signal, 20-amp pedestals, and gravel so deep your leveling blocks sink. A park that looks like a Kmart parking lot can have flawless 50-amp service, fast Verizon speeds, and a hardware store three minutes away. Judge a park by its power, signal, and nearby services first, and the view second.

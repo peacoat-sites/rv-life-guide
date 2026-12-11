@@ -97,10 +97,9 @@ A few accessories pay for themselves on the road. A set of leveling blocks makes
 
 ## Sources
 
-- [National Park Service]: Official road restrictions, campground rules, and reservation information for individual parks, including Glacier and Zion.
-- [Recreation.gov]: The federal reservation system for many national park and public land campgrounds.
-- [Federal Highway Administration]: Guidance on roadway design, clearance, and bridge information for planning routes.
-- Your RV manufacturer's owner's manual: Official height, length, weight, and towing specifications for your specific rig.
-- [Blue Ridge Parkway, National Park Service]: Current travel advisories, service locations, and vehicle guidance for the parkway.
+- [National Park Service](https://www.nps.gov): Official road restrictions, campground rules, and reservation information for individual parks, including Glacier and Zion.
+- [Recreation.gov](https://www.recreation.gov): The federal reservation system for many national park and public land campgrounds.
+- [FHWA – Application of Design Standards and Bridges (Geometric Design)](https://www.fhwa.dot.gov/design/0625sup.cfm): Guidance on roadway design, clearance, and bridge information for planning routes.
+- [Blue Ridge Parkway, National Park Service](https://www.nps.gov/blri): Current travel advisories, service locations, and vehicle guidance for the parkway.
 
 *Photo: [ArtHouse Studio](https://www.pexels.com/@arthousestudio) via Pexels*

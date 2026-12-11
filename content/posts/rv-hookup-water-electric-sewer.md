@@ -93,8 +93,6 @@ When you disconnect: close both valves, remove the hose from the cleanout first,
 
 ## A Quick Comparison: Full Hookups vs. Partial Hookups vs. Dry Camping
 
-## Sources
-
 | Setup | What You Have | What You Manage |
 |---|---|---|
 | Full hookups (W/E/S) | Water, 30/50-amp electric, sewer | Almost nothing actively |

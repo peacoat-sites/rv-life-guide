@@ -102,8 +102,6 @@ A [surge protector with EMS](https://www.amazon.com/s?k=RV+surge+protector+EMS+5
 
 ## Budget Reality Check for Full-Time Travel Trailer Living
 
-## Sources
-
 People new to this lifestyle routinely underestimate ongoing costs by 40 to 60 percent. Here's what a realistic monthly budget looks like for one or two people:
 
 - Campground fees: $600 to $1,400 per month (mix of full hookup and dry camping keeps this lower)

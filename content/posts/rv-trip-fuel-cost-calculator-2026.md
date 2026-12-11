@@ -184,7 +184,6 @@ This guide synthesizes:
 - [AAA Fuel Prices by State](https://gasprices.aaa.com/)
 - [RV Consumer Group Fuel Efficiency Data](https://rv.org/)
 - [RVShare Trip Cost Analysis](https://rvshare.com/blog/rv-gas/)
-- Personal fuel logs from 8 years [full-time RV living](/how-much-does-rv-life-cost/) across all 50 states
 
 **Current as of June 2026.** Fuel prices update weekly; use the calculator to plug in current prices from [EIA.gov](https://www.eia.gov/petroleum/gasdiesel/) or [GasBuddy.com](https://www.gasbuddy.com/).
 

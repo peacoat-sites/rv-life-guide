@@ -94,10 +94,10 @@ Plan propane for heating, since mornings at high elevation can drop below freezi
 
 ## Sources
 
-- [Recreation.gov]: Federal reservation system for Rocky Mountain National Park, Great Sand Dunes, and Mesa Verde campground booking and release schedules.
-- [Colorado Parks and Wildlife]: State park reservations, pass requirements, and park-specific campground details through COParks.com.
-- [Rocky Mountain National Park, National Park Service]: Official campground information, generator rules, and visitor guidance on the park's website.
-- [Mesa Verde National Park, National Park Service]: Official campground listings, site limits, and services information.
-- [Bureau of Land Management, Colorado]: Rules and guidance for dispersed camping on BLM-managed land across the state.
+- [Recreation.gov](https://www.recreation.gov): Federal reservation system for Rocky Mountain National Park, Great Sand Dunes, and Mesa Verde campground booking and release schedules.
+- [Colorado Parks and Wildlife](https://cpw.state.co.us): State park reservations, pass requirements, and park-specific campground details through COParks.com.
+- [Rocky Mountain National Park, National Park Service](https://www.nps.gov/romo): Official campground information, generator rules, and visitor guidance on the park's website.
+- [Mesa Verde National Park, National Park Service](https://www.nps.gov/meve): Official campground listings, site limits, and services information.
+- [BLM Colorado – Camping and Occupancy Regulations (Dispersed Camping)](https://www.blm.gov/sites/blm.gov/files/docs/2020-11/blm_co_canm_dispersed_camping.pdf): Rules and guidance for dispersed camping on BLM-managed land across the state.
 
 *Photo: [Marek Piwnicki](https://www.pexels.com/@marek-piwnicki-3907296) via Pexels*
