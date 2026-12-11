@@ -1,0 +1,73 @@
+{
+ "steps": {
+  "title": "Run the night ventilation routine",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Close up at sunset",
+   "Open windows and vents when cooler",
+   "Set roof fan to exhaust",
+   "Aim portable fan at your body",
+   "Close everything before sunrise"
+  ],
+  "watch": {
+   "2": "Another is opening windows on the sunny side of the rig while the sun is still on it, which lets hot air in.",
+   "3": "A common mistake is leaving the roof fan in intake mode at night, which pulls hot air in through the vent and recirculates it."
+  }
+ },
+ "decide": {
+  "title": "Choose a cooling approach",
+  "intro": "Answer a couple of quick questions to see which cooling option fits your conditions.",
+  "start": "outdoor_humidity",
+  "nodes": {
+   "outdoor_humidity": {
+    "q": "What is the outdoor humidity like?",
+    "hint": "Dry means under about 40 percent. Check a hygrometer or the local forecast.",
+    "options": [
+     {
+      "label": "Dry, under about 40 percent",
+      "next": "evap_ok"
+     },
+     {
+      "label": "Humid, above about 40 to 50 percent",
+      "next": "humid_hot"
+     }
+    ]
+   },
+   "humid_hot": {
+    "q": "Is it above about 90°F outside?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, above about 90°F",
+      "next": "leave_heat"
+     },
+     {
+      "label": "No, below about 90°F",
+      "next": "humid_mild"
+     }
+    ]
+   },
+   "evap_ok": {
+    "tone": "ok",
+    "tag": "Evaporative cooler helps",
+    "title": "Evaporative cooler can help",
+    "text": "In very dry conditions a portable evaporative cooler can drop the air temperature a meaningful amount. It needs an open window or vent to exhaust the humid air it adds.",
+    "cost": ""
+   },
+   "humid_mild": {
+    "tone": "warn",
+    "tag": "Skip evaporative cooling",
+    "title": "Skip the evaporative cooler",
+    "text": "In humid air, an evaporative cooler adds moisture without much cooling. Rely on shade, window covers, and fans instead.",
+    "cost": ""
+   },
+   "leave_heat": {
+    "tone": "stop",
+    "tag": "Move to cooler ground",
+    "title": "Change location",
+    "text": "Above about 90°F with high humidity, fans move hot humid air around without making you cooler. Move to cooler ground or a cooled space.",
+    "cost": ""
+   }
+  }
+ }
+}
