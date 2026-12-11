@@ -1,8 +1,8 @@
 [
   {
-    "label": "Cost Ownership Calc",
+    "label": "Cost of Ownership Calculator",
     "url": "/rv-cost-of-ownership-calculator/",
-    "icon": "🧮",
+    "icon": "💵",
     "match": [
       "cost",
       "ownership"
@@ -10,9 +10,9 @@
     "desc": "Add up the true yearly cost of owning and running your RV."
   },
   {
-    "label": "Fuel Cost Calc",
+    "label": "Fuel Cost Calculator",
     "url": "/rv-fuel-cost-calculator/",
-    "icon": "🧮",
+    "icon": "⛽",
     "match": [
       "fuel",
       "cost"
@@ -20,16 +20,16 @@
     "desc": "Estimate fuel costs for your next RV trip by distance and MPG."
   },
   {
-    "label": "Solar Calc",
+    "label": "RV Solar Calculator",
     "url": "/rv-solar-calculator/",
-    "icon": "🧮",
+    "icon": "☀️",
     "match": [
       "solar"
     ],
     "desc": "Size the solar setup you need to power your RV off-grid."
   },
   {
-    "label": "Pre Departure",
+    "label": "Pre-Departure Checklist",
     "url": "/rv-pre-departure-checklist/",
     "icon": "✅",
     "match": [
@@ -39,9 +39,9 @@
     "desc": "Run every safety check before you pull out of the driveway."
   },
   {
-    "label": "Towing Capacity Calc",
+    "label": "Towing Capacity Calculator",
     "url": "/rv-towing-capacity-calculator/",
-    "icon": "🧮",
+    "icon": "🛻",
     "match": [
       "towing",
       "capacity"
