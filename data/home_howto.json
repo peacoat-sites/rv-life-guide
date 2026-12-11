@@ -1,0 +1,31 @@
+{
+ "title": "How to set up an RV solar power system",
+ "steps": [
+  {
+   "icon": "calculator",
+   "title": "Measure loads and size",
+   "text": "Monitor your actual loads for three days, convert them to daily watt-hours, then size panels and batteries using the lower sun-hour estimate."
+  },
+  {
+   "icon": "battery-charging",
+   "title": "Install the batteries first",
+   "text": "Mount the battery bank in its permanent location and install the main fuse within 18 inches of the positive terminal."
+  },
+  {
+   "icon": "cable",
+   "title": "Place controller, run cable",
+   "text": "Mount the charge controller near the batteries, then run the roof cable and seal the entry before any panels go up."
+  },
+  {
+   "icon": "sun",
+   "title": "Mount and connect panels",
+   "text": "Bolt the panels down, seal every penetration, then connect panels and controller to the batteries in the order your controller manual specifies."
+  },
+  {
+   "icon": "plug-zap",
+   "title": "Configure, then add inverter",
+   "text": "Set the controller's lithium charge profile and verify readings, then wire the inverter directly to the batteries with its own fuse."
+  }
+ ],
+ "url": "/how-to-set-up-rv-solar-power-system-step-by-step/"
+}
