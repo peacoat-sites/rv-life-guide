@@ -1,0 +1,80 @@
+{
+ "decide": {
+  "title": "Find your no-start cause",
+  "intro": "Answer two quick questions about what happens when you turn the key.",
+  "start": "crank",
+  "nodes": {
+   "crank": {
+    "q": "What happens when you turn the key?",
+    "hint": "Listen closely for clicks.",
+    "options": [
+     {
+      "label": "Nothing at all, no click",
+      "next": "nothing"
+     },
+     {
+      "label": "Rapid clicking",
+      "next": "rapid"
+     },
+     {
+      "label": "Single loud click",
+      "next": "single"
+     },
+     {
+      "label": "Cranks but won't fire",
+      "next": "fuel"
+     }
+    ]
+   },
+   "nothing": {
+    "tone": "ok",
+    "tag": "Often DIY",
+    "title": "Check battery, fuse, ignition switch",
+    "text": "Likely causes are a dead chassis battery, a blown main fuse or a bad ignition switch. This is usually a DIY fix. Test the chassis battery with a meter, not the house batteries.",
+    "cost": "$0 to $180"
+   },
+   "rapid": {
+    "tone": "ok",
+    "tag": "Jump and recharge",
+    "title": "Battery is too weak",
+    "text": "Rapid clicking means low battery voltage that can't deliver the amps. Jump it, let it run for 20 minutes, then get the battery tested.",
+    "cost": "$0 to $200 (battery)"
+   },
+   "single": {
+    "tone": "warn",
+    "tag": "Starter suspect",
+    "title": "Check relay and starter",
+    "text": "A single loud click points to a starter relay or starter motor failure. You can test a relay by swapping it with an identical one from another circuit. This is sometimes a DIY fix.",
+    "cost": "$85 to $450+"
+   },
+   "fuel": {
+    "q": "Is it a gas or diesel engine?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Gas",
+      "next": "gas"
+     },
+     {
+      "label": "Diesel",
+      "next": "diesel"
+     }
+    ]
+   },
+   "gas": {
+    "tone": "ok",
+    "tag": "Usually DIY",
+    "title": "Look at fuel and ignition",
+    "text": "Likely causes are fuel delivery, ignition or a flooded engine. This is usually a DIY fix.",
+    "cost": "$0 to $300"
+   },
+   "diesel": {
+    "tone": "warn",
+    "tag": "Go carefully",
+    "title": "Check air, gelling and injectors",
+    "text": "Look for air in the fuel lines, gelled fuel or an injector fault. Check your chassis manual for the priming procedure. Don't crank repeatedly if the dash shows codes.",
+    "cost": "$0 to $600"
+   }
+  }
+ }
+}

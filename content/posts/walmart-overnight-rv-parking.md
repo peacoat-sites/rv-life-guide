@@ -49,6 +49,8 @@ Rural and suburban stores in the South and Midwest tend to be more welcoming. Te
 
 These figures are ballpark estimates from community-sourced data, not a formal survey. I don't have a clean dataset on this, so treat them as directional.
 
+{{< ib "decide" />}}
+
 ## The Unwritten Rules That Keep This Going
 
 The reason Walmart parking still exists as an option in hundreds of locations is because enough RVers have been respectful enough that stores keep allowing it. That's genuinely fragile. A few bad actors in a lot are enough for a manager to decide it's not worth it.

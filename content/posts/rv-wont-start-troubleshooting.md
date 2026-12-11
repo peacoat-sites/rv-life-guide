@@ -92,6 +92,8 @@ Figures are estimates as of July 2026 and are meant as rough guides. Parts and l
 
 The intermittent no-start is the most annoying category because it's so hard to reproduce. Loose grounds are criminally underdiagnosed. Clean, tight ground connections at the battery, the chassis, and the engine block are worth checking even when everything seems fine.
 
+{{< ib "decide" />}}
+
 ## Grounds, Grounds, Grounds
 
 I'm going to sound like a broken record here but I don't care: bad ground connections cause more mysterious RV electrical failures than almost anything else. The chassis of the RV is the return path for electrical current. Corrosion, loose bolts, or frayed wires at any ground point add resistance and cause weird symptoms: slow cranking, dim lights when cranking, gauges that don't read right, and intermittent no-starts.

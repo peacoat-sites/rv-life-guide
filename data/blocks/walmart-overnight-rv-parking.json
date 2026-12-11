@@ -1,0 +1,66 @@
+{
+ "decide": {
+  "title": "Should you park at this Walmart tonight?",
+  "intro": "Answer two quick questions to see what the article suggests.",
+  "start": "area",
+  "nodes": {
+   "area": {
+    "q": "Where is the store?",
+    "hint": "Think about the state and whether it is urban.",
+    "options": [
+     {
+      "label": "Urban area, or California, Oregon, or parts of Colorado",
+      "next": "avoid"
+     },
+     {
+      "label": "Rural or suburban South or Midwest",
+      "next": "called"
+     },
+     {
+      "label": "Somewhere else",
+      "next": "called"
+     }
+    ]
+   },
+   "called": {
+    "q": "Have you called the store and asked for the manager on duty?",
+    "hint": "Apps can be outdated.",
+    "options": [
+     {
+      "label": "Yes, and they said yes",
+      "next": "go"
+     },
+     {
+      "label": "Yes, and they said no",
+      "next": "avoid"
+     },
+     {
+      "label": "Not yet",
+      "next": "call"
+     }
+    ]
+   },
+   "avoid": {
+    "tone": "stop",
+    "tag": "Move on",
+    "title": "Pick another place",
+    "text": "Local rules often leave managers no choice but to say no. Thank them and move on to a campground, Cracker Barrel, or a rest area.",
+    "cost": ""
+   },
+   "call": {
+    "tone": "warn",
+    "tag": "Call first",
+    "title": "Call the store directly",
+    "text": "Ask for the manager on duty, not the greeter. Skip the 1-800 number, since decisions are made at the store level.",
+    "cost": ""
+   },
+   "go": {
+    "tone": "ok",
+    "tag": "Good to go",
+    "title": "Park for one night",
+    "text": "Arrive after 7 PM and leave by 7 AM. Keep slides in, skip the generator after 10 PM, and take your trash to a bin.",
+    "cost": "$0"
+   }
+  }
+ }
+}

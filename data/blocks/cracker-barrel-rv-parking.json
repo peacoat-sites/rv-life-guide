@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Is this Cracker Barrel a good overnight stop?",
+  "intro": "Answer two quick questions about the lot and the manager.",
+  "start": "manager",
+  "nodes": {
+   "manager": {
+    "q": "What does the manager say when you ask about overnight RV parking?",
+    "hint": "Ask a manager, not a server, during business hours.",
+    "options": [
+     {
+      "label": "Says no or there is a no-overnight sign",
+      "next": "no"
+     },
+     {
+      "label": "Says yes or points to a spot",
+      "next": "lot"
+     },
+     {
+      "label": "I could not ask, the restaurant is closed",
+      "next": "closed"
+     }
+    ]
+   },
+   "lot": {
+    "q": "What does the lot look like?",
+    "hint": "Check for the warning signs before settling in.",
+    "options": [
+     {
+      "label": "Big lot, other RVs, light truck traffic",
+      "next": "good"
+     },
+     {
+      "label": "Tight lot, no other RVs, or heavy truck traffic",
+      "next": "risky"
+     }
+    ]
+   },
+   "no": {
+    "tone": "stop",
+    "tag": "Move on",
+    "title": "Do not stay here",
+    "text": "Signs are usually obeyed. Local rules decide the answer, so find another stop.",
+    "cost": ""
+   },
+   "closed": {
+    "tone": "warn",
+    "tag": "Go carefully",
+    "title": "Arriving after hours is not recommended",
+    "text": "Arriving after hours is not recommended for first-timers. Restrooms close with the restaurant, so you are on your own.",
+    "cost": ""
+   },
+   "good": {
+    "tone": "ok",
+    "tag": "Good to stay",
+    "title": "Park at the far edge and stay quiet",
+    "text": "Park away from the entrance, buy dinner or breakfast, and keep the generator off past 10 PM. Leave before 8 AM.",
+    "cost": ""
+   },
+   "risky": {
+    "tone": "warn",
+    "tag": "Risky spot",
+    "title": "Think about another lot",
+    "text": "These are the warning signs of a bad overnight. If you stay, keep your engine and generator quiet so you do not become the reason a manager says no.",
+    "cost": ""
+   }
+  }
+ }
+}

@@ -82,6 +82,8 @@ A great Cracker Barrel overnight usually looks like this: a rural spot with a lo
 
 Apps like iOverlander and Campendium have user-reported Cracker Barrel reviews. Not all of them are current, but a location with 20 positive reviews from the past year is almost always safe to assume is still welcoming. One negative review from six months ago shouldn't disqualify a spot, but two or three is a pattern.
 
+{{< ib "decide" />}}
+
 ## The Bigger Context
 
 ## Sources
