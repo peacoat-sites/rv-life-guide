@@ -96,3 +96,6 @@
 # 2026-12-10: GA4 404s found by audit after restore
 /lippert-and-patrick-industries-are-merging-here-is-what-it-means-for-y / 301
 /lippert-and-patrick-industries-are-merging-here-is-what-it-means-for-y/ / 301
+# 2026-12-12: old URLs still requested (GA4 404 report)
+/rv-community-social-life/ /is-thousand-trails-membership-worth-it-for-full-timers/ 301
+/rv-community-social-life /is-thousand-trails-membership-worth-it-for-full-timers/ 301
