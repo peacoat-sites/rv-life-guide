@@ -5,7 +5,7 @@ draft: false
 description: "Explore the realities of year-round RV living, including costs, challenges, legal considerations, and practical tips for making it work long-term."
 image: "/img/heroes/11437977.jpg"
 categories: ["costs"]
-tags: ["live", "year", "round"]
+tags: ["full-time living", "winterizing"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

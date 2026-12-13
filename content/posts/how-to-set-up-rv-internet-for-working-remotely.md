@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best RV internet options for remote work, including cellular data plans, mobile hotspots, and satellite solutions to stay connected on the road."
 image: "/img/heroes/11280672.jpg"
 categories: ["setup"]
-tags: ["internet", "working", "remotely"]
+tags: ["remote work", "full-time living"]
 slug: "how-to-set-up-rv-internet-for-working-remotely"
 affiliate_disclosure: false
 faqs:

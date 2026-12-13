@@ -6,7 +6,7 @@ draft: true
 description: "Discover why RVers are dominating the Dust-Off Summer of 2026 with epic road trips, smart travel tips, and the freedom to explore America on their own terms."
 image: "/img/heroes/16862428.jpg"
 categories: ["trending"]
-tags: ["rvers", "winning", "dust-off", "summer", "2026"]
+tags: ["national parks", "rv driving"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

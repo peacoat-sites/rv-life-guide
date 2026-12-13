@@ -5,7 +5,7 @@ draft: false
 description: "Discover how much solar power your RV needs to stay off-grid. Learn about panel sizes, battery banks, and energy requirements to build the perfect solar setup."
 image: "/img/heroes/8853500.jpg"
 categories: ["boondocking"]
-tags: ["much", "solar"]
+tags: ["solar power", "lithium batteries"]
 slug: "how-much-solar-for-rv"
 affiliate_disclosure: false
 faqs:

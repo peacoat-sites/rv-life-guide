@@ -6,7 +6,7 @@ draft: true
 description: "Discover the real pros and cons of RV life, from freedom and adventure to maintenance costs and limited space, to help you decide if full-time RV living is righ"
 image: "/img/heroes/14766758.jpg"
 categories: ["basics"]
-tags: ["life", "pros", "cons"]
+tags: ["full-time living", "rv budget"]
 slug: "rv-life-pros-and-cons"
 affiliate_disclosure: false
 faqs:

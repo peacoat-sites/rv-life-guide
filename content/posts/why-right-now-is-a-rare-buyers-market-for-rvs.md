@@ -6,7 +6,7 @@ draft: false
 description: "Now is an exceptional time to purchase an RV with unprecedented buyer advantages. Discover why current market conditions favor buyers and how to capitalize on t"
 image: "/img/heroes/12700837.jpg"
 categories: ["trending"]
-tags: ["right", "rare", "buyer's", "market"]
+tags: ["rv buying", "used rvs"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

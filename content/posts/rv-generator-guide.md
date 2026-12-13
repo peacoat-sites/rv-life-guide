@@ -5,7 +5,7 @@ draft: false
 description: "Learn everything about RV generators in our complete guide. Discover types, fuel options, sizing tips, and maintenance advice to keep your rig powered anywhere."
 image: "/img/heroes/25284586.jpg"
 categories: ["boondocking"]
-tags: ["generator", "guide"]
+tags: ["rv generators", "rv buying"]
 slug: "rv-generator-guide"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best snowbird RV parks in Florida for winter escapes. Enjoy warm weather, amazing amenities, and affordable long-term rates perfect for seasonal tr"
 image: "/img/heroes/31642503.jpg"
 categories: ["campgrounds"]
-tags: ["snowbird", "parks", "Florida"]
+tags: ["snowbirds", "campgrounds"]
 slug: "snowbird-rv-parks-florida"
 affiliate_disclosure: false
 faqs:

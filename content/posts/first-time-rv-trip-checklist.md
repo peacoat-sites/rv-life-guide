@@ -7,7 +7,7 @@ draft: true
 description: "Heading out for your first RV trip? Use this 47-item checklist covering hookups, safety gear, and supplies to avoid costly rookie mistakes."
 image: "/img/heroes/11280665.jpg"
 categories: ["basics"]
-tags: ["first", "time", "trip", "checklist"]
+tags: ["campgrounds", "rv classes"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best RV camping memberships that can save you hundreds annually. Compare top clubs like Thousand Trails, Passport America, and Harvest Hosts to fin"
 image: "/img/heroes/13244984.jpg"
 categories: ["memberships"]
-tags: ["best", "camping", "memberships", "save", "money"]
+tags: ["camping memberships", "campgrounds"]
 slug: "best-rv-camping-memberships-to-save-money"
 affiliate_disclosure: false
 faqs:

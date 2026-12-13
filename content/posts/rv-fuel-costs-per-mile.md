@@ -5,7 +5,7 @@ draft: false
 description: "Plan your RV road trip budget with confidence. Learn how to calculate RV fuel costs per mile, factors that affect MPG, and tips to reduce your fuel expenses."
 image: "/img/heroes/5594382.jpg"
 categories: ["costs"]
-tags: ["fuel", "costs", "mile"]
+tags: ["rv budget", "rv driving"]
 slug: "rv-fuel-costs-per-mile"
 affiliate_disclosure: false
 faqs:

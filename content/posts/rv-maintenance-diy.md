@@ -6,7 +6,7 @@ draft: true
 description: "Learn essential RV maintenance DIY tips to save money and keep your rig road-ready. Covers roof seals, plumbing, electrical, and more for every skill level."
 image: "/img/heroes/36833085.jpg"
 categories: ["maintenance"]
-tags: ["maintenance"]
+tags: ["rv maintenance", "rv repair"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

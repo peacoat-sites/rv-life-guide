@@ -5,7 +5,7 @@ draft: false
 description: "Thinking about full-time RV living? Discover if a Thousand Trails membership saves money, offers enough campgrounds, and truly fits the full-timer lifestyle."
 image: "/img/heroes/14766770.jpg"
 categories: ["memberships"]
-tags: ["thousand", "trails", "membership", "worth", "full-timers"]
+tags: ["camping memberships", "full-time living"]
 slug: "is-thousand-trails-membership-worth-it-for-full-timers"
 affiliate_disclosure: false
 author: "Tony Reeves"

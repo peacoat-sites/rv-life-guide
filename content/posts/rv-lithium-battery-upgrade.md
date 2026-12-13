@@ -5,7 +5,7 @@ draft: false
 description: "Upgrade your RV with a lithium battery for longer trips, faster charging, and reduced weight. Discover top options, installation tips, and cost comparisons insi"
 image: "/img/heroes/7967376.jpg"
 categories: ["boondocking"]
-tags: ["lithium", "battery", "upgrade"]
+tags: ["lithium batteries", "solar power"]
 slug: "rv-lithium-battery-upgrade"
 affiliate_disclosure: false
 faqs:

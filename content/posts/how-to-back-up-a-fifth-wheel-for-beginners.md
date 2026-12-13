@@ -6,7 +6,7 @@ draft: true
 description: "Master the fundamentals of backing up a fifth wheel with practical techniques, common mistakes to avoid, and step-by-step guidance for beginners."
 image: "/img/heroes/13870641.jpg"
 categories: ["towing"]
-tags: ["back", "fifth", "wheel", "beginners"]
+tags: ["rv driving", "rv towing"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

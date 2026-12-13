@@ -6,7 +6,7 @@ draft: true
 description: "Wondering if an RV extended warranty is worth it? We break down costs, coverage, and when it makes sense to buy one for your motorhome or trailer."
 image: "/img/heroes/30131061.jpg"
 categories: ["basics"]
-tags: ["extended", "warranty", "worth"]
+tags: ["rv insurance", "rv buying"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

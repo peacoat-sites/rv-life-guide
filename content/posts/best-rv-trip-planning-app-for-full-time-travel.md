@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best RV trip planning apps for full-time travelers. Compare top tools for routing, campsite finding, and life on the road."
 image: "/img/heroes/5921677.jpg"
 categories: ["apps"]
-tags: ["best", "trip", "planning", "full-time", "travel"]
+tags: ["camping apps", "full-time living"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

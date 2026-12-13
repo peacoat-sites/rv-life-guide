@@ -6,7 +6,7 @@ draft: true
 description: "Canadian snowbirds are ditching U.S. RV parks this winter amid rising tensions and costs. Discover where they're heading instead and what it means for American "
 image: "/img/heroes/6993416.jpg"
 categories: ["trending"]
-tags: ["canadian", "snowbirds", "skipping", "u.s.", "parks"]
+tags: ["snowbirds", "campgrounds"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

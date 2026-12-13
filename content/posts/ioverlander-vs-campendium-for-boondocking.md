@@ -7,7 +7,7 @@ draft: true
 description: "Compare iOverlander and Campendium for finding boondocking sites. Explore features, costs, and which app offers the best free camping locations."
 image: "/img/heroes/5589130.jpg"
 categories: ["apps"]
-tags: ["ioverlander", "campendium", "boondocking"]
+tags: ["camping apps", "boondocking"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover the key differences between Class A, Class B, and Class C RVs to find the perfect motorhome for your lifestyle, budget, and travel needs."
 image: "/img/heroes/18191469.jpg"
 categories: ["basics"]
-tags: ["Class", "Class", "Class"]
+tags: ["rv buying", "rv brands"]
 slug: "class-a-vs-class-b-vs-class-c-rv"
 affiliate_disclosure: false
 faqs:

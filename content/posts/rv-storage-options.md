@@ -7,7 +7,7 @@ draft: true
 description: "Compare RV storage solutions with real pricing. Find covered, uncovered, and climate-controlled options that fit your budget and needs."
 image: "/img/heroes/32011828.jpg"
 categories: ["costs"]
-tags: ["storage", "options"]
+tags: ["rv budget", "rv maintenance"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

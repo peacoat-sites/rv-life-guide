@@ -6,7 +6,7 @@ draft: true
 description: "New shore power safety rules are coming for all new RVs. Learn what changes are ahead, how they affect your rig, and what it means for safer campground connecti"
 image: "/img/heroes/13016664.jpg"
 categories: ["trending"]
-tags: ["shore", "power", "safety", "rule", "coming"]
+tags: ["rv electrical", "campgrounds"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

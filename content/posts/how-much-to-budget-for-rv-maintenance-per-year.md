@@ -7,7 +7,7 @@ draft: true
 description: "Learn how much to set aside yearly for RV maintenance, repair costs, and seasonal upkeep to keep your motorhome running smoothly."
 image: "/img/heroes/8478244.jpg"
 categories: ["costs"]
-tags: ["much", "budget", "maintenance", "year"]
+tags: ["rv maintenance", "rv budget"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

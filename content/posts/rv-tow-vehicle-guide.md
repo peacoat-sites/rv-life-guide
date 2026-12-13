@@ -5,7 +5,7 @@ draft: false
 description: "RV tow vehicle buying guide: Learn weight capacity, engine requirements, safety features and towing laws to choose the perfect truck or SUV for your needs."
 image: "/img/heroes/21858746.jpg"
 categories: ["towing"]
-tags: ["vehicle", "guide"]
+tags: ["tow vehicles", "rv towing", "rv laws"]
 slug: "rv-tow-vehicle-guide"
 affiliate_disclosure: false
 faqs:

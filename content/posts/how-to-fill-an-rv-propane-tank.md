@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to safely fill your RV propane tank at home or at a propane station. Step-by-step instructions for all RV types."
 image: "/img/heroes/14766770.jpg"
 categories: ["maintenance"]
-tags: ["fill", "propane", "tank"]
+tags: ["rv maintenance", "rv repair"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

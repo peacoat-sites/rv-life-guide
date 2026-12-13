@@ -7,7 +7,7 @@ draft: true
 description: "Essential RV parking lot strategies to protect your vehicle, maximize comfort, and avoid common mistakes on the road."
 image: "/img/heroes/34097777.jpg"
 categories: ["basics"]
-tags: ["parking", "tips"]
+tags: ["rv driving", "free camping"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

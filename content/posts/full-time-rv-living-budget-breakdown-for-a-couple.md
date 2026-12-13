@@ -7,7 +7,7 @@ draft: true
 description: "Break down the real expenses couples face living full-time in an RV, from fuel and insurance to food and campgrounds. Plan your budget."
 image: "/img/heroes/7967398.jpg"
 categories: ["costs"]
-tags: ["full-time", "living", "budget", "breakdown", "couple"]
+tags: ["full-time living", "rv budget"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

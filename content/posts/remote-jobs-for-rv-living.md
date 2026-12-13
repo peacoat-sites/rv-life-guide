@@ -6,7 +6,7 @@ draft: true
 description: "Find the best remote jobs for RV living and earn money while traveling full time. Discover flexible careers that let you work from anywhere on the road."
 image: "/img/heroes/20955060.jpg"
 categories: ["income"]
-tags: ["remote", "jobs", "living"]
+tags: ["remote work", "full-time living"]
 slug: "remote-jobs-for-rv-living"
 affiliate_disclosure: false
 faqs:

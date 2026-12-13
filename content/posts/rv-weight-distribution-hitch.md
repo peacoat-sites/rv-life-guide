@@ -7,7 +7,7 @@ draft: true
 description: "Learn how weight distribution hitches reduce tongue weight by 15% and improve RV towing stability. Essential setup guide for safer travel."
 image: "/img/heroes/9137675.jpg"
 categories: ["towing"]
-tags: ["weight", "distribution", "hitch"]
+tags: ["rv towing", "tow vehicles"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

@@ -7,7 +7,7 @@ draft: true
 description: "Learn why RV tire blowouts happen and how proper inflation at 65 PSI prevents dangerous failures on the road."
 image: "/img/heroes/7967365.jpg"
 categories: ["towing"]
-tags: ["blowout", "tire", "prevention"]
+tags: ["rv tires", "rv maintenance"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

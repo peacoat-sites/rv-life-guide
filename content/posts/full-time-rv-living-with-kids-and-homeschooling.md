@@ -7,7 +7,7 @@ draft: true
 description: "Learn how families manage homeschooling while living full-time in an RV, including practical strategies for education, space, and daily routines."
 image: "/img/heroes/8054837.jpg"
 categories: ["lifestyle"]
-tags: ["full-time", "living", "with", "kids", "homeschooling"]
+tags: ["homeschooling", "full-time living"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

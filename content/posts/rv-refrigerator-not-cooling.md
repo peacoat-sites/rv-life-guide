@@ -6,7 +6,7 @@ draft: false
 description: "Fix your RV refrigerator not cooling with these proven troubleshooting steps covering power issues, ventilation, leveling, and common part failures."
 image: "/img/heroes/64613.jpg"
 categories: ["maintenance"]
-tags: ["refrigerator", "cooling"]
+tags: ["rv repair", "rv electrical"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

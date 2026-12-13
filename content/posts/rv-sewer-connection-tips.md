@@ -6,7 +6,7 @@ draft: true
 description: "Learn essential RV sewer connection tips to avoid leaks and odors. Discover the right hoses, fittings, and step-by-step techniques for a clean, hassle-free dump"
 image: "/img/heroes/5875912.jpg"
 categories: ["setup"]
-tags: ["sewer", "connection", "tips"]
+tags: ["sewer and dump", "rv maintenance"]
 slug: "rv-sewer-connection-tips"
 affiliate_disclosure: false
 faqs:

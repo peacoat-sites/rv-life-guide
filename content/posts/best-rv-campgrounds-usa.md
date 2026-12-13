@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best RV campgrounds in the USA with our top picks for scenic routes, full hookups, and family-friendly sites perfect for your next road trip advent"
 image: "/img/heroes/17816414.jpg"
 categories: ["campgrounds"]
-tags: ["best", "campgrounds"]
+tags: ["campgrounds", "full-time living"]
 slug: "best-rv-campgrounds-usa"
 affiliate_disclosure: false
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover tips for living the RV life with dogs. Learn how to keep your pups safe, happy, and comfortable on the road in this complete guide for pet-loving trave"
 image: "/img/heroes/32872983.jpg"
 categories: ["lifestyle"]
-tags: ["life", "with", "dogs"]
+tags: ["pets", "full-time living"]
 slug: "rv-life-with-dogs"
 affiliate_disclosure: false
 faqs:

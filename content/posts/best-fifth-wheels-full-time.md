@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best fifth wheels for full time living. We compare top models for comfort, durability, and space to help you find your perfect home on wheels."
 image: "/img/heroes/17910092.jpg"
 categories: ["basics"]
-tags: ["best", "fifth", "wheels", "full", "time"]
+tags: ["full-time living", "rv buying"]
 slug: "best-fifth-wheels-full-time"
 affiliate_disclosure: false
 faqs:

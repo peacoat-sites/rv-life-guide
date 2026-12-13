@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best snowbird RV parks in Arizona for winter escapes. Enjoy warm weather, great amenities, and affordable long-term stays across the state."
 image: "/img/heroes/8216843.jpg"
 categories: ["campgrounds"]
-tags: ["snowbird", "parks", "arizona"]
+tags: ["snowbirds", "campgrounds"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

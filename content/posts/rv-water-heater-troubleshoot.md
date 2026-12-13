@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to troubleshoot common RV water heater problems with our step-by-step guide. Fix issues fast and get your hot water running again on the road."
 image: "/img/heroes/11437977.jpg"
 categories: ["maintenance"]
-tags: ["water", "heater", "troubleshoot"]
+tags: ["rv repair", "water systems"]
 slug: "rv-water-heater-troubleshoot"
 affiliate_disclosure: false
 faqs:

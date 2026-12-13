@@ -6,7 +6,7 @@ draft: false
 description: "Grand Design Lineage Series E offers innovative Class C motorhome design. Explore unique features, floor plans, and specifications that set this model apart fro"
 image: "/img/heroes/14766762.jpg"
 categories: ["trending"]
-tags: ["grand", "design", "lineage", "series", "class"]
+tags: ["rv brands", "rv buying"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

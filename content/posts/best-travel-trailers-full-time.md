@@ -6,7 +6,7 @@ draft: false
 description: "Discover the best travel trailers for full time living. Compare top models, key features, and expert tips to find your perfect home on wheels today."
 image: "/img/heroes/6367172.jpg"
 categories: ["basics"]
-tags: ["best", "travel", "trailers", "full", "time"]
+tags: ["full-time living", "rv buying"]
 slug: "best-travel-trailers-full-time"
 affiliate_disclosure: false
 faqs:

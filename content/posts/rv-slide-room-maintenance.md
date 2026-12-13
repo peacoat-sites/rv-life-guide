@@ -6,7 +6,7 @@ draft: true
 description: "Keep your RV slide room working smoothly with essential maintenance tips covering seals, tracks, lubrication, and common repairs to prevent costly damage."
 image: "/img/heroes/7967392.jpg"
 categories: ["maintenance"]
-tags: ["slide", "room", "maintenance"]
+tags: ["rv maintenance", "rv repair"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

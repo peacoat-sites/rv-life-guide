@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best apps for finding free campsites across the US. Save money on your next adventure with top-rated tools that locate dispersed and primitive site"
 image: "/img/heroes/7009483.jpg"
 categories: ["apps"]
-tags: ["best", "apps", "finding", "free", "campsites"]
+tags: ["camping apps", "free camping"]
 slug: "best-apps-for-finding-free-campsites"
 affiliate_disclosure: false
 faqs:

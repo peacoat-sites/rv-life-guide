@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best RV sizes for full-time living, from compact van conversions to spacious Class A motorhomes, and find the perfect fit for your lifestyle and bu"
 image: "/img/heroes/29589856.jpg"
 categories: ["basics"]
-tags: ["what", "size", "best", "full-time", "living"]
+tags: ["full-time living", "rv buying"]
 slug: "what-size-rv-is-best-for-full-time-living"
 affiliate_disclosure: false
 faqs:

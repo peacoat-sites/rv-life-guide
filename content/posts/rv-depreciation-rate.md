@@ -7,7 +7,7 @@ draft: false
 description: "Understand how RVs depreciate over time, what factors affect resale value, and how to minimize losses when selling your motorhome."
 image: "/img/heroes/31150629.jpg"
 categories: ["basics"]
-tags: ["depreciation", "rate"]
+tags: ["rv depreciation", "rv buying"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

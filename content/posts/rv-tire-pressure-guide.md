@@ -7,7 +7,7 @@ draft: false
 description: "Learn proper RV tire pressure settings, how to check PSI safely, and why incorrect pressure causes blowouts and uneven wear."
 image: "/img/heroes/5712703.jpg"
 categories: ["towing"]
-tags: ["tire", "pressure", "guide"]
+tags: ["rv tires", "rv maintenance"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover everything you need to know about RV campground fees, including average costs, what affects pricing, and tips to save money on your next camping trip."
 image: "/img/heroes/19770631.jpg"
 categories: ["costs"]
-tags: ["campground", "fees"]
+tags: ["campgrounds", "rv budget"]
 slug: "rv-campground-fees"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Discover the key differences between full-time RV living and van life. Compare costs, freedom, comfort, and lifestyle to find the best option for your adventure"
 image: "/img/heroes/34142095.jpg"
 categories: ["basics"]
-tags: ["full-time", "living", "life", "pros", "cons"]
+tags: ["van life", "full-time living", "rv budget"]
 slug: "full-time-rv-living-vs-van-life-pros-and-cons"
 affiliate_disclosure: false
 faqs:

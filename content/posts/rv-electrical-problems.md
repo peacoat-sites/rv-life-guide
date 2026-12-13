@@ -7,7 +7,7 @@ draft: false
 description: "Discover why 70% of RV electrical failures happen and learn proven solutions to prevent costly breakdowns on the road."
 image: "/img/heroes/27928761.jpg"
 categories: ["maintenance"]
-tags: ["electrical", "problems"]
+tags: ["rv electrical", "rv repair"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

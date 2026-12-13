@@ -5,7 +5,7 @@ draft: false
 description: "Deciding between a new or used RV? Compare costs, warranties, condition, and depreciation to find the best option for your budget and travel lifestyle."
 image: "/img/heroes/34097777.jpg"
 categories: ["basics"]
-tags: ["used", "buying"]
+tags: ["used rvs", "rv buying", "rv depreciation"]
 slug: "new-vs-used-rv-buying"
 affiliate_disclosure: false
 faqs:

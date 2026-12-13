@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to insulate a camper van for winter living with the best materials, methods, and tips to stay warm and prevent condensation all season long."
 image: "/img/heroes/6945902.jpg"
 categories: ["setup"]
-tags: ["insulate", "camper", "winter", "living"]
+tags: ["van life", "winterizing"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

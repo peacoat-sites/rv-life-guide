@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best RV life bloggers to follow for travel inspiration, campsite tips, full-time living advice, and honest stories from the road."
 image: "/img/heroes/14766759.jpg"
 categories: ["lifestyle"]
-tags: ["life", "bloggers", "follow"]
+tags: ["full-time living"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

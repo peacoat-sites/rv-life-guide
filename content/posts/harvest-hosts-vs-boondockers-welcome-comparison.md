@@ -7,7 +7,7 @@ draft: true
 description: "Compare Harvest Hosts and Boondockers Welcome memberships, costs, and available locations to find the best RV camping network for your travels."
 image: "/img/heroes/13244983.jpg"
 categories: ["memberships"]
-tags: ["harvest", "hosts", "boondockers", "welcome", "comparison"]
+tags: ["camping memberships", "free camping", "boondocking"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

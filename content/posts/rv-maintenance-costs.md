@@ -5,7 +5,7 @@ draft: false
 description: "Regular RV maintenance costs can vary widely. Learn essential upkeep expenses, budget tips, and how to prevent costly repairs for your recreational vehicle."
 image: "/img/heroes/5853933.jpg"
 categories: ["costs"]
-tags: ["maintenance", "costs"]
+tags: ["rv budget", "rv maintenance"]
 slug: "rv-maintenance-costs"
 affiliate_disclosure: false
 faqs:

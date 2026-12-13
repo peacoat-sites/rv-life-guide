@@ -6,7 +6,7 @@ draft: true
 description: "Stay comfortable and protected all winter long in your RV with our step-by-step guide covering insulation, pipe protection, heating systems, and essential cold-"
 image: "/img/heroes/6946419.jpg"
 categories: ["maintenance"]
-tags: ["winterize", "full-time", "living"]
+tags: ["winterizing", "full-time living"]
 slug: "how-to-winterize-an-rv-for-full-time-living"
 affiliate_disclosure: false
 faqs:

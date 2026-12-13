@@ -6,7 +6,7 @@ draft: false
 description: "Discover if you can rent the Entegra Coach Embark, the first electric Class A RV. Learn about availability, pricing, features, and eco-friendly travel options."
 image: "/img/heroes/17273587.jpg"
 categories: ["trending"]
-tags: ["entegra", "coach", "embark:", "actually", "rent"]
+tags: ["rv brands", "rv buying"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

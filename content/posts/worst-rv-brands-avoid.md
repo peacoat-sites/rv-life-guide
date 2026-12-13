@@ -5,7 +5,7 @@ draft: false
 description: "Learn which RV brands have the worst reliability records and what problems owners report most. Make an informed purchase decision."
 image: "/img/heroes/38566814.jpg"
 categories: ["basics"]
-tags: ["worst", "brands", "avoid"]
+tags: ["rv brands", "rv buying"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

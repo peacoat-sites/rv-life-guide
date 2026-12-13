@@ -6,7 +6,7 @@ draft: true
 description: "Calculate your vehicle's maximum towing capacity instantly. Determine safe towing limits based on your car, truck, or SUV specifications."
 image: "/img/heroes/27099096.jpg"
 categories: ["towing"]
-tags: ["towing", "capacity", "calculator"]
+tags: ["rv towing", "tow vehicles"]
 slug: "towing-capacity-calculator"
 affiliate_disclosure: false
 faqs:

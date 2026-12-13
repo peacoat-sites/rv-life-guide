@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to level your RV quickly and safely with our step-by-step guide. Tips on tools, techniques, and common mistakes to avoid for a perfect setup."
 image: "/img/heroes/21624460.jpg"
 categories: ["setup"]
-tags: ["leveling", "guide"]
+tags: ["rv maintenance", "campgrounds"]
 slug: "leveling-rv-guide"
 affiliate_disclosure: false
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Dometic's propane-free water heater revolutionizes RV living with safer, more efficient heating. Discover how this innovation benefits your camping experience a"
 image: "/img/heroes/7476890.jpg"
 categories: ["trending"]
-tags: ["dometic's", "propane-free", "water", "heater", "what"]
+tags: ["water systems", "rv brands"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

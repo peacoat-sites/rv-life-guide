@@ -7,7 +7,7 @@ draft: true
 description: "Learn why your RV black tank sensor fails and discover practical solutions to get accurate readings again without costly repairs."
 image: "/img/heroes/38308085.jpg"
 categories: ["RV Troubleshooting"]
-tags: ["black", "tank", "sensor", "working"]
+tags: ["sewer and dump", "rv repair"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

@@ -5,7 +5,7 @@ draft: false
 description: "Health insurance options for full-time RV living. Compare coverage plans, costs, and tips for staying insured while traveling the road full-time."
 image: "/img/heroes/7476892.jpg"
 categories: ["logistics"]
-tags: ["health", "insurance", "full", "time"]
+tags: ["full-time living", "rv insurance"]
 slug: "health-insurance-full-time-rv"
 affiliate_disclosure: false
 faqs:

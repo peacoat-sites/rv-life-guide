@@ -7,7 +7,7 @@ draft: false
 description: "Learn how to choose the right lithium battery system for your van, including capacity, voltage, and installation considerations for off-grid living."
 image: "/img/heroes/9354535.jpg"
 categories: ["setup"]
-tags: ["best", "lithium", "battery", "setup", "life"]
+tags: ["lithium batteries", "van life"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

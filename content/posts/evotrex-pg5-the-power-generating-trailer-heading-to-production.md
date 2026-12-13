@@ -6,7 +6,7 @@ draft: true
 description: "Evotrex PG5 power-generating trailer enters production. Discover how this innovative vehicle technology generates electricity while towing, revolutionizing sust"
 image: "/img/heroes/19770630.jpg"
 categories: ["trending"]
-tags: ["evotrex", "pg5:", "power-generating", "trailer", "heading"]
+tags: ["rv generators", "rv towing"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

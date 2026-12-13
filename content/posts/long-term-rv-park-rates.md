@@ -5,7 +5,7 @@ draft: false
 description: "Discover affordable long term RV park rates, what to expect monthly, and tips to find the best deals on extended stays at campgrounds and RV communities near yo"
 image: "/img/heroes/30209137.jpg"
 categories: ["campgrounds"]
-tags: ["long", "term", "park", "rates"]
+tags: ["campgrounds", "rv budget"]
 slug: "long-term-rv-park-rates"
 affiliate_disclosure: false
 faqs:

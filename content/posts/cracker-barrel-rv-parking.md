@@ -6,7 +6,7 @@ draft: false
 description: "Cracker Barrel welcomes RV travelers with free overnight parking at most locations. Learn how to find spots, etiquette tips, and what to expect."
 image: "/img/heroes/32366362.jpg"
 categories: ["boondocking"]
-tags: ["cracker", "barrel", "parking"]
+tags: ["free camping", "rv driving"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

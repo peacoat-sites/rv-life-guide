@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best RVs for full time living with our expert guide. Compare top models, key features, and tips to find your perfect home on wheels today."
 image: "/img/heroes/34287642.jpg"
 categories: ["basics"]
-tags: ["best", "full", "time", "living"]
+tags: ["full-time living", "rv buying"]
 slug: "best-rv-for-full-time-living"
 affiliate_disclosure: false
 faqs:

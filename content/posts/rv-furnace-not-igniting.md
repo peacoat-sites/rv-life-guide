@@ -7,7 +7,7 @@ draft: true
 description: "Discover why your RV furnace won't start and learn the most effective fixes to get heat running again before your next trip."
 image: "/img/heroes/220990.jpg"
 categories: ["RV Troubleshooting"]
-tags: ["furnace", "igniting"]
+tags: ["rv repair"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

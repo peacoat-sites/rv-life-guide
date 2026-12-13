@@ -7,7 +7,7 @@ draft: true
 description: "Compare full hookup vs partial hookup RV sites. Learn the 38% cost difference, amenities included, and which option saves you money."
 image: "/img/heroes/3927311.jpg"
 categories: ["setup"]
-tags: ["full", "hookup", "partial", "hookup"]
+tags: ["campgrounds", "rv budget"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

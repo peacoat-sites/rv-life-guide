@@ -7,7 +7,7 @@ draft: true
 description: "California Just Banned Ghost Campers. Learn what this new law means for RV owners, including regulations, penalties, and how it affects your camping plans."
 image: "/img/heroes/30345982.jpg"
 categories: ["trending"]
-tags: ["california", "just", "banned", "ghost", "campers."]
+tags: ["rv laws", "rv registration"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

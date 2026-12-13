@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the rapid rise of data centers is displacing RVers from campgrounds across the US and what it means for the future of outdoor recreation."
 image: "/img/heroes/15422191.jpg"
 categories: ["trending"]
-tags: ["data", "center", "boom", "squeezing", "rvers"]
+tags: ["campgrounds", "full-time living"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover tips for thriving in RV life with pets. Learn about pet-friendly campgrounds, travel safety, space management, and keeping your furry friends happy on "
 image: "/img/heroes/27175422.jpg"
 categories: ["lifestyle"]
-tags: ["life", "with", "pets"]
+tags: ["pets", "campgrounds"]
 slug: "rv-life-with-pets"
 affiliate_disclosure: false
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Full-time RV living requires establishing a legal address. Learn how to set up mail forwarding, domicile, insurance, and registration for your mobile lifestyle."
 image: "/img/heroes/14766772.jpg"
 categories: ["logistics"]
-tags: ["full", "time", "address", "setup"]
+tags: ["mail forwarding", "full-time living", "rv registration"]
 slug: "rv-full-time-address-setup"
 affiliate_disclosure: false
 faqs:

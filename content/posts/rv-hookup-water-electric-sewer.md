@@ -6,7 +6,7 @@ draft: false
 description: "Connect your RV to water, electric, and sewer hookups with ease. Learn step-by-step how to set up full hookups at campgrounds for a comfortable stay."
 image: "/img/heroes/7967386.jpg"
 categories: ["setup"]
-tags: ["hookup", "water", "electric", "sewer"]
+tags: ["water systems", "rv electrical", "sewer and dump"]
 slug: "rv-hookup-water-electric-sewer"
 affiliate_disclosure: false
 faqs:

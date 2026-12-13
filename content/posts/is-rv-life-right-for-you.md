@@ -4,7 +4,7 @@ title: "Is RV Life Right for You? Take the Quiz"
 description: "Curious whether full-time or part-time RV life suits you? Take this fun 7-question quiz to see how well the road-trip lifestyle fits your habits and goals."
 slug: "is-rv-life-right-for-you"
 date: 2026-05-27T10:00:00+00:00
-tags: ["rv life", "rv lifestyle", "quiz", "rv beginners", "road trip living"]
+tags: ["full-time living", "rv buying"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

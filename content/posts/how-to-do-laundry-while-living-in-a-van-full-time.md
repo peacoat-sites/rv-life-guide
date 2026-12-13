@@ -7,7 +7,7 @@ draft: true
 description: "Learn practical strategies for doing laundry full-time in a van, including budget-friendly methods and space-saving solutions for nomadic living."
 image: "/img/heroes/31266418.jpg"
 categories: ["lifestyle"]
-tags: ["laundry", "while", "living", "full-time"]
+tags: ["van life", "water systems"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

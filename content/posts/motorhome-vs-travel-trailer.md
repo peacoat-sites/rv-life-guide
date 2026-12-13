@@ -5,7 +5,7 @@ draft: false
 description: "Trying to choose between a motorhome and a travel trailer? Compare costs, convenience, towing needs, and lifestyle fit to find your perfect RV match."
 image: "/img/heroes/34287636.jpg"
 categories: ["basics"]
-tags: ["motorhome", "travel", "trailer"]
+tags: ["rv buying", "rv budget", "rv towing"]
 slug: "motorhome-vs-travel-trailer"
 affiliate_disclosure: false
 faqs:

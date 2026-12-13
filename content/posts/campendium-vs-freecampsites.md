@@ -7,7 +7,7 @@ draft: true
 description: "Compare Campendium and Freecampsites to find the best camping app for your budget, features, and travel style. Detailed breakdown inside."
 image: "/img/heroes/7967392.jpg"
 categories: ["apps"]
-tags: ["campendium", "freecampsites"]
+tags: ["camping apps", "free camping"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

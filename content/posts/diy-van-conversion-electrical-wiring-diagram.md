@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to wire a DIY van conversion with our comprehensive electrical diagram guide. Step-by-step instructions for safe, reliable 12V and 240V systems."
 image: "/img/heroes/3614763.jpg"
 categories: ["setup"]
-tags: ["conversion", "electrical", "wiring", "diagram"]
+tags: ["rv electrical", "van life"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

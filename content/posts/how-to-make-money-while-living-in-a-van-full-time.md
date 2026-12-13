@@ -6,7 +6,7 @@ draft: true
 description: "Discover practical ways to earn income while living the van life full-time, from remote work and freelancing to selling crafts and leveraging social media monet"
 image: "/img/heroes/7476208.jpg"
 categories: ["income"]
-tags: ["make", "money", "while", "living", "full-time"]
+tags: ["van life", "remote work"]
 slug: "how-to-make-money-while-living-in-a-van-full-time"
 affiliate_disclosure: false
 faqs:

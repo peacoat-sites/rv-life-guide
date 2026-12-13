@@ -7,7 +7,7 @@ draft: false
 description: "Find Walmart locations that allow overnight RV parking, rules to follow, and tips for safe parking while traveling across America."
 image: "/img/heroes/19013116.jpg"
 categories: ["boondocking"]
-tags: ["walmart", "overnight", "parking"]
+tags: ["free camping", "boondocking"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

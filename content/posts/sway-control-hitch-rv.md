@@ -6,7 +6,7 @@ draft: true
 description: "Discover how a sway control hitch improves RV towing safety by reducing trailer sway on highways and winding roads for a smoother, more confident drive."
 image: "/img/heroes/18755796.jpg"
 categories: ["towing"]
-tags: ["sway", "control", "hitch"]
+tags: ["rv towing", "rv driving"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

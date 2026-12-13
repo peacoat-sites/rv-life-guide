@@ -7,7 +7,7 @@ draft: true
 description: "Learn how automatic leveling systems stabilize your RV, improve comfort, and prevent damage. Find out if an auto level upgrade is right for your rig."
 image: "/img/heroes/7476884.jpg"
 categories: ["setup"]
-tags: ["auto", "level", "systems"]
+tags: ["rv buying", "rv maintenance"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

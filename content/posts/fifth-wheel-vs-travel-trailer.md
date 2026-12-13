@@ -5,7 +5,7 @@ draft: false
 description: "Trying to choose between a fifth wheel and a travel trailer? Compare costs, towing requirements, space, and comfort to find the best RV option for you."
 image: "/img/heroes/3274849.jpg"
 categories: ["basics"]
-tags: ["fifth", "wheel", "travel", "trailer"]
+tags: ["rv buying", "rv towing"]
 slug: "fifth-wheel-vs-travel-trailer"
 affiliate_disclosure: false
 faqs:

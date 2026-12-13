@@ -6,7 +6,7 @@ draft: true
 description: "Discover the real monthly costs of van life, from fuel and food to insurance and campsites, and find out if full-time van living fits your budget."
 image: "/img/heroes/4572212.jpg"
 categories: ["costs"]
-tags: ["much", "does", "life", "cost", "month"]
+tags: ["van life", "rv budget"]
 slug: "how-much-does-van-life-cost-per-month"
 affiliate_disclosure: false
 faqs:

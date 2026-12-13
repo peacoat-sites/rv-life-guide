@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to earn a living while traveling full-time in your RV. Explore top remote work ideas, freelance tips, and passive income strategies for the road."
 image: "/img/heroes/5882638.jpg"
 categories: ["income"]
-tags: ["working", "from", "income"]
+tags: ["remote work", "full-time living"]
 slug: "working-from-rv-income"
 affiliate_disclosure: false
 faqs:

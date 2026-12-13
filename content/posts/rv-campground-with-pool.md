@@ -6,7 +6,7 @@ draft: true
 description: "Discover 98 RV campgrounds featuring pools across the country. Compare amenities, rates from $12-$47 per night, and book your next camping adventure."
 image: "/img/heroes/36568259.jpg"
 categories: ["campgrounds"]
-tags: ["campground", "with", "pool"]
+tags: ["campgrounds"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

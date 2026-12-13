@@ -6,7 +6,7 @@ draft: true
 description: "Diagnose and fix a dead RV water pump with these step-by-step troubleshooting tips covering fuses, switches, pressure, and common failure points."
 image: "/img/heroes/6726698.jpg"
 categories: ["RV Troubleshooting"]
-tags: ["water", "pump", "working"]
+tags: ["water systems", "rv repair"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

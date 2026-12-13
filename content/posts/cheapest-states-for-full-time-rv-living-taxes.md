@@ -7,7 +7,7 @@ draft: true
 description: "Discover which states offer the lowest taxes for full-time RV residents. Compare income tax, sales tax, and property tax to maximize your travel budget."
 image: "/img/heroes/32366362.jpg"
 categories: ["costs"]
-tags: ["cheapest", "states", "full-time", "living", "taxes"]
+tags: ["full-time living", "rv budget"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

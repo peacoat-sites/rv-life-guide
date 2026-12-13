@@ -6,7 +6,7 @@ draft: true
 description: "Learn how much RV insurance costs, what factors affect your rates, and how to find the best coverage for your motorhome or travel trailer at an affordable price"
 image: "/img/heroes/7731318.jpg"
 categories: ["basics"]
-tags: ["insurance", "costs"]
+tags: ["rv insurance", "rv budget"]
 slug: "rv-insurance-costs"
 affiliate_disclosure: false
 faqs:

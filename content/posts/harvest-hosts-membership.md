@@ -5,7 +5,7 @@ draft: false
 description: "Join Harvest Hosts and enjoy unique overnight stays at wineries, farms, and breweries across North America. Discover membership benefits, costs, and how to sign"
 image: "/img/heroes/32973537.jpg"
 categories: ["memberships"]
-tags: ["Harvest", "Hosts", "membership"]
+tags: ["free camping", "camping memberships"]
 slug: "harvest-hosts-membership"
 affiliate_disclosure: false
 faqs:

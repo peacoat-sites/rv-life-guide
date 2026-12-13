@@ -5,7 +5,7 @@ draft: false
 description: "Looking to tow a fifth wheel? Learn which trucks have the capacity, payload, and features needed to safely tow your fifth wheel trailer."
 image: "/img/heroes/29206468.jpg"
 categories: ["towing"]
-tags: ["what", "truck", "fifth", "wheel"]
+tags: ["tow vehicles", "rv towing"]
 slug: "what-truck-to-tow-fifth-wheel"
 affiliate_disclosure: false
 faqs:

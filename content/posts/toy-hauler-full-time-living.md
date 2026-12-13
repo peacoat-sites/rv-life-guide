@@ -6,7 +6,7 @@ draft: false
 description: "Discover why 34% of RV enthusiasts are choosing toy hauler full-time living. Real costs, setup tips, and what you need to know."
 image: "/img/heroes/9137675.jpg"
 categories: ["basics"]
-tags: ["hauler", "full", "time", "living"]
+tags: ["full-time living", "rv buying"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

@@ -7,7 +7,7 @@ draft: true
 description: "Boondocking means managing every drop. Learn how to stretch your water supply with proven tips that keep you off-grid longer without sacrificing comfort."
 image: "/img/heroes/14743280.jpg"
 categories: ["boondocking"]
-tags: ["conserve", "water", "while", "boondocking"]
+tags: ["water systems", "boondocking"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

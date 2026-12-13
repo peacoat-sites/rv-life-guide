@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best RV parks for monthly long-term stays with affordable rates, full hookups, great amenities, and welcoming communities perfect for full-time RV "
 image: "/img/heroes/7510491.jpg"
 categories: ["campgrounds"]
-tags: ["best", "parks", "monthly", "long-term", "stays"]
+tags: ["campgrounds", "full-time living"]
 slug: "best-rv-parks-for-monthly-long-term-stays"
 affiliate_disclosure: false
 faqs:

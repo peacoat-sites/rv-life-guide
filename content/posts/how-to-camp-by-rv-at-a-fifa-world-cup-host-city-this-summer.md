@@ -6,7 +6,7 @@ draft: false
 description: "Plan your ultimate FIFA World Cup road trip! Discover top RV camping spots near host cities, plus tips on permits, hookups, and making the most of match days."
 image: "/img/heroes/37187415.jpg"
 categories: ["trending"]
-tags: ["camp", "fifa", "world", "host", "city"]
+tags: ["campgrounds", "rv laws"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

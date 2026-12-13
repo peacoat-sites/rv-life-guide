@@ -6,7 +6,7 @@ draft: true
 description: "Keep your RV black tank fresh and odor-free with the best treatment products and methods. Learn how to maintain your holding tank effectively."
 image: "/img/heroes/8243201.jpg"
 categories: ["maintenance"]
-tags: ["black", "tank", "treatment"]
+tags: ["sewer and dump", "rv maintenance"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

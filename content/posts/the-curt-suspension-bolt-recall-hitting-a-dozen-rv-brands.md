@@ -6,7 +6,7 @@ draft: true
 description: "The CURT Suspension Bolt Recall Hitting a Dozen RV Brands: Learn which RV manufacturers are affected, safety risks, and what owners need to do now."
 image: "/img/heroes/25284586.jpg"
 categories: ["trending"]
-tags: ["curt", "suspension", "bolt", "recall", "hitting"]
+tags: ["rv brands", "rv repair"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

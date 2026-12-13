@@ -5,7 +5,7 @@ draft: false
 description: "Discover tips for working remotely from an RV, including the best gear, internet solutions, and productivity hacks to make your mobile office life a success."
 image: "/img/heroes/37011844.jpg"
 categories: ["lifestyle"]
-tags: ["working", "remotely", "from"]
+tags: ["remote work", "full-time living"]
 slug: "working-remotely-from-rv"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how the de minimis rule change affects RV parts imports, why prices are rising, and what you can do to manage higher costs on essential components."
 image: "/img/heroes/36444011.jpg"
 categories: ["trending"]
-tags: ["minimis", "rule", "change", "will", "raise"]
+tags: ["rv repair", "rv budget"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

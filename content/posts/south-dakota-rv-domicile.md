@@ -6,7 +6,7 @@ draft: true
 description: "Establish your RV domicile in South Dakota and enjoy low registration costs, no state income tax, and simplified vehicle titling for full-time travelers."
 image: "/img/heroes/35890357.jpg"
 categories: ["logistics"]
-tags: ["South", "Dakota", "domicile"]
+tags: ["rv registration", "full-time living"]
 slug: "south-dakota-rv-domicile"
 affiliate_disclosure: false
 faqs:

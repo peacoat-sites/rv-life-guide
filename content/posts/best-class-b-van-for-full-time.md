@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best Class B vans for full-time living. Compare top models for comfort, reliability, and features to find your perfect home on wheels today."
 image: "/img/heroes/19003939.jpg"
 categories: ["basics"]
-tags: ["best", "Class", "full", "time"]
+tags: ["van life", "full-time living"]
 slug: "best-class-b-van-for-full-time"
 affiliate_disclosure: false
 faqs:

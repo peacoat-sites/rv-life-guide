@@ -6,7 +6,7 @@ draft: true
 description: "TPMS Now Standard on Towables: What RV Buyers Need to Know. Learn about tire pressure monitoring requirements, benefits, and what to expect when buying an RV."
 image: "/img/heroes/33516379.jpg"
 categories: ["trending"]
-tags: ["tpms", "standard", "towables:", "what", "buyers"]
+tags: ["rv buying", "rv maintenance"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

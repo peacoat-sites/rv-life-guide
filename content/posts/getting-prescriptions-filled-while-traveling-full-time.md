@@ -6,7 +6,7 @@ draft: true
 description: "Learn how full-time travelers can get prescriptions filled on the road, including tips for mail-order pharmacies, early refills, and traveling internationally."
 image: "/img/heroes/11363786.jpg"
 categories: ["logistics"]
-tags: ["getting", "prescriptions", "filled", "while", "traveling"]
+tags: ["full-time living", "mail forwarding"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

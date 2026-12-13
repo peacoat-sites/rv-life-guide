@@ -6,7 +6,7 @@ draft: true
 description: "Plan the perfect RV backup with our complete guide. Learn essential tips, tools, and techniques to safely and confidently back up your RV every time."
 image: "/img/heroes/12590448.jpg"
 categories: ["basics"]
-tags: ["backing", "guide"]
+tags: ["rv driving", "rv towing"]
 slug: "backing-up-rv-guide"
 affiliate_disclosure: false
 faqs:

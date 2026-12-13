@@ -5,7 +5,7 @@ draft: false
 description: "Discover the freedom of boondocking without hookups. Learn essential tips for water, power, and waste management to camp off-grid confidently anywhere."
 image: "/img/heroes/6170833.jpg"
 categories: ["boondocking"]
-tags: ["boondocking", "without", "hookups"]
+tags: ["boondocking", "water systems", "sewer and dump"]
 slug: "boondocking-without-hookups"
 affiliate_disclosure: false
 faqs:

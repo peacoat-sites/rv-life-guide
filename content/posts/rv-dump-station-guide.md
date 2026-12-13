@@ -5,7 +5,7 @@ draft: false
 description: "Find everything you need to know about RV dump stations, including how to use them, where to find them, costs, and tips for a clean, hassle-free experience."
 image: "/img/heroes/33461665.jpg"
 categories: ["setup"]
-tags: ["dump", "station", "guide"]
+tags: ["sewer and dump", "campgrounds"]
 slug: "rv-dump-station-guide"
 affiliate_disclosure: false
 faqs:

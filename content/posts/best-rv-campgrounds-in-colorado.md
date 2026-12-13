@@ -5,7 +5,7 @@ draft: false
 description: "Discover Colorado's premier RV campgrounds with full hookups, scenic views, and outdoor activities. Find your ideal camping destination today."
 image: "/img/heroes/35190506.jpg"
 categories: ["campgrounds"]
-tags: ["best", "campgrounds", "colorado"]
+tags: ["campgrounds", "national parks"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

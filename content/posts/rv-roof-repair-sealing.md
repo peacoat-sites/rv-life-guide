@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to repair and seal your RV roof with expert tips on the best materials, step-by-step methods, and how to prevent costly leaks and water damage."
 image: "/img/heroes/17539759.jpg"
 categories: ["maintenance"]
-tags: ["roof", "repair", "sealing"]
+tags: ["rv maintenance", "rv repair"]
 slug: "rv-roof-repair-sealing"
 affiliate_disclosure: false
 faqs:

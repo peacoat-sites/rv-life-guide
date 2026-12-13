@@ -7,7 +7,7 @@ draft: true
 description: "Learn full time RV registration costs, requirements, and how to register your RV as a permanent residence across different states."
 image: "/img/heroes/11718102.jpg"
 categories: ["logistics"]
-tags: ["vehicle", "registration", "full", "time"]
+tags: ["rv registration", "full-time living"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

@@ -7,7 +7,7 @@ draft: false
 description: "Learn how RV water pressure regulators work, why 60-100 PSI matters for your system, and how to choose the right one for safe water flow."
 image: "/img/heroes/27413385.jpg"
 categories: ["setup"]
-tags: ["water", "pressure", "regulator"]
+tags: ["water systems", "rv repair"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

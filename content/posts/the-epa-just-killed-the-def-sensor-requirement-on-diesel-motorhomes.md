@@ -6,7 +6,7 @@ draft: true
 description: "The EPA has eliminated the DEF sensor requirement for diesel motorhomes. Learn what this regulatory change means for RV owners, maintenance costs, and complianc"
 image: "/img/heroes/7019371.jpg"
 categories: ["trending"]
-tags: ["just", "killed", "sensor", "requirement", "diesel"]
+tags: ["rv brands", "rv laws"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

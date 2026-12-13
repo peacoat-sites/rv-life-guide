@@ -5,7 +5,7 @@ draft: false
 description: "Discover the top RV travel routes across America with stunning scenery, campgrounds, and must-see stops for your next road trip adventure."
 image: "/img/heroes/8147180.jpg"
 categories: ["lifestyle"]
-tags: ["best", "travel", "routes", "across"]
+tags: ["rv driving", "national parks"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

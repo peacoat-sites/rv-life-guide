@@ -5,7 +5,7 @@ draft: false
 description: "Learn the differences between 30 amp and 50 amp RV electric hookups, how to connect safely, and which service your RV needs for the best camping experience."
 image: "/img/heroes/3019714.jpg"
 categories: ["setup"]
-tags: ["electric", "hookup"]
+tags: ["rv electrical", "campgrounds"]
 slug: "rv-electric-hookup-30-amp-50-amp"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Discover how work camping at RV parks lets you earn free site hookups and income while living the mobile lifestyle full time."
 image: "/img/heroes/17273587.jpg"
 categories: ["income"]
-tags: ["park", "work", "camping"]
+tags: ["campgrounds", "full-time living"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

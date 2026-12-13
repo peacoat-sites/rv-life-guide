@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best national park RV camping tips, top destinations, and essential planning advice to make your next outdoor adventure unforgettable and stress-fr"
 image: "/img/heroes/35554034.jpg"
 categories: ["campgrounds"]
-tags: ["national", "park", "camping"]
+tags: ["national parks", "campgrounds"]
 slug: "national-park-rv-camping"
 affiliate_disclosure: false
 faqs:

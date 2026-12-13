@@ -6,7 +6,7 @@ draft: true
 description: "Stay safe on the road with essential RV towing safety tips covering weight limits, brake controllers, mirrors, speed, and proper hitch setup for every trip."
 image: "/img/heroes/2199293.jpg"
 categories: ["towing"]
-tags: ["towing", "safety", "tips"]
+tags: ["rv towing", "rv driving"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

@@ -7,7 +7,7 @@ draft: false
 description: "Compare mail forwarding services designed for RV owners. Find the best option for receiving packages and documents while traveling full-time."
 image: "/img/heroes/30131065.jpg"
 categories: ["logistics"]
-tags: ["mail", "service", "comparison"]
+tags: ["mail forwarding", "full-time living"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

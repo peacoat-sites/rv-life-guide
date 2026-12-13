@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best RV campgrounds in the Smoky Mountains with full hookups, scenic views, and convenient access to hiking trails and attractions."
 image: "/img/heroes/11437977.jpg"
 categories: ["campgrounds"]
-tags: ["best", "campgrounds", "smoky", "mountains"]
+tags: ["campgrounds", "national parks"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

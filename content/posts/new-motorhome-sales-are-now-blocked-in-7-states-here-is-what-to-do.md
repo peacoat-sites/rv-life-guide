@@ -6,7 +6,7 @@ draft: true
 description: "New motorhome sales blocked in 7 states. Learn which states are affected and discover your options for purchasing or registering your motorhome legally today."
 image: "/img/heroes/12689473.jpg"
 categories: ["trending"]
-tags: ["motorhome", "sales", "blocked", "states.", "here"]
+tags: ["rv laws", "rv registration", "rv buying"]
 author: "Tony Reeves"
 author_slug: "tony-reeves"
 author_title: "RV Maintenance"

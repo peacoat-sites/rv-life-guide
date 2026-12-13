@@ -7,7 +7,7 @@ draft: true
 description: "Learn about RV AC repair costs, common problems, and when to DIY vs. call a technician. Real pricing and maintenance tips."
 image: "/img/heroes/11256510.jpg"
 categories: ["maintenance"]
-tags: ["conditioner", "repair"]
+tags: ["rv repair", "rv maintenance"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

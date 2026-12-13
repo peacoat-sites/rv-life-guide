@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to drive an RV safely with our comprehensive guide. Master steering, braking, backing up, and essential tips for new RV drivers on the road."
 image: "/img/heroes/17366856.jpg"
 categories: ["basics"]
-tags: ["learning", "drive"]
+tags: ["rv driving", "rv classes"]
 slug: "learning-to-drive-rv"
 affiliate_disclosure: false
 faqs:

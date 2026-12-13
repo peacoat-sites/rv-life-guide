@@ -6,7 +6,7 @@ draft: true
 description: "Find the best brake controller for your RV to ensure safe towing. Compare top-rated options, installation tips, and how to choose the right one."
 image: "/img/heroes/7967383.jpg"
 categories: ["towing"]
-tags: ["brake", "controller"]
+tags: ["rv towing", "tow vehicles"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn practical methods to keep your RV comfortable without air conditioning, from ventilation to shade strategies and passive cooling techniques."
 image: "/img/heroes/7476883.jpg"
 categories: ["lifestyle"]
-tags: ["stay", "cool", "without"]
+tags: ["rv maintenance", "boondocking"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

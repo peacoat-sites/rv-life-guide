@@ -6,7 +6,7 @@ draft: false
 description: "Choose your RV domicile state wisely. Compare residency options, tax implications, and registration requirements to find the best state for your needs."
 image: "/img/heroes/17888972.jpg"
 categories: ["logistics"]
-tags: ["domicile", "state", "options"]
+tags: ["rv registration", "rv laws", "full-time living"]
 slug: "rv-domicile-state-options"
 affiliate_disclosure: false
 faqs:

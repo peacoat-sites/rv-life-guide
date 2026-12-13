@@ -5,7 +5,7 @@ draft: false
 description: "Practical safety strategies for women camping off-grid alone, from vehicle prep to emergency planning and campsite selection techniques."
 image: "/img/heroes/27865662.jpg"
 categories: ["boondocking"]
-tags: ["boondocking", "safety", "tips", "solo", "female"]
+tags: ["boondocking", "free camping"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

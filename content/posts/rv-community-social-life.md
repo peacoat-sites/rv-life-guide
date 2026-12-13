@@ -7,7 +7,7 @@ draft: true
 description: "Discover how RV travelers build lasting friendships, join communities, and create meaningful social connections while living the nomadic lifestyle."
 image: "/img/heroes/14766762.jpg"
 categories: ["lifestyle"]
-tags: ["community", "social", "life"]
+tags: ["full-time living"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

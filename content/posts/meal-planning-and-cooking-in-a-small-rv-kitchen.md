@@ -6,7 +6,7 @@ draft: true
 description: "Discover smart meal planning and cooking tips for a small RV kitchen. Save space, reduce waste, and enjoy delicious meals on the road every trip."
 image: "/img/heroes/8154324.jpg"
 categories: ["lifestyle"]
-tags: ["meal", "planning", "cooking", "small", "kitchen"]
+tags: ["full-time living", "rv budget"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

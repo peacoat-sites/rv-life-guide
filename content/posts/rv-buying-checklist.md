@@ -5,7 +5,7 @@ draft: false
 description: "Find the perfect RV with our complete buying checklist. covers condition, systems, history, and costs to help you make a confident, informed purchase decision."
 image: "/img/heroes/7967405.jpg"
 categories: ["basics"]
-tags: ["buying", "checklist"]
+tags: ["rv buying", "used rvs"]
 slug: "rv-buying-checklist"
 affiliate_disclosure: false
 faqs:

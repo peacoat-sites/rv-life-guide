@@ -6,7 +6,7 @@ draft: true
 description: "Learn how often to service RV slide-outs, what maintenance tasks to perform, and tips to keep your slide mechanism working smoothly for years."
 image: "/img/heroes/13304737.jpg"
 categories: ["maintenance"]
-tags: ["often", "service", "slide-outs"]
+tags: ["rv maintenance", "rv repair"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

@@ -7,7 +7,7 @@ draft: true
 description: "Find the right composting toilet for full-time van living. Compare top models, capacity, odor control, and maintenance to keep your mobile home fresh."
 image: "/img/heroes/33054908.jpg"
 categories: ["setup"]
-tags: ["best", "composting", "toilet", "full-time", "life"]
+tags: ["van life", "sewer and dump"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

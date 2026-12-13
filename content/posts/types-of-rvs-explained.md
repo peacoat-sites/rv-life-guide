@@ -6,7 +6,7 @@ draft: true
 description: "Discover the different types of RVs available, from motorhomes and travel trailers to fifth wheels and camper vans, to find the perfect fit for your adventures."
 image: "/img/heroes/26771996.jpg"
 categories: ["basics"]
-tags: ["types", "explained"]
+tags: ["rv buying", "rv classes"]
 slug: "types-of-rvs-explained"
 affiliate_disclosure: false
 faqs:

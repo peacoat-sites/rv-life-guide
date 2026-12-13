@@ -5,7 +5,7 @@ draft: false
 description: "Discover the real costs of RV living, from campsite fees and fuel to maintenance and insurance. Learn how to budget smartly and embrace the open road affordably"
 image: "/img/heroes/34287640.jpg"
 categories: ["costs"]
-tags: ["much", "does", "life", "cost"]
+tags: ["full-time living", "rv budget"]
 slug: "how-much-does-rv-life-cost"
 affiliate_disclosure: false
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "California's new Clean Truck Check program is now affecting diesel motorhome owners. Learn what inspections are required, who's impacted, and how to stay compli"
 image: "/img/heroes/14971465.jpg"
 categories: ["trending"]
-tags: ["california's", "clean", "truck", "check", "hitting"]
+tags: ["rv laws", "rv maintenance"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

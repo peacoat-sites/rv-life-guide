@@ -7,7 +7,7 @@ draft: true
 description: "Zion's RV ban is official. Learn what it means for your trip, alternative routes, and how to plan your visit to this iconic national park."
 image: "/img/heroes/18979864.jpg"
 categories: ["trending"]
-tags: ["zion's", "real:", "what", "planned", "that"]
+tags: ["national parks", "rv laws"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

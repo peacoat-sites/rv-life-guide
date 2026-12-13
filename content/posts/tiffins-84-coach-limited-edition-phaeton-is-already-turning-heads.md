@@ -5,7 +5,7 @@ draft: false
 description: "Discover Tiffin's exclusive 84-Coach Limited Edition Phaeton luxury motorhome. Premium craftsmanship, innovative features, and stunning design turning heads in"
 image: "/img/heroes/9137675.jpg"
 categories: ["trending"]
-tags: ["tiffin's", "84-coach", "limited", "edition", "phaeton"]
+tags: ["rv brands", "rv buying"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

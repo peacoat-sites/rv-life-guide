@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best boondocking free camping spots, tips for dispersed camping on public lands, and essential gear needed for off-grid adventures."
 image: "/img/heroes/5283702.jpg"
 categories: ["costs"]
-tags: ["boondocking", "free", "camping"]
+tags: ["free camping", "boondocking"]
 slug: "boondocking-free-camping"
 affiliate_disclosure: false
 faqs:

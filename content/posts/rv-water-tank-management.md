@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to fill, sanitize, and conserve your RV fresh water tank for safe drinking water on every trip with these essential management tips."
 image: "/img/heroes/2962089.jpg"
 categories: ["boondocking"]
-tags: ["water", "tank", "management"]
+tags: ["water systems", "sewer and dump"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

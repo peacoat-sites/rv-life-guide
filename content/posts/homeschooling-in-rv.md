@@ -6,7 +6,7 @@ draft: true
 description: "Discover how families successfully homeschool while living in an RV full time with practical tips, curriculum ideas, and daily routine strategies."
 image: "/img/heroes/8121123.jpg"
 categories: ["lifestyle"]
-tags: ["homeschooling"]
+tags: ["homeschooling", "full-time living"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

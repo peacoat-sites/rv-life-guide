@@ -5,7 +5,7 @@ draft: false
 description: "Full-time RV mail forwarding solutions: get a permanent address, receive packages, and manage mail while traveling. USPS-approved services explained."
 image: "/img/heroes/7363160.jpg"
 categories: ["logistics"]
-tags: ["mail", "forwarding", "full", "time"]
+tags: ["mail forwarding", "full-time living"]
 slug: "mail-forwarding-full-time-rv"
 affiliate_disclosure: false
 faqs:

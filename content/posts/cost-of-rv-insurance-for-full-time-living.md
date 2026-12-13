@@ -7,7 +7,7 @@ draft: true
 description: "Full-time RV insurance costs $1,500-$3,000 annually. Learn what affects premiums, coverage options, and how to find affordable rates for permanent RV living."
 image: "/img/heroes/34287636.jpg"
 categories: ["costs"]
-tags: ["cost", "insurance", "full-time", "living"]
+tags: ["rv insurance", "full-time living"]
 author: "Barbara Mitchell"
 author_slug: "barbara-mitchell"
 author_title: "Full-Time RV Living"

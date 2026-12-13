@@ -7,7 +7,7 @@ draft: true
 description: "Discover how to locate RV parks with full hookups in your area. Learn search strategies, apps, and tips for finding the best campgrounds nearby."
 image: "/img/heroes/31150629.jpg"
 categories: ["campgrounds"]
-tags: ["find", "parks", "with", "full", "hookups"]
+tags: ["campgrounds", "camping apps"]
 author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"

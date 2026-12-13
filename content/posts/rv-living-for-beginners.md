@@ -6,7 +6,7 @@ draft: true
 description: "Discover everything you need to know about RV living as a beginner, from choosing the right rig to budgeting, camping tips, and life on the open road."
 image: "/img/heroes/7476883.jpg"
 categories: ["basics"]
-tags: ["living", "beginners"]
+tags: ["rv classes", "rv buying"]
 slug: "rv-living-for-beginners"
 affiliate_disclosure: false
 faqs:

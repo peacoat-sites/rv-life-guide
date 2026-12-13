@@ -6,7 +6,7 @@ draft: true
 description: "Discover the real truths about full-time RV living before you make the leap. Learn what experienced RVers wish they had known from the start."
 image: "/img/heroes/5991595.jpg"
 categories: ["lifestyle"]
-tags: ["what", "wish", "knew", "before", "going"]
+tags: ["full-time living", "rv classes"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

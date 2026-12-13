@@ -5,7 +5,7 @@ draft: false
 description: "Used RV prices surge 23% while new inventory dwindles. Explore market trends, supply chain impacts, and what this means for RV buyers and sellers today."
 image: "/img/heroes/31150629.jpg"
 categories: ["trending"]
-tags: ["used", "prices", "inventory", "shrinking"]
+tags: ["used rvs", "rv buying"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

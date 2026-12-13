@@ -5,7 +5,7 @@ draft: false
 description: "Find the best GPS for RV travel. Compare top-rated units designed for large vehicles, with features like campground databases and real-time traffic updates."
 image: "/img/heroes/35484520.jpg"
 categories: ["apps"]
-tags: ["what", "best", "travel"]
+tags: ["camping apps", "rv driving"]
 author: "Greg Hoffman"
 author_slug: "greg-hoffman"
 author_title: "RV Costs"

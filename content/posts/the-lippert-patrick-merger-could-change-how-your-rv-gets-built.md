@@ -6,7 +6,7 @@ draft: true
 description: "Discover how the Lippert-Patrick merger could reshape RV manufacturing, impact quality, supply chains, and what it means for buyers and the future of the indust"
 image: "/img/heroes/18341389.jpg"
 categories: ["trending"]
-tags: ["lippert-patrick", "merger", "could", "change", "your"]
+tags: ["rv brands", "rv buying"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

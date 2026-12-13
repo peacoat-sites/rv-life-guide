@@ -7,7 +7,7 @@ draft: true
 description: "Learn how nearly half of RV nomads successfully travel with cats. Essential tips, setup solutions, and real experiences from the road."
 image: "/img/heroes/8549656.jpg"
 categories: ["lifestyle"]
-tags: ["life", "with", "cats"]
+tags: ["pets", "full-time living"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"

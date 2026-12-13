@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to set up an RV solar power system step by step, from choosing panels and batteries to wiring and installing a charge controller for off-grid living."
 image: "/img/heroes/33379364.jpg"
 categories: ["setup"]
-tags: ["solar", "power", "system", "step", "step"]
+tags: ["solar power", "rv electrical", "lithium batteries"]
 slug: "how-to-set-up-rv-solar-power-system-step-by-step"
 affiliate_disclosure: false
 faqs:

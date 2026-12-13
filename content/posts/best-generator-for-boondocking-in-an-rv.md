@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best generators for boondocking in an RV. Compare top picks for quiet, fuel-efficient power to keep you off-grid and comfortable anywhere."
 image: "/img/heroes/23153100.jpg"
 categories: ["boondocking"]
-tags: ["best", "generator", "boondocking"]
+tags: ["rv generators", "boondocking"]
 author: "Julia Davidson"
 author_slug: "julia-davidson"
 author_title: "Boondocking"
