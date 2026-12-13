@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a step-by-step RV plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your rig, your budget and your timeline, laid out the way an experienced full-time RVer would walk you through it.",
+  "note": "Gas, electrical and water system work carries real risk. Your plan will flag any step that should go to a licensed RV technician, and you should always check results against your owner's manual.",
+  "plans": [
+    {
+      "key": "winter",
+      "label": "Winterize my RV",
+      "fields": [
+        {
+          "k": "rig",
+          "l": "Your RV",
+          "ph": "2019 travel trailer, 28 ft, tank water heater"
+        },
+        {
+          "k": "where",
+          "l": "Where you store it",
+          "ph": "Northern Minnesota, outdoors, uncovered"
+        },
+        {
+          "k": "when",
+          "l": "When freezing starts",
+          "ph": "Nights below freezing in 3 weeks"
+        },
+        {
+          "k": "gear",
+          "l": "Tools and skills you have",
+          "ph": "air compressor, RV antifreeze, no propane experience"
+        }
+      ],
+      "prompt": "Act as an experienced RV technician who teaches full-time owners how to winterize their rigs. Build me a winterizing plan for my RV.\n\nRig: {rig}\nWhere it is stored: {where}\nWhen freezing starts: {when}\nTools and skills I have: {gear}\n\nGive me:\n1. A step-by-step winterizing order for my rig type, covering fresh water lines, the water heater, holding tanks and appliances, with what to skip and why.\n2. A supplies list with the cost categories to budget for, and where to check current prices.\n3. A checklist for the day before the freeze, and a checklist for spring to de-winterize safely.\n4. Which steps need a licensed RV technician (for example gas, propane or electrical work), and what to tell the shop.\n5. The most common freeze-damage mistakes on this type of rig and how to check for each one.\n\nDo not invent antifreeze quantities, prices or manufacturer rules. Tell me to check my owner's manual and the product label instead. Ask me up to 3 questions first if something important is missing."
+    },
+    {
+      "key": "budget",
+      "label": "Build a full-time RV budget",
+      "fields": [
+        {
+          "k": "income",
+          "l": "Monthly income after tax",
+          "ph": "Remote job, about 4,500"
+        },
+        {
+          "k": "rig",
+          "l": "Your rig and any loan",
+          "ph": "Used 32 ft fifth wheel, no loan"
+        },
+        {
+          "k": "style",
+          "l": "How you travel",
+          "ph": "Move every 2 to 4 weeks, mostly campgrounds"
+        },
+        {
+          "k": "unknown",
+          "l": "Costs you are unsure about",
+          "ph": "insurance, fuel, campground fees"
+        }
+      ],
+      "prompt": "Act as a financial planner who specialises in full-time RV living. Help me build a realistic monthly and annual budget for life on the road.\n\nMonthly income after tax: {income}\nMy rig and any loan: {rig}\nHow I travel: {style}\nCosts I am unsure about: {unknown}\n\nGive me:\n1. A budget template with every category a full-time RVer usually needs (site fees, fuel, insurance, maintenance, repairs, propane, electricity, phone and internet, mail forwarding, health cover, and a repair reserve), with a sample line for each.\n2. A list of the costs I should look up for my exact rig and state, and where to check each one (insurers, campground directories, fuel price trackers, manufacturer documents).\n3. A way to model three scenarios: tight, comfortable and a bad month with a major repair, and what to cut first in each.\n4. A savings and reserve target based on my rig's age and type, explained as a method I can apply to my own numbers.\n5. A monthly tracking routine so I can compare actual spending with the plan after 60 days.\n\nDo not invent prices, insurance quotes, campground rates or tax rules. For each cost, tell me where to get a current figure. Ask me up to 3 questions first if something important is missing."
+    },
+    {
+      "key": "route",
+      "label": "Plan a route across the USA",
+      "fields": [
+        {
+          "k": "rig",
+          "l": "Your rig and length",
+          "ph": "Class C motorhome, 26 ft, tows a small car"
+        },
+        {
+          "k": "trip",
+          "l": "Start, end and rough dates",
+          "ph": "Phoenix in March to Seattle by July"
+        },
+        {
+          "k": "pace",
+          "l": "Pace and stop length",
+          "ph": "2 to 3 nights per stop, one long stop in summer"
+        },
+        {
+          "k": "want",
+          "l": "What you want to see",
+          "ph": "national parks, mountain towns, avoid snow"
+        }
+      ],
+      "prompt": "Act as a veteran full-time RVer and route planner. Build me a practical route plan for a long trip across the United States.\n\nMy rig: {rig}\nTrip start, end and dates: {trip}\nPace and stop length: {pace}\nWhat I want to see: {want}\n\nGive me:\n1. A proposed route broken into legs, with the reason for each stop order, and a note on which legs suit my rig's length and height.\n2. A checklist of what to verify on each leg: height and weight limits, grades, low clearances, fuel range, propane refill points and dump stations.\n3. A booking timeline: which campgrounds or parks to reserve early, which to leave open, and how far ahead to book in peak season.\n4. Weather and season risks along the route for my dates, and a backup plan for each risky leg.\n5. The navigation setup I should use (a truck or RV-specific GPS, offline maps, and a paper backup), with what to check before each day of driving.\n\nDo not invent campground names, reservation windows, road closures or fees. Tell me exactly where to check each one, such as official park sites, state DOT pages and campground directories. Ask me up to 3 questions first if something important is missing."
+    },
+    {
+      "key": "buy",
+      "label": "Choose my first full-time RV",
+      "fields": [
+        {
+          "k": "budget",
+          "l": "Budget and how you will pay",
+          "ph": "60,000 cash, no trade-in"
+        },
+        {
+          "k": "crew",
+          "l": "Who will live in it",
+          "ph": "two adults and one dog"
+        },
+        {
+          "k": "tow",
+          "l": "Tow vehicle or driving",
+          "ph": "1500 pickup, can tow about 8,000 lbs"
+        },
+        {
+          "k": "use",
+          "l": "Where you will park most",
+          "ph": "private campgrounds, some boondocking"
+        }
+      ],
+      "prompt": "Act as an RV buying advisor who has helped many first-time buyers choose a full-time rig. Help me narrow my choice and avoid expensive mistakes.\n\nBudget and payment: {budget}\nWho will live in it: {crew}\nTow vehicle or driving: {tow}\nWhere I will park most: {use}\n\nGive me:\n1. The rig types that fit my budget, crew and tow limits (motorhome class, travel trailer, fifth wheel, or van), with the main trade-off for each.\n2. A rig-specific checklist: payload, tongue weight, GVWR, hitch rating, holding tank sizes, and sleeping space, with how to find each number on a real spec sheet.\n3. A used-buying inspection list covering roof, seals, slide-outs, water damage, tires by age, and appliances, with the questions to ask a seller.\n4. Ongoing costs to compare across the options: insurance, fuel, maintenance, and depreciation, with where to get quotes and history data.\n5. A short shortlist process: how many rigs to visit, what to test on a test drive, and when to walk away.\n\nDo not invent prices, model specs, weight ratings or depreciation rates. Tell me to confirm each number on the manufacturer's sheet or the weight label on the rig. Ask me up to 3 questions first if something important is missing."
+    }
+  ]
+}
