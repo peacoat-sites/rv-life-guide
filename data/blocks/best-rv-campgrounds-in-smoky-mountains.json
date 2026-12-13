@@ -1,0 +1,58 @@
+{
+ "decide": {
+  "title": "Can you camp inside the park?",
+  "intro": "Answer these questions to see which kind of campground fits your rig.",
+  "start": "power_need",
+  "nodes": {
+   "power_need": {
+    "q": "Can your rig run a few nights without hookups?",
+    "hint": "Think tanks, batteries, and a generator",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "ac_need"
+     },
+     {
+      "label": "No",
+      "next": "private_park"
+     }
+    ]
+   },
+   "ac_need": {
+    "q": "Do you need shore power to run the air conditioner?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "ac_july"
+     },
+     {
+      "label": "No",
+      "next": "park_access"
+     }
+    ]
+   },
+   "private_park": {
+    "tone": "warn",
+    "tag": "Book a private park",
+    "title": "Choose a private park",
+    "text": "If your rig can't run a night on its own tanks and batteries, book a private park with real hookups.",
+    "cost": ""
+   },
+   "ac_july": {
+    "tone": "stop",
+    "tag": "Skip the park in July",
+    "title": "Skip the park in July",
+    "text": "If you need shore power to run the air conditioner, skip the park for July.",
+    "cost": ""
+   },
+   "park_access": {
+    "tone": "ok",
+    "tag": "Park campground fits",
+    "title": "Book the park campground",
+    "text": "Park campgrounds give the easiest access to Cades Cove and the Newfound Gap Road. Set a booking alarm for the day the window opens.",
+    "cost": ""
+   }
+  }
+ }
+}
