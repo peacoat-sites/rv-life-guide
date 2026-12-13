@@ -1,5 +1,5 @@
 ---
-title: "Complete Guide to RV Water, Electric, Sewer Hookups"
+title: "Complete Guide to RV Water, Electric, and Sewer Hookups"
 date: 2026-05-28T04:30:20.106077+00:00
 googlebot_noindex: true
 draft: false

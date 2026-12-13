@@ -1,5 +1,5 @@
 ---
-title: "DIY Van Conversion Electrical Wiring Diagram Guide"
+title: "A Guide to DIY Van Conversion Electrical Wiring Diagrams"
 date: 2026-07-03T20:09:12.430271+00:00
 googlebot_noindex: true
 draft: false

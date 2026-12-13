@@ -1,5 +1,5 @@
 ---
-title: "Camp Free With Harvest Hosts Membership"
+title: "Camp Free With a Harvest Hosts Membership"
 date: 2026-05-28T07:03:58.095425+00:00
 draft: false
 description: "Join Harvest Hosts and enjoy unique overnight stays at wineries, farms, and breweries across North America. Discover membership benefits, costs, and how to sign"

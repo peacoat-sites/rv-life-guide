@@ -1,5 +1,5 @@
 ---
-title: "Best RV Campgrounds in Smoky Mountains: Top Spots to Park"
+title: "Best RV Campgrounds in the Smoky Mountains: Top Spots to Park"
 date: 2026-12-13T08:15:14.932732+00:00
 draft: false
 description: "Discover the best RV campgrounds in the Smoky Mountains with full hookups, scenic views, and convenient access to hiking trails and attractions."

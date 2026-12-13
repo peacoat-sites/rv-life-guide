@@ -1,5 +1,5 @@
 ---
-title: "70% of RV Electrical Problems: Causes and Fixes"
+title: "Common RV Electrical Problems: Causes and Fixes"
 date: 2026-08-01T20:03:04.599554+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
