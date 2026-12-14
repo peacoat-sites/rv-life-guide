@@ -1,9 +1,9 @@
 ---
-title: "Complete Guide to RV Water, Electric, and Sewer Hookups"
+title: "How an RV Sewer Hookup Works and the Right Setup Order"
 date: 2026-05-28T04:30:20.106077+00:00
 googlebot_noindex: true
 draft: false
-description: "Connect your RV to water, electric, and sewer hookups with ease. Learn step-by-step how to set up full hookups at campgrounds for a comfortable stay."
+description: "An RV sewer hookup runs a hose from the termination valve to the campground cleanout. Learn the steps, dump timing, and how it fits with water and electric."
 image: "/img/heroes/7967386.jpg"
 categories: ["setup"]
 tags: ["water systems", "rv electrical", "sewer and dump"]
@@ -24,11 +24,11 @@ author: "Sandra Park"
 author_slug: "sandra-park"
 author_title: "Trip Planning"
 author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-You've just pulled into a full-hookup site after a 400-mile drive. Your back hurts, the dog needs out, and your partner's already asking when dinner is happening. You spot the pedestal with the water spigot, the 30-amp outlet, and the sewer cleanout cap, and you think: *I've got this*. A common mistake is hooking up water before leveling, which means redoing the whole process. Another frequent mishap is improper sewer connections that can lead to spills on the campsite.
+**An RV sewer hookup connects a hose from the RV's termination valve to the campground sewer cleanout, and the black and gray tank valves stay closed until it is time to dump.** Attach the hose to the RV before opening any valve, support it so it slopes toward the cleanout, and secure it with a fitting adapter. Dump the black tank once it is at least two-thirds full, then the gray tank to rinse the hose.
 
-Getting your hookups right isn't complicated once you understand the logic behind the sequence. But "not complicated" doesn't mean "obvious." There's a reason experienced RVers develop a setup ritual they never deviate from.
+The rest of this article covers the full setup order (level, electric, water, sewer last), 30-amp versus 50-amp electric service, water pressure and filtration, freeze precautions, and how full hookups compare with partial hookups and dry camping.
 
 ## The Right Order Actually Matters
 
