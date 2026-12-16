@@ -1,0 +1,62 @@
+{
+ "decide": {
+  "title": "Is it time to replace your tires?",
+  "intro": "Use the date code and the sidewall to decide whether your tires can stay on for towing.",
+  "start": "tire_age",
+  "nodes": {
+   "tire_age": {
+    "q": "How old are the tires?",
+    "hint": "Read the four-digit DOT code on the sidewall. The last four digits show the week and year of manufacture.",
+    "options": [
+     {
+      "label": "Under 5 years old",
+      "next": "tire_condition"
+     },
+     {
+      "label": "Approaching 6 years old",
+      "next": "replace_before_trip"
+     },
+     {
+      "label": "Over 6 years old",
+      "next": "replace_tow"
+     }
+    ]
+   },
+   "tire_condition": {
+    "q": "Is there any cracking or bulging on the sidewall?",
+    "hint": "Check the whole sidewall, including the inner side if you can see it.",
+    "options": [
+     {
+      "label": "No cracks or bulges",
+      "next": "keep_tires"
+     },
+     {
+      "label": "Cracks or bulges present",
+      "next": "replace_tow"
+     }
+    ]
+   },
+   "keep_tires": {
+    "tone": "ok",
+    "tag": "Keep the tires",
+    "title": "Keep the tires",
+    "text": "Tires under 5 years old, with correct pressure and no cracks or bulges, can be kept. Check cold pressure before every trip.",
+    "cost": ""
+   },
+   "replace_before_trip": {
+    "tone": "warn",
+    "tag": "Plan replacement",
+    "title": "Replace before a long trip",
+    "text": "If the tires are approaching six years, replace them before a long trip, not after the first blowout.",
+    "cost": ""
+   },
+   "replace_tow": {
+    "tone": "stop",
+    "tag": "Replace before towing",
+    "title": "Replace before towing",
+    "text": "Over 6 years, or any sidewall cracking or bulging, means replacing the tires before towing.",
+    "cost": ""
+   }
+  }
+ }
+}
