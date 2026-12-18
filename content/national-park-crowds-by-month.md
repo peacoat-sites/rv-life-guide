@@ -2,9 +2,9 @@
 title: "National Park Crowds by Month: When Each Park Is Busiest"
 slug: "national-park-crowds-by-month"
 date: 2026-12-01
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "Visitor counts for all 63 U.S. national parks with each park's busiest and quietest month and how much of the year's traffic arrives in summer, from National Park Service visitor data."
 categories: ["campgrounds"]
 featured_depth: true

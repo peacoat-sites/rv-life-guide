@@ -2,10 +2,10 @@
 title: "RV Trip Fuel Cost Calculator: Real Costs by RV Type & Region (2026)"
 image: "/img/heroes/1381806.jpg"
 description: "Calculate your RV fuel costs with our interactive calculator. See real prices (EIA data), fuel economy by RV type, and compare Class A vs Class B vs towing costs across all U.S. regions."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 date: 2026-06-28
 lastmod: 2026-11-16T16:00:00Z
 faqs:

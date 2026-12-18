@@ -8,10 +8,10 @@ description: "Learn why your RV black tank sensor fails and discover practical s
 image: "/img/heroes/38308085.jpg"
 categories: ["RV Troubleshooting"]
 tags: ["sewer and dump", "rv repair"]
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "rv-black-tank-sensor-not-working"
 affiliate_disclosure: false
 faqs:

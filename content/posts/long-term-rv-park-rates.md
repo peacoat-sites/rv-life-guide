@@ -19,10 +19,10 @@ faqs:
    a: "The line has blurred, but generally: an RV park rents you a site, you stay in your own rig, and the expectation is that you could theoretically leave. An RV or manufactured home community often involves lot leases, sometimes permanent utility connections, and a more residential legal structure. Some people own their unit but lease the land. The permanence is higher, the flexibility is lower, and the monthly cost is often lower as well because you're taking on a longer commitment."
  - q: "Can I negotiate utilities into a flat-rate monthly fee?"
    a: "Sometimes, especially if you're driving a hard bargain or the park is motivated to fill a site. Some parks offer an 'all-inclusive' monthly rate that bundles electric at a flat add-on, say $75 or $100, regardless of actual usage. If you run electric heat in winter or heavy AC in summer, an all-inclusive deal is often worth paying a bit more for the rate. If you're a light user with good solar and propane, you'll probably save money on metered electric. Long-term RV living absolutely can be affordable, sometimes dramatically more affordable than stick-and-brick housing, but only if you understa"
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You pull into a decent-looking RV park. Ask about long-term rates. The manager says $1,400 a month. Your jaw drops. That's more than some apartments. Then a neighbor two sites over leans out of his rig: "You should've asked about the monthly special. I'm paying $650." Same park. Same amenities. Completely different rate. That's the game right there, and if you don't know how to work it, you'll absolutely overpay.

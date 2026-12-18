@@ -6,10 +6,10 @@ description: "Learn how to safely fill your RV propane tank at home or at a prop
 image: "/img/heroes/14766770.jpg"
 categories: ["maintenance"]
 tags: ["rv maintenance", "rv repair"]
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-fill-an-rv-propane-tank"
 affiliate_disclosure: false
 faqs:

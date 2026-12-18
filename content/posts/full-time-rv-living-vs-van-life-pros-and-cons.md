@@ -20,10 +20,10 @@ faqs:
    a: "It can be, but it's not automatic. The lower campground costs from stealth camping and dispersed public land camping are real, but van repair costs (especially European vans like Sprinters) can be brutal. Over a five-year period, the total costs often end up closer than people expect. Your actual savings depend heavily on how much free camping you can realistically access."
  - q: "What's the biggest mistake people make choosing between the two?"
    a: "Choosing based on aesthetics instead of their actual daily life. If you work a demanding remote job, cook real food, live in a climate with weather extremes, or have any chronic health stuff that requires space and comfort, the van is going to fight you. If you're young, healthy, flexible, and genuinely love minimalism as a practice and not just a concept, the van experience is legitimately rewarding. Be honest about which person you actually are, not which person you want to be."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 My neighbor at a Flagstaff KOA once told me she'd tried both, four years in a converted Sprinter, then switched to a 28-foot travel trailer, and her exact words were, "Van life looks better on Instagram. RV life feels better on a Tuesday." I've thought about that a lot over eight years out here.

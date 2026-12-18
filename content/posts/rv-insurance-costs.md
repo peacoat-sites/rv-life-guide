@@ -20,10 +20,10 @@ faqs:
    a: "Agreed value means you and the insurer set a specific dollar amount when the policy is written. If there's a total loss, that's what you get, no depreciation argument. Actual cash value means the insurer determines the market value at the time of the claim, accounting for depreciation. On a 10-year-old rig that you paid $75,000 for, actual cash value might come back at $32,000. For full-timers, this distinction can be the difference between getting back on the road or not."
  - q: "Can I insure a van conversion or DIY build?"
    a: "Yes, but it takes more effort. Roamly and a handful of specialty brokers handle van conversions and self-builds. You'll likely need documentation of the build, photos, and potentially an appraisal. Standard carriers often decline or severely limit coverage on non-manufacturer-built units. Shop specifically for carriers experienced with conversions, and don't understate the value of your build to save on premiums. That's a gamble you'll lose. Six years in, I still review my policy every single renewal. Rates shift, my rig changes, and what I carry inside it changes. The year I added 400 watts o"
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 My first renewal quote after going full-time nearly killed the whole experiment before it got off the ground. I'd been paying $847 a year to insure the rig as "recreational" while still owning the house. The moment I mentioned I was now a full-timer, the agent went quiet, typed for what felt like a full minute, and came back with $2,340. Same rig. Same driving record. Nearly three times the price. That's the number nobody mentions in those glossy YouTube videos about selling everything and hitting the road.

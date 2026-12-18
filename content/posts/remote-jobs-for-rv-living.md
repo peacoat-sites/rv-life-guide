@@ -20,10 +20,10 @@ faqs:
    a: "You can, but it requires planning. Starlink plus a solid solar setup handles the connectivity and power side. I know full-timers who boondock 90% of the time while working, but they've invested $2,000-$4,000 in solar, batteries, and connectivity gear. A reliable surge protector matters too once you do plug in at campgrounds with sketchy power quality. (Affiliate link.)"
  - q: "Is remote work from an RV actually sustainable long-term, or do people burn out?"
    a: "Both happen. People who struggle usually underestimate how much self-discipline async work requires without an office structure, or they pick jobs with too much real-time availability pressure. People who thrive tend to have clearly defined work hours, reliable internet infrastructure, and jobs that genuinely flex around travel. Eight years in, I'm still doing it, but I've also made every mistake I described above at least once."
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think finding remote work is the hard part. It's not. The hard part is finding remote work that actually holds up when you're parked at a campground outside Moab with spotty Verizon signal, a 30-amp power limit, and a Zoom call in 40 minutes.

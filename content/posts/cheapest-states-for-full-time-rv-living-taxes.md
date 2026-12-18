@@ -8,10 +8,10 @@ description: "Discover which states offer the lowest taxes for full-time RV resi
 image: "/img/heroes/32366362.jpg"
 categories: ["costs"]
 tags: ["full-time living", "rv budget"]
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "cheapest-states-for-full-time-rv-living-taxes"
 affiliate_disclosure: false
 faqs:

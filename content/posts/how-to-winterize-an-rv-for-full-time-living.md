@@ -20,10 +20,10 @@ faqs:
     a: "Closed. Always. Leaving a gray tank valve open in freezing weather is a reliable way to create an ice dam that will eventually block or crack your drain. Dump when the tank is 2/3 full, and do it during the warmest part of the day if temps are marginal."
   - q: "Do I need a whole new furnace for winter full-timing, or will my stock furnace work?"
     a: "Your stock furnace will work, but you need to have it inspected and cleaned before the season. A dirty furnace with a partially blocked heat exchanger or flue is both inefficient and a CO risk. Mobile RV techs will typically clean and inspect a furnace for $75-150. Worth it every year."
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most winterizing guides are written for people who park their rig in October and don't think about it again until May. That's not you. And doing this wrong when you live in your RV full-time is a completely different kind of problem, because you can't just walk inside and call a plumber.

@@ -19,10 +19,10 @@ faqs:
    a: "Stay disciplined about communicating your schedule to your team. Some remote workers deliberately keep working hours in a different time zone from the one they are parked in. Working Pacific hours while camped in the Eastern zone, for example, frees up mornings and leaves afternoons for meetings. Most remote teams care about overlap hours, not your location. Set your laptop clock to your employer's time zone to avoid confusion, and put your working hours clearly in your Slack or Teams status. After that, it's mostly a non-issue."
  - q: "Can I work from an RV full-time without full hookups?"
    a: "Yes, but it requires real infrastructure investment. You need 200+ watts of solar, 100Ah minimum of lithium battery storage (200Ah is more realistic), and a quality inverter if you run AC-powered equipment. The laptop itself is efficient; it's your hotspot equipment, monitors, and lighting that add up. Off-grid workdays are very doable if you check your battery monitor throughout the day and know in advance which campsites along your route have 30-amp electric hookups as a fallback."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You're on a video call with your biggest client. The background shows pine trees and mountain light that would make anyone jealous. Then your hotspot drops, your laptop battery hits 11%, and the client asks you to share your screen. This is the moment nobody's Instagram post covers. Remote work from an RV is genuinely fantastic until it isn't, and the difference between those two outcomes comes down almost entirely to preparation.

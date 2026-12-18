@@ -19,10 +19,10 @@ faqs:
    a: "Assume 10 percent of the purchase price, especially on anything over five years old. If you buy a $30,000 fifth wheel, have $3,000 sitting ready. You might not touch it. Or you might spend every dollar of it. Having it available means the first unexpected repair doesn't derail your plans or your bank account."
  - q: "Is buying new worth it just to get the latest floorplan designs?"
    a: "Floorplans do improve over time, and some newer coach designs have genuinely better layouts than what was available five or eight years ago. But paying a 30 percent premium purely for a layout is rarely worth it. Check if the floorplan you love is available in a three or four-year-old model year. Often it is, or something close to it, at a fraction of the cost. The right answer here is personal, and anyone who tells you otherwise is either selling something or has not weighed what matters most, which is a sound structure and systems that work. Get the inspection. Know what you are buying before you sign."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A brand-new Class A motorhome rolled out of a dealership in Phoenix last spring. Sticker price: $187,000. By the time the buyer drove it 400 miles to their first campsite in Sedona, three things had already stopped working: the slide-out motor was grinding, the bathroom exhaust fan was dead, and a cabinet door had popped off its track. The dealer fixed it all under warranty, sure. But that buyer spent their first week of "freedom" on the phone with a service department instead of hiking red rocks. Stories like this are common among first-time RV buyers.

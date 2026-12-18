@@ -20,10 +20,10 @@ faqs:
     a: "Not necessarily. Depends on where you travel and what your work requires. Someone parked in a seasonal spot with good Verizon coverage and occasional travel probably does fine with a hotspot and a booster. Someone who chases dispersed BLM land or forests needs Starlink. The more remote your travel style, the more layers you'll want."
   - q: "What cellular carrier is best for RV internet across the US?"
     a: "Verizon wins on raw coverage in rural areas, which matters most when you're off the beaten path. But honestly, the right answer is two carriers, not one. Verizon plus T-Mobile covers the vast majority of scenarios you'll encounter on the road in the continental US."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Three years into full-time RV life, I was parked at a "campground with WiFi" outside Moab, Utah, on a Monday morning with a client call in 20 minutes. The campground WiFi password was taped to the front office door. The connection speed was 0.8 Mbps. I know that number because I still have the screenshot, saved forever as a reminder that campground WiFi is not a plan.

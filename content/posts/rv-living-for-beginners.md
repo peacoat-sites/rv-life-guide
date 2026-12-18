@@ -20,10 +20,10 @@ faqs:
    a: "Hundreds of families do this successfully. The two main options are an accredited online curriculum (Connections Academy and K12 are both free and widely accepted) or formal homeschooling through your legal domicile state's requirements. Many families find the road itself is one of the best educations: national parks, historical sites, working farms, and different regional cultures are not abstract when you're living in the middle of them."
  - q: "Is it safe to park overnight in random places?"
    a: "Mostly, yes, with common sense applied. BLM land and dispersed national forest camping are legal and generally safe. Urban overnight parking is more variable. Use apps like iOverlander, FreeRoam, and Campendium to see where others have successfully parked and whether they felt safe. Trust your gut when a spot feels wrong. Park with sight lines. Keep your doors locked. In six years and over 90,000 miles, I've had zero safety incidents, but I also don't park in places that feel sketchy just to avoid paying $35 for a campsite."
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Blowouts often happen at difficult moments. The stakes can feel high, and the costs add up fast. RV living rewards preparation and patience; taking time to learn basics before hitting the road makes the difference between smooth travels and stressful breakdowns.

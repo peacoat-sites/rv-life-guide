@@ -19,10 +19,10 @@ faqs:
    a: "Budget 1% to 3% of the purchase price annually for maintenance and repairs, regardless of how new or reliable the brand is. For a $75,000 trailer, that's $750 to $2,250 per year in a good year. Full-timers who put serious miles on their rigs often spend more, especially in the first few years while warranty gaps and early component failures surface. Costs tend to fall once the most failure-prone parts have been replaced or upgraded, so keep a running log of every repair and expense and use it to set your own number after the first year."
  - q: "Does the extended warranty actually help with unreliable brands?"
    a: "It depends entirely on the warranty provider and how carefully you read the exclusions. Third-party warranties from companies like Good Sam or Wholesale Warranties can cover expensive repairs, but they often exclude pre-existing conditions, cosmetic issues, and wear items, which covers a surprising number of common failures. If you buy an extended warranty, read every exclusion line before signing, not after you need to use it."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You spend $85,000 on a brand-new Class A motorhome, pull out of the dealership lot, and by mile 200 you're sitting on the side of I-40 in New Mexico waiting for a tow truck. The slideout stopped working, the generator won't start, and your cell signal is two bars of despair. It's a scenario that shows up again and again in RV owner forums, and it can happen to anyone who buys without checking first. RV reliability isn't just a shopping consideration. It can define whether this lifestyle is a dream or a slow financial nightmare.

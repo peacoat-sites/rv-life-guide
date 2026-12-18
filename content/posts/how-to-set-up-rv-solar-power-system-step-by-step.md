@@ -20,10 +20,10 @@ faqs:
    a: "Yes. A Blue Sea Systems 500A battery switch costs about $35 and gives you a way to fully isolate your battery bank for storage, maintenance, or emergencies. It's a simple addition that you'll be glad exists the first time you need to work on the system without live terminals everywhere."
  - q: "How do I know if my solar system is actually working correctly?"
    a: "Your battery monitor is your primary diagnostic tool. After a full charge, your bank should be sitting at or near your charge controller's float voltage. On a clear day, panels should produce within 15-20% of their rated output during peak sun hours. If you're seeing significantly less, check for shade, check your connections with a multimeter, and verify your charge controller's settings. The Victron app logs historical production data, which makes spotting a problem much easier than guessing."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most solar guides for RVers start with wattage calculators and end with a parts list. That's backwards. The thing that kills most DIY solar installs isn't undersizing the panels or picking the wrong wire gauge. It's installing components in the wrong order and discovering mid-project that your battery bank doesn't fit where you planned, or that your charge controller needs to be within three feet of your batteries and you've already bolted your panels to the roof.

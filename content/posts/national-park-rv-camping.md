@@ -19,10 +19,10 @@ faqs:
    a: "Yes, but it depends heavily on the park, the season, and the day of the week. Less-visited parks like Big Bend, Capitol Reef, and Guadalupe Mountains often have first-come, first-served availability mid-week outside of peak season. Highly popular parks like Yosemite and Glacier in July? Plan on a reservation or plan to be turned away. Even parks with walk-up sites often fill by mid-morning during summer."
  - q: "Do national park campgrounds have Wi-Fi or cell service?"
    a: "Mostly no. Some parks have cell coverage in campground areas, usually AT&T or Verizon, but it's often weak and unreliable. Wi-Fi at campsites is almost nonexistent. Visitor centers sometimes have limited Wi-Fi. If you work remotely and need reliable internet, a national park campground is not your base for that week. Plan around it, download what you need before you arrive, and think of it as a forced digital detox."
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've finally scored a reservation at Yellowstone, and it took you three weeks of hitting refresh on Recreation.gov at exactly 7 a.m. to get it. Now you're 48 hours out and you're wondering if your 32-foot fifth wheel is actually going to fit, whether you'll have hookups, and whether the person in the next site is going to run a generator until midnight. National park RV camping is genuinely one of the best things about this lifestyle, but it has a learning curve that nobody warns you about until you're already white-knuckling a turn in a campground loop designed in 1965.

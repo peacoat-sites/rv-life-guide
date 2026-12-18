@@ -20,10 +20,10 @@ faqs:
    a: "This is a real concern and most van lifers don't think about it until it matters. The answer is: it can be, but you have to document everything. Use accounting software (Wave is free, FreshBooks is better), issue invoices, file taxes with a Schedule C, and maintain a consistent bank account history. Lenders want to see 24 months of self-employment income on your taxes before they'll treat it as stable. Plan for that from day one."
  - q: "Does living in a van affect my taxes?"
    a: "It complicates them more than it simplifies them. You'll need to maintain a legal domicile state (South Dakota, Texas, and Florida are the three most popular among full-timers for their lack of state income tax and relatively easy domicile requirements). That's separate from where you actually sleep on any given night. Talk to a tax professional who has actual experience with full-time travelers, not just any CPA."
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who ask me about van life income are asking the wrong question. They want to know *what* jobs work. What they should be asking is: what kind of worker are you, and can you actually perform under conditions nobody talks about?

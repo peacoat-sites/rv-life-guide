@@ -19,10 +19,10 @@ faqs:
    a: "Technically nobody is going to chase you down if you don't buy anything. But the entire program is built on the social contract that you will. Hosts can leave you a review too, and they can remove themselves from the program if guests routinely show up and don't patronize the business. If the host's business genuinely doesn't have anything you want, at minimum have a conversation and be a friendly, respectful guest. The 'buy something' expectation is real and you should honor it."
  - q: "Can I use Harvest Hosts in a van or smaller rig, or is it only for big RVs?"
    a: "Van dwellers and small rig travelers are fully welcome. In fact, at some locations with tighter access, a smaller rig is actually an advantage. The only requirement is that you're self-contained. If you're in a converted van with a composting toilet and a small solar setup, you qualify. Small urban breweries are a good example of a stop where a van fits easily and a large Class A simply couldn't maneuver, so check the listing's notes on access and parking before you book."
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think Harvest Hosts is just a fancy campground discount club. It's easy to see why: a mention in passing at a dump station or a quick glance at the website doesn't explain how different it is. Look at it properly and it turns out to be nothing like a campground club. Putting off a real look is a mistake, because every month without it is a month of overnight stays paid for at full campground rates.

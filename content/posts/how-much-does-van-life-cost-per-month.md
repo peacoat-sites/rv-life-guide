@@ -20,10 +20,10 @@ faqs:
    a: "Vehicle repairs, without question. Most people budget for them but underestimate the frequency and size of the bills. I'd also add the cost of your time: being your own mechanic, researching camping spots, planning routes around weather. It's not a cash expense, but it's real."
  - q: "Do van lifers pay for camping every night?"
    a: "No. Most experienced full-timers average maybe 30-50% paid camping nights and the rest free on BLM land, national forests, Walmart/Cracker Barrel lots (where allowed), or friends' driveways. The mix shifts depending on where in the country you are and what time of year it is."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 My first month living full-time in a van cost me $1,847. My second month cost $3,200. I'd blown a wheel bearing somewhere on I-40 outside Amarillo and had to limp into a Pep Boys. Welcome to van life budgeting.

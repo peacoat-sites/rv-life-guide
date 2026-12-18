@@ -7,10 +7,10 @@ description: "TPMS Now Standard on Towables: What RV Buyers Need to Know. Learn 
 image: "/img/heroes/33516379.jpg"
 categories: ["trending"]
 tags: ["rv buying", "rv maintenance"]
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "tpms-now-standard-on-towables-what-rv-buyers-need-to-know"
 affiliate_disclosure: false
 lastmod: 2026-11-16T16:00:00Z

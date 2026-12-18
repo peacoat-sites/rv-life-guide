@@ -5,10 +5,10 @@ description: "Curious whether full-time or part-time RV life suits you? Take thi
 slug: "is-rv-life-right-for-you"
 date: 2026-05-27T10:00:00+00:00
 tags: ["full-time living", "rv buying"]
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 There's a daydream a lot of us share: waking up to a new view out the window, coffee in hand, with the freedom to point the rig wherever the road looks good. But RV life is also small spaces, dump stations, spotty Wi-Fi, and figuring out where to park for the night. The dream and the reality both deserve an honest look.

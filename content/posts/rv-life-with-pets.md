@@ -20,10 +20,10 @@ faqs:
    a: "Probably yes, but it takes longer than you want it to. Most cats acclimate to the moving-then-stopping rhythm after 4-6 weeks of consistent full-time travel. Short, frequent moves are harder than fewer, longer ones. The worst thing you can do is let them out to 'explore' in an unfamiliar area before they're settled. Keep them inside for the first 24 hours somewhere new."
  - q: "Do I need a specific kind of water filter if my pet drinks from the RV tap?"
    a: "Whatever filter you're using for your own water is fine for your pets too. I use an inline RV water filter on the city water hookup and a countertop Berkey for drinking water. Both are good for pets. The main thing to watch for on the road is avoiding hose water that's been sitting in a non-food-safe hose in the heat, which can leach plasticizers. Drink-safe white or blue hoses only. (Heads up: this site may earn a commission on purchases through Amazon links.)"
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Dogs often adjust to travel faster than their owners do.

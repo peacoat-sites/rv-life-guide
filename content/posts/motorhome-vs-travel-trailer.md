@@ -19,10 +19,10 @@ faqs:
     a: "Motorhomes generally have better insulation and more robust HVAC systems, especially in the four-season Class A and C models. But a well-built trailer with Arctic package insulation can handle cold temperatures surprisingly well. The bigger weather issue with trailers is wind: a parked trailer with slides out has a significant surface area that catches gusts differently than a motorhome sitting on its jacks. Strong gusts around 50 mph make for an uncomfortable night in a trailer, so check the forecast, pull in your slides and awning when high wind is predicted, and point the nose into the wind if the site allows."
   - q: "Is it cheaper to insure a motorhome or a travel trailer?"
     a: "Per unit, travel trailers are cheaper to insure because they have no engine and no collision risk while parked. But remember, you also need to insure your tow vehicle. Full-timer insurance on a motorhome, through companies like National General or Progressive's RV program, typically runs $1,200 to $2,500 per year depending on value and coverage. Trailer insurance might run $400 to $800 for the trailer alone, with your truck insurance on top. Run actual quotes before you assume one is dramatically cheaper."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're standing in a dealership lot on a Saturday morning, coffee going cold in your hand, staring at two very different machines. The salesperson is hovering. Your partner is already climbing into a Class A motorhome the size of a city bus. And you have absolutely no idea which direction to walk. This decision shapes almost every single day of your life on the road. Most people get it wrong because they fall in love with floor plans instead of thinking about how they actually live.

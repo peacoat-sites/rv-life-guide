@@ -20,10 +20,10 @@ faqs:
    a: "A Class B+ is essentially a marketing term used by manufacturers to describe a unit built on a van or small bus chassis that's slightly larger than a standard camper van. They're typically 22 to 28 feet long and offer more living space than a true Class B, but they're not as large as a Class C. They drive more like a van but feel more like a small motorhome inside. Not every manufacturer uses the term the same way, so measure the actual vehicle and verify the chassis before buying."
  - q: "How do I know if a campground can fit my RV?"
    a: "Call the campground directly and ask for their maximum length, not just the listed site length on their website. Many state park sites were built decades ago for pop-ups and small trailers. A 40-foot fifth wheel with a 25-foot truck can't physically enter some sites even if the reservation system lets you book them. Also ask about slide-out clearance, low-hanging branches, and whether pull-through sites are available. I've shown up to beautiful campgrounds that couldn't fit my rig at all. That phone call is worth five minutes."
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Before I signed the papers on my first RV, I stood in a dealership lot in Phoenix staring at 47 different units and felt absolutely paralyzed. A [Class A diesel pusher](/class-a-vs-class-b-vs-class-c-rv/) sat next to a tiny teardrop trailer. A toy hauler loomed over a pop-up camper. The salesman used terms like "fifth wheel" and "Class B+" and "toy hauler slide-out" like I was supposed to already know what any of that meant. I didn't. I almost bought the wrong rig entirely. Six years and 90,000 miles later, I want to give you the breakdown I wish someone had handed me that afternoon.

@@ -19,10 +19,10 @@ faqs:
    a: "Sometimes. Chewy Pharmacy can fill prescriptions from any licensed vet, including a telehealth consult. For chronic medications (thyroid, allergy, etc.), have your home-base vet write a 12-month prescription you can fill anywhere. For controlled substances, each state has its own rules and it gets complicated fast."
  - q: "Is it fair to have a dog in a small RV?"
    a: "Honestly, it depends more on your lifestyle than your square footage. A dog in a 22-foot Class C who gets two hours of outdoor time daily is living better than a dog alone in a 2,000-square-foot house all day. The size of the rig matters a lot less than how much time you spend outside it."
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Full-timing with a dog comes with a steep learning curve, and most advice you'll find about it comes from people who took one camping trip. It shows.

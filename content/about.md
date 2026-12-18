@@ -11,15 +11,9 @@ layout: "about-page"
 
 RV Life Guide covers RV ownership and travel: buying and running costs, towing, maintenance, campgrounds, boondocking and full-time living.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Barbara Mitchell](/barbara-mitchell/)**: full-time RV living and long-distance travel
-- **[Greg Hoffman](/greg-hoffman/)**: RV financing, insurance and budgeting
-- **[Julia Davidson](/julia-davidson/)**: boondocking and off-grid camping: solar, water and power management
-- **[Sandra Park](/sandra-park/)**: route planning and campground reservations
-- **[Tony Reeves](/tony-reeves/)**: RV maintenance and DIY repairs
+Every article is published under one byline, the RV Life Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

@@ -7,10 +7,10 @@ description: "Learn how full-time travelers can get prescriptions filled on the 
 image: "/img/heroes/11363786.jpg"
 categories: ["logistics"]
 tags: ["full-time living", "mail forwarding"]
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "getting-prescriptions-filled-while-traveling-full-time"
 affiliate_disclosure: false
 faqs:

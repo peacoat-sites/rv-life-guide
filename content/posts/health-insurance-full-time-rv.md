@@ -19,10 +19,10 @@ faqs:
    a: "Emergency stabilization is always covered under ACA plans regardless of network. The real risk is the follow-up care: inpatient hospital stays, specialist follow-ups, or rehabilitation. For planned procedures, most full-timers time them to coincide with visits back to their domicile state where their network is strongest. For truly serious ongoing conditions, the full-time lifestyle may require more planning around medical access than average."
  - q: "Is health sharing a real option or is it risky?"
    a: "It's both, honestly. Health sharing ministries have worked well for a lot of healthy full-timers who use minimal care. They've also failed people who had large, unexpected claims. They are not regulated the same way insurance is. If you go this route, read the membership guidelines exhaustively, understand what is and isn't shareable, and make sure you could absorb a significant bill if the sharing pool fell short."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've handed in your notice, sold most of your furniture, and signed the title on a used Class A motorhome. The excitement is real. Then someone at the going-away party asks, "So what are you doing for health insurance?" and the room gets quiet. It's one of the most overlooked logistical hurdles in full-time RV life, and it can genuinely derail your plans if you don't sort it out before you pull out of the driveway for the last time.

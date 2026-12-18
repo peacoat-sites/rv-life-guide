@@ -19,10 +19,10 @@ faqs:
    a: "Yes, dramatically. The Pacific Coast, the Northeast, and popular mountain regions in Colorado run among the highest rates. The Southeast, Midwest, and most of Texas tend to run cheaper. For example, a full hookup site that costs $28 a night in rural Mississippi could easily cost $75 in coastal Maine, so routing through cheaper regions and saving expensive areas for short stays can cut your monthly total sharply."
  - q: "Can you negotiate campground fees?"
    a: "More than most people think. Monthly rates are almost always negotiable, especially in the off-season or if you're filling a site that's been sitting empty. Extended stays in spring or fall at seasonal parks sometimes come with discounts if you ask. You won't get anywhere at a packed-out summer park, but during shoulder season, calling the owner directly rather than booking through an app opens up conversations that the booking platform never would."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture a $12-a-night desert campground with a flat site, no hookups, quiet nights, and a sky full of stars. Now picture that same spot two years later at $34 a night, booked three weeks out, with a 72-hour cancellation policy. That kind of jump is not an anomaly. Campground fees across North America have fundamentally shifted since 2020, and if you're planning an RV trip, or trying to live full-time on the road, understanding what you're actually paying for, and why, can save you hundreds of dollars per month.

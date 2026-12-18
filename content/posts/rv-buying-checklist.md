@@ -19,10 +19,10 @@ faqs:
    a: "Water damage tops the list, always. After that: delaminating sidewalls, failing slideout motors and seals, roof AC units that are weak or leak, dead or dying house batteries, and corroded electrical connections in the outdoor compartments. On motorhomes specifically, watch for diesel exhaust fluid system issues on diesel units and watch odometer readings relative to the service records."
  - q: "How long does a thorough pre-purchase inspection take?"
    a: "If you're doing it yourself properly, budget 2 to 3 hours minimum. A professional inspector will take 3 to 5 hours on a larger unit. Anyone who tells you that you can evaluate an RV in 30 minutes is either selling you something or has no idea what they're doing. Take the time."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture a couple at a dealership who sign papers on a 32-foot Class A motorhome in about 45 minutes. They are giddy. They haven't checked the roof, haven't run the generator, haven't filled the fresh water tank to test for leaks. Three weeks later, the rig is sitting at a mobile RV repair shop with a blown-out slide room seal and a dead inverter. This is a hypothetical example, but a repair bill north of $4,000 for problems like these is entirely plausible. Every one of those failures could have turned up in a single pre-purchase walkthrough, and the honeymoon doesn't have to end in the first month if you do the inspection before you sign.

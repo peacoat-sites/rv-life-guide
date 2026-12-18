@@ -20,10 +20,10 @@ faqs:
    a: "At minimum, when it reaches two-thirds to three-quarters full. If you're on full hookups and staying more than a week, that's typically every three to five days for two people. Always do a tank flush after dumping if your rig has a built-in flush system. If it doesn't, a tank rinser wand that goes in through the toilet works reasonably well. (This site may earn a commission on qualifying purchases.)"
  - q: "Is it okay to drink the water from the campground hookup?"
    a: "Technically the water is generally potable, but 'potable' is a low bar. Quality varies by location, the hose and fittings sitting outside all season aren't helping anything, and some campgrounds are on municipal water systems while others run wells. Run a filter on all incoming water and use a separate gravity filter for drinking and cooking water. It's a small inconvenience that eliminates a category of problems."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **An RV sewer hookup connects a hose from the RV's termination valve to the campground sewer cleanout, and the black and gray tank valves stay closed until it is time to dump.** Attach the hose to the RV before opening any valve, support it so it slopes toward the cleanout, and secure it with a fitting adapter. Dump the black tank once it is at least two-thirds full, then the gray tank to rinse the hose.

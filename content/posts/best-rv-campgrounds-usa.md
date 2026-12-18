@@ -19,10 +19,10 @@ faqs:
    a: "Six months for anything in the National Park system during peak season. Two to three months for popular state parks. Private parks and KOAs generally have more flexibility, often bookable a few weeks out. If you're flexible on dates, last-minute cancellations at Recreation.gov are surprisingly common. Check the morning of, 2-3 days before your target date."
  - q: "Is Wi-Fi at campgrounds actually usable for remote work?"
    a: "Almost never, honestly. Shared campground Wi-Fi on a network supporting 50 rigs is not a working solution for video calls or large file transfers. Budget for a dedicated cell plan, a mobile hotspot, or a signal booster. Weboost and Cel-Fi make the most respected boosters in the full-timer community. Treat campground Wi-Fi as a backup for light browsing, not your primary connection."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most campground listicles rank parks by star ratings and photo appeal. That's useful for a weekend camper who wants a pretty backdrop. For someone living in their rig full-time, it's almost useless. What you actually need to know: Is the cell signal strong enough to work? Does the park allow extended stays? What's the real monthly rate, not the nightly one multiplied by 30? Are the hookups reliable, or will you be chasing down a voltage problem at 9pm on a Tuesday? This guide covers parks and regions that hold up under full-timer scrutiny, not just a long weekend.

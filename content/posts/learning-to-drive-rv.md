@@ -20,10 +20,10 @@ faqs:
    a: "Pull over safely and breathe. Seriously. Most mistakes look worse in the moment than they actually are. If you've bumped something, stay calm, assess the damage, and document it for insurance. Don't let one bad moment spiral into a bigger one by making rushed decisions. Every experienced RVer has a story about something they did in year one that they laugh about now."
  - q: "How do I practice backing up a trailer?"
    a: "Start in an empty parking lot with cones. The key insight: when backing a trailer, you steer in the opposite direction you want the trailer to go. Turn the wheel right and the trailer goes left. Practice in short sessions, 20 minutes at a time, so frustration doesn't set in. Once you have the concept, move to longer practice runs. A backup camera helps enormously here too."
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people freeze the first time they climb into the driver's seat of a 35-foot Class A motorhome. The mirrors look enormous. The steering wheel feels wrong. The parking lot suddenly feels impossibly small. That's completely normal. The good news: driving an RV is learnable, and thousands of people master it every year without any commercial driving experience. The real secret is knowing what to practice, in what order, and where to fail safely.

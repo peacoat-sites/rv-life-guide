@@ -19,10 +19,10 @@ faqs:
    a: "Most boondocking areas have limited or no cell service, and that's part of the point for many people. If you need connectivity for work, a multi-carrier signal booster like a WeBoost Drive X RV combined with a cell plan that includes hotspot data from both Verizon and AT&T covers roughly 85-90% of BLM land near civilization. Starlink's RV plan is the other option, at around $150/month for portable service that works almost anywhere with a clear sky view."
  - q: "Is boondocking safe? What about being remote and alone?"
    a: "The realistic risk of boondocking is much lower than most people assume. Millions of people do it every year without incident. Basic precautions include telling someone your planned location and a check-in schedule, keeping a satellite communicator like a Garmin inReach for emergencies, and using good judgment about obviously sketchy areas. BLM parking areas near cities do attract occasional nuisance activity, but remote dispersed sites on public land are generally very safe."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You pull up to a wide, flat mesa in southern Utah. Cut the engine. The only sound left is wind. No host. No fee envelope. No neighbor with a generator running at 11 p.m. Your spot costs zero dollars, and you can stay 14 days. That's boondocking. Once you've done it, paying $60 a night for a packed campground starts to feel almost criminal.

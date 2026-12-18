@@ -19,10 +19,10 @@ faqs:
    a: "Your first-year total depends mostly on the rig. Say, as a hypothetical example, you buy a used Class C for $58,000, then add solar, a new mattress, storage upgrades, a surge protector, a quality water filter system, and cover the first-year surprise repairs. The rig is the bulk of the spending, and the extras and repairs can add many thousands more. Price each item before you commit, and keep a cushion for repairs on a used rig."
  - q: "Does RV life get cheaper after the first year?"
    a: "Yes, meaningfully so. The first year has a learning tax: gear you buy and don't need, campgrounds you pay for while you learn boondocking, repairs that expose hidden problems in a used rig, memberships you try and cancel. By year two or three, most experienced full-timers have systems dialed in and costs drop 20% to 30% from that chaotic first year."
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Monthly spending in full-time RV life can swing from about $1,340 in a lean month to $6,800 in an expensive first month, and neither number tells the whole story. If you've been Googling "how much does RV life cost" and getting answers that range from $1,500 to $5,000 a month with no real explanation of why, you're not crazy for being confused. The range is that wide because the variables are enormous, and most people writing about this have a vested interest in making it sound either thrillingly affordable or comfortably manageable.

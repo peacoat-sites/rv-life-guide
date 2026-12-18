@@ -20,10 +20,10 @@ faqs:
    a: "No, but it does redistribute tongue weight across all axles, which improves control and may bring your setup within safe axle limits. Some manufacturers specify that their tow ratings assume a weight distribution hitch is in use for trailers above a certain weight."
  - q: "Should I use the trailer's dry weight or GVWR when running the numbers?"
    a: "Always use the trailer's GVWR (Gross Vehicle Weight Rating) as your planning number, not the dry weight. Your tow vehicle needs to handle the trailer at its maximum loaded capacity. If the GVWR is close to or exceeds your limits, you're in a precarious position regardless of how light you actually pack."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people discover their truck can't actually tow their dream trailer *after* they've already signed the purchase agreement. That moment of panic, standing in a dealership lot with a spec sheet that doesn't quite add up, is more common than you'd think. The good news: understanding how a towing capacity calculator works, and what numbers actually matter, can save you from an expensive and potentially dangerous mistake.

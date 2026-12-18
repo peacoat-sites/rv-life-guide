@@ -19,10 +19,10 @@ faqs:
    a: "Renogy and Rich Solar are common choices for panel quality at reasonable price points. SunPower makes high-efficiency panels if roof space is your constraint. For charge controllers and monitoring, Victron is widely regarded as the standard and is worth the premium. Avoid no-name panels on discount sites. Before buying any panel, check for a published spec sheet, a stated warranty, and a safety listing such as UL, because the savings aren't worth the uncertainty when you're relying on them daily."
  - q: "Can I run air conditioning on solar?"
    a: "Yes, but it's expensive to do right. A rooftop RV AC unit draws 1,300-1,800 watts while running and cycles frequently. Running it for 8 hours could consume 7,000-10,000+ Wh in a day. To support that on solar alone, you'd need 4,000+ watts of panels and a substantial battery bank, plus you'd need peak sun hours to align with peak cooling demand. Some full-timers make it work with large lithium banks and 3,000-4,000 watts of solar. Most use solar to offset the generator load rather than eliminate it entirely. It's a system design question, not a simple yes or no. The honest bottom line: most peo"
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people Google "how much solar do I need for my RV" and land on some manufacturer's page claiming 200 watts is a great starter system. Then they buy it, spend their first dry-camping weekend watching their battery voltage drop while their coffee maker sits unplugged and useless, and wonder what went wrong.

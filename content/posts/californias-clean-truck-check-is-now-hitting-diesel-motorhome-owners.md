@@ -7,10 +7,10 @@ description: "California's new Clean Truck Check program is now affecting diesel
 image: "/img/heroes/14971465.jpg"
 categories: ["trending"]
 tags: ["rv laws", "rv maintenance"]
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "californias-clean-truck-check-is-now-hitting-diesel-motorhome-owners"
 affiliate_disclosure: false
 lastmod: 2026-11-16T16:00:00Z

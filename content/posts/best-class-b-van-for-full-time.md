@@ -20,10 +20,10 @@ faqs:
    a: "Most full-timers don't tow with a Class B. The platform isn't designed for heavy towing, and adding a car on a tow dolly changes your driving and parking dramatically. Some people tow a small car or motorcycle. If you expect to need a separate vehicle regularly (for urban exploration, mostly), factor in the added complexity and fuel cost."
  - q: "How do I handle mail and domicile as a full-timer?"
    a: "Your three most popular options are South Dakota, Texas, and Florida, all of which have favorable domicile laws for full-time travelers. South Dakota is the most popular for straightforward registration and no state income tax. Use a mail forwarding service like Escapees Mail Service or America's Mailbox. This is a bureaucratic headache you should solve before you hit the road, not after."
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Choosing the *right* van makes or breaks [full-time living in ways](/full-time-rv-living-guide/) no YouTube walkthrough will fully prepare you for. Many who transition to full-time RV life underestimate how critical the build quality is until they face issues like electrical failures or mechanical breakdowns on the road.

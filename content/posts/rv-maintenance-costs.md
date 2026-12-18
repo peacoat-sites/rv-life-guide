@@ -19,10 +19,10 @@ faqs:
    a: "It depends on the rig and coverage terms. On diesel coaches over five years old with high component replacement costs, a warranty can pay for itself in a single repair event. On newer gas rigs still under the original manufacturer warranty, the overlap often makes an extended warranty a poor value. Always read the exclusions list carefully. Many exclude 'wear items' like seals, belts, and brake pads that account for a lot of actual repair costs."
  - q: "Can I do my own RV maintenance to save money?"
    a: "Absolutely, and most experienced full-timers do exactly that for the majority of preventive tasks. Roof sealing, water system maintenance, generator service, lubrication, and filter changes are all well within reach of a DIY-capable owner. Work that involves propane systems, chassis brakes, or structural repairs is best left to certified technicians for safety and liability reasons."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've just signed the paperwork on a brand-new Class A motorhome. The salesperson shook your hand, you drove off the lot giddy, and somewhere around mile 200 you started doing the math. The sticker price was $150,000. But nobody sat you down and said, "Hey, plan on spending another $3,000 to $5,000 a year just keeping this thing running right."

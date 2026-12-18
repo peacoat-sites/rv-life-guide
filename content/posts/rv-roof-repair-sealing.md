@@ -19,10 +19,10 @@ faqs:
    a: "EternaBond is genuinely durable when applied correctly to a clean, prepared surface. It's not a band-aid: a well-applied EternaBond patch can outlast several recoats of the roof around it. That said, proper surface prep is non-negotiable. Stick it on a dusty or damp surface and it'll fail."
  - q: "What happens if I ignore a small RV roof leak?"
    a: "The honest answer is that small leaks become large structural problems faster than most people expect. Water in an RV doesn't drain the way it might in a house. It saturates the wood framing, the lauan underlayment, the subflooring. Once rot sets in, you're not fixing a leak anymore, you're doing a partial deconstruction and rebuild. A $15 tube of sealant applied at the right moment can genuinely save you several thousand dollars. This isn't an exaggeration."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you've noticed a soft spot near your slide-out, a brown water stain creeping across your ceiling, or a smell somewhere between wet cardboard and mildew, something's wrong. What you might not know yet is how far the damage has actually gone. Roof leaks in RVs are sneaky. By the time you see evidence inside, water's often been sitting in your walls or subflooring for weeks, sometimes months. A rig can look totally fine from outside while a pinhole-sized crack in the sealant lets water spread rot through the panels and framing behind the ceiling. That's the bad news. The good news is that sealing an RV roof is genuinely a DIY job, and catching it early makes an enormous difference.

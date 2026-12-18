@@ -20,10 +20,10 @@ faqs:
    a: "West coast (Fort Myers, Sarasota, Naples area) has more dedicated snowbird park infrastructure and generally better winter weather. East coast parks tend to be pricier and more tourist-oriented. If cost and long-term community matter, west coast wins. If you want proximity to Miami or prefer the Atlantic, east coast has its appeal."
  - q: "Can I bring a large Class A (40 feet or more) to most Florida snowbird parks?"
    a: "Most established parks in the main snowbird corridors can handle a 40-foot rig. Always call ahead and confirm site length and pull-through versus back-in availability. Some of the older parks along the Gulf were built for smaller rigs and have genuinely tight turns. A few will cap rig age at 10 years regardless of size, so ask about both."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Florida pulls about 800,000 RVers every winter season. That number sounds abstract until you're sitting in a line of 47 rigs waiting to check in at a park in Fort Myers in early November, wondering if you should have made that reservation back in March. You probably should have.

@@ -3,8 +3,8 @@ title: "RV Living Glossary: 41 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every rv living term you keep running into, defined in plain English. 41 definitions, alphabetical, written for beginners."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

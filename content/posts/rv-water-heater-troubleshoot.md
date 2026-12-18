@@ -19,10 +19,10 @@ faqs:
     a: "Not in a Suburban unit, no. The anode rod is sacrificial protection for the steel tank. Running without it accelerates tank corrosion significantly. You might get away with it short-term, but you're gambling with the tank itself. Atwood/Dometic units don't use anode rods (aluminum tank), so this only applies if you've got a Suburban."
   - q: "Why does my RV water heater work on propane but not electric, or vice versa?"
     a: "The propane and electric heating systems in a combination unit are almost entirely independent. They share a tank but have separate controls, thermostats, and heating components. If one mode works and the other doesn't, the failure is isolated to that side. For electric-only failure, check the element, the high-limit switch, and your shore power connection. For propane-only failure, work through the ignition sequence: gas supply, electrode, burner tube, sail switch, control board."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A water heater that quits on a cold October night can feel like a big problem, especially the first time you open the exterior access panel and aren't sure what you're looking at. With a little knowledge, most RV water heater problems are straightforward to diagnose. The gap is just familiarity with the system and a willingness to understand it instead of immediately calling a mobile tech.

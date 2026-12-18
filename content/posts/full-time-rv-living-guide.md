@@ -19,10 +19,10 @@ faqs:
    a: "The Freecampsites.net app and the Campendium app are both solid starting points. BLM (Bureau of Land Management) land in the western United States is the single largest source of free dispersed camping in the country. Download the Avenza Maps app with BLM map layers before you go. iOverlander is useful for international travel. The Dyrt offers a pro membership with offline maps for about $36 per year. Cross-reference multiple sources because conditions change."
  - q: "What is the single biggest mistake new full-timers make?"
    a: "Moving too fast and buying too much rig. Burnout in year one often comes from a rig over 36 feet that makes you feel obligated to keep moving to justify the fuel cost, so you never stay anywhere long enough to settle. Full-time RV life is not a permanent vacation. It's a lifestyle that requires the same patience and routine-building as any other. The destinations are better than an apartment. The daily reality is still just daily life, with more maintenance."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Full time RV living is workable on about $1,500 to $2,500 a month, but the real cost depends on camping style and how often the rig breaks.** The low end only holds with mostly free dispersed camping, home cooking and no repairs. The six-year average tracked here was about $2,540 a month, and health insurance alone can run $400 to $800 a month for a couple.

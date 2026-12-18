@@ -19,10 +19,10 @@ faqs:
    a: "Yes, but it takes planning. Cellular signal is the real variable. Most remote-working full-timers build a layered setup: a cellular router with external antennas, a signal booster, and data plans from more than one carrier so a dead zone on one network does not end your workday. Even so, there are stretches of rural driving where a video call will not hold. Co-working spaces in medium-sized towns are a reliable fallback on deadline days. If your job depends on consistent high-speed internet, check carrier coverage maps for every stop and plan your travel routes around cell coverage, not just scenery."
  - q: "How do you handle mail and your legal domicile as a full-timer?"
    a: "You'll need to establish a legal domicile in a state, and the three most popular choices among full-timers are South Dakota, Texas, and Florida. All three have no state income tax, and all three have established systems for non-resident vehicle registration and mail forwarding. Services like America's Mailbox (South Dakota) or Escapees Mail Service (Texas) give you a physical street address, accept packages, and forward mail on a schedule you set. Most full-timers get their domicile set up before they hit the road."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many full-timers buy the first rig that looks perfect on the lot, then sell it within a couple of years at a loss. Say you buy a 38-foot fifth wheel, find it does not fit how you live, and sell it 18 months later for $14,000 less than you paid. That is a hypothetical example, but depreciation, tire failures on the road, and constant slide-room maintenance are the usual reasons people regret a first purchase. Work through the decision before you sign anything, and the questions below will help you avoid that mistake.

@@ -19,10 +19,10 @@ faqs:
    a: "Most full-timers establish domicile in one of three states: South Dakota, Texas, or Florida. All three are relatively straightforward for non-residents to establish residency, have no state income tax, and have vehicle registration processes that work for people without a fixed physical address. Services like America's Mailbox (South Dakota) or Escapees Mail Service provide a physical address for mail, DMV, and legal purposes. This is not optional planning. You need a legal home state before you hit the road."
  - q: "Is full-timing in a fifth wheel good for families with kids?"
    a: "It works, but it requires intentional layout choices. Look specifically for floor plans with a bunkhouse or a rear bedroom with a door that can serve as a kids' space. Families with school-age children typically use a mix of public school enrollment for short stints, homeschool curriculum, and online programs. Before you commit, check the homeschool or enrollment rules in your legal domicile state, since they vary, and plan for quiet study space and reliable internet during school hours. Road life is not easy for kids or parents, but with the right layout and a schooling plan it is worth considering."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Picture a full-timing family in a 42-foot fifth wheel. The rig has a washer/dryer combo, a residential refrigerator, a king-size bed, and enough storage that a teenage daughter can have her own defined zone with a door. Now compare that to a 24-foot travel trailer, where laundry means coin-ops and the mattress is pushed against a wall. That gap is why fifth wheels are a different category entirely for full-time living.

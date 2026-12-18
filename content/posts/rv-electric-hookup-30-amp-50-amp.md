@@ -19,10 +19,10 @@ faqs:
    a: "A surge protector can save your rig's electronics from problems you cannot see. Campground pedestals get wired by people having bad days, get struck by lightning, and accumulate corrosion that causes intermittent ground problems. A miswired outlet with an open ground can destroy sensitive electronics without tripping a breaker. Buy the protector, and pick one rated for your amperage."
  - q: "Do I need a different extension cord for 30 amp vs. 50 amp service?"
    a: "Yes, absolutely. The cords, connectors, and wire gauges are different and not interchangeable. A 30 amp RV extension cord uses a 10-gauge or heavier wire with a TT-30 connector. A 50 amp extension cord uses a heavier 6-gauge wire with a 14-50 or CS6364 connector. Using an undersized cord is a fire hazard. Always match the cord to your rig's service rating."
-author: "Barbara Mitchell"
-author_slug: "barbara-mitchell"
-author_title: "Full-Time RV Living"
-author_bio: "Barbara Mitchell is the byline used at RV Life Guide for articles on full-time RV living and long-distance travel. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think upgrading from 30 amp to 50 amp service is just "more power, problem solved." It isn't. Without understanding what is actually happening inside those two very different electrical systems, you can trip a pedestal breaker or overload a circuit without knowing why. Here is what to understand before you spend a season just plugging in and hoping.

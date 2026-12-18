@@ -19,10 +19,10 @@ faqs:
    a: "Some Walmart locations still allow it, but call ahead. Policies vary by store and region, and many have stopped allowing it due to abuse of the courtesy. When a store does allow it, it's a privilege not a right. Dump quickly, clean up completely, and if you shop there while you're at it, that's just good manners."
  - q: "Why does my black tank still smell bad after dumping?"
    a: "Usually one of three things: you're not using enough water between uses, you're not using a tank treatment, or your tank sensors or seals have an issue. Add more water after each dump, use a quality enzyme treatment, and if the smell persists, try a dedicated tank flush treatment like Unique Tank Cleaner, which is designed to break down buildup on tank walls. Persistent sulfur smell sometimes indicates a vent pipe issue, which is worth having checked."
-author: "Greg Hoffman"
-author_slug: "greg-hoffman"
-author_title: "RV Costs"
-author_bio: "Greg Hoffman is the byline used at RV Life Guide for articles on RV financing, insurance and budgeting. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you're sitting in a campground right now with a full black tank and zero idea what happens next, take a breath. Many people find themselves uncertain at a dump station for the first time. It's a common experience, even for experienced campers. The dump station is one of those things nobody really explains before you drive away from the RV dealership, and yet you'll deal with it every single week of full-time life.

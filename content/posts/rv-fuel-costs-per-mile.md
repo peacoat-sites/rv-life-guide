@@ -19,10 +19,10 @@ faqs:
    a: "Use a trip planning tool like GasBuddy's trip cost calculator or RV LIFE's route planner, which accounts for RV fuel economy. Enter your actual mpg (from your own tank-to-tank tracking, not the manufacturer's estimate), your tank size, and your destination. Then add 10-15% as a buffer for terrain, wind, and routing inefficiencies. Never plan a fuel budget on best-case numbers."
  - q: "What's the cheapest RV to operate per mile from a fuel standpoint?"
    a: "A well-maintained Class B campervan towing nothing is the clear winner. Something like a Ford Transit or Ram ProMaster conversion getting 20 mpg on regular gas at $3.60/gallon is running 18 cents per mile in fuel. That's a fraction of what a large Class A costs. The trade-off is living space. You're in a van. It's cozy. Some people love it; some people do it for six weeks and buy a bigger rig. There's no free lunch."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Here is how fast the math can bite. Say you pull into a truck stop after 241 miles and the pump clicks off at $187. That's roughly 78 cents per mile, just in fuel (an example, not a typical figure), before you've paid for a single campsite, a single repair, or a single meal. Run this check on your own fill-ups early, because the receipt is the fastest way to see what your rig really costs to move.

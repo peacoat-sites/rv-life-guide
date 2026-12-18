@@ -20,10 +20,10 @@ faqs:
    a: "Yes. Standard RV insurance policies often explicitly exclude full-time habitation. You need a policy with full-timer coverage, which typically adds liability protection similar to a homeowner's policy. National General, Progressive, and Good Sam all offer full-timer policies. Expect to pay $1,500 to $2,500 annually for comprehensive coverage."
  - q: "What's the hardest part of living in a travel trailer full-time that nobody talks about?"
    a: "Mail and domicile. You need a legal state of residence for your driver's license, vehicle registration, and taxes. South Dakota, Texas, and Florida are the three states most used by full-timers because of their policies on domicile without physical presence. Getting this sorted before you hit the road saves enormous headaches later. Services like America's Mailbox in South Dakota or Escapees in Texas handle mail forwarding and can help establish legal domicile."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Living full-time in a travel trailer sounds romantic until reality sets in: a furnace cycling every eight minutes in January cold, a frozen water hose, the realization that vacation packing doesn't work for a permanent home. Picking the right travel trailer for full-time living isn't about finding the shiniest floor plan at the RV show. It's about finding something that won't break you financially, physically, or mentally over the long haul.

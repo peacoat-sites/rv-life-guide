@@ -19,10 +19,10 @@ faqs:
    a: "Freelance writing or virtual bookkeeping are the usual starting points. Both have low startup costs, platforms like Upwork or direct outreach can get you first clients without much infrastructure, and neither requires specialized equipment. Writing income is more variable; bookkeeping income is stickier once you have retainer clients."
  - q: "Do campgrounds have good enough wifi to work from?"
    a: "Mostly no. Treat campground wifi as a backup for light tasks only. For any work that matters, budget for your own cellular data plan. It's not optional if you're working full-time."
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people considering full-timing have already figured out the "where will you sleep" problem. What stops them is the money question. Specifically: *can I actually keep income coming in while I'm doing this?*

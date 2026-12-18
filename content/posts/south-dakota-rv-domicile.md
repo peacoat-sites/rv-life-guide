@@ -20,10 +20,10 @@ faqs:
     a: "If you've done the prep work, set your mail forwarding address, updated your records, and gathered your documents, the in-person part typically takes two to four hours. Some people do it faster if they have appointments lined up. Schedule your DMV appointment in advance, because walk-in wait times can vary significantly, especially at the Sioux Falls location."
   - q: "Does South Dakota domicile affect my health insurance options?"
     a: "Yes, it can. Your listed state of residence affects which health insurance plans are available to you and at what rates. Some full-time RVers choose South Dakota specifically because plans available there offer nationwide network coverage rather than limiting you to in-network providers in a specific region. If you're shopping for health insurance, compare plans available to South Dakota residents on the federal marketplace and factor that into your domicile decision. South Dakota domicile isn't magic, and it's not right for everyone. If you have strong ties to your home state, own real estate"
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Every year, thousands of full-time RVers establish legal residency in South Dakota without spending more than a day there. It's completely legal. And if you're coming from California, Oregon, or New York, you're probably looking at saving hundreds of dollars per month. South Dakota has no state income tax, vehicle registrations under $60 a year, and possibly the easiest domicile process in the country. If you haven't looked into this yet, you're leaving real money on the table.

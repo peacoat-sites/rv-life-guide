@@ -19,10 +19,10 @@ faqs:
    a: "At that volume, Passport America is probably the only one that makes mathematical sense. Harvest Hosts could also work well if you're self-contained and enjoy unique stops. Skip Thousand Trails entirely unless you can identify specific parks you'll use repeatedly."
  - q: "Are any of these memberships transferable if I sell my RV?"
    a: "Some are, some aren't. Good Sam is tied to a person, not a rig. Thousand Trails memberships can sometimes be transferred depending on the membership type; the older legacy memberships are transferable and actually sell on eBay. Passport America is personal. Always check the transfer policy before buying, especially for anything over $200, because a non-transferable membership is a real hit when you're changing rigs or leaving the lifestyle."
-author: "Julia Davidson"
-author_slug: "julia-davidson"
-author_title: "Boondocking"
-author_bio: "Julia Davidson is the byline used at RV Life Guide for articles on boondocking and off-grid camping: solar, water and power management. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Campground fees add up fast. Many RVers don't realize how much they're spending until they total it up, and often find they paid for memberships that weren't worth the cost before learning which ones actually save money.

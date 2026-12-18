@@ -19,10 +19,10 @@ faqs:
    a: "The digital scanning part is for your convenience, but what matters to official agencies is the physical street address your mail forwarding service provides. As long as that address is a real street address (not a P.O. Box designation), it typically satisfies requirements for the IRS, banks, and insurers. Confirm with your specific provider that their address format is accepted for government correspondence."
  - q: "How do full-time RVers handle jury duty?"
    a: "Once you're registered to vote in your domicile state, you can be called for jury duty there. Most full-timers handle this by requesting a postponement (standard practice) and then, if called again, explaining their situation in writing. Some states have provisions for hardship exemptions for people who live full time outside the area. It rarely becomes a serious problem, but don't ignore summons hoping they'll disappear."
-author: "Tony Reeves"
-author_slug: "tony-reeves"
-author_title: "RV Maintenance"
-author_bio: "Tony Reeves is the byline used at RV Life Guide for articles on RV maintenance and DIY repairs. It is a pen name, not a certified RV technician; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 You just found the perfect rig, mapped out your first few destinations, and then someone asks: "So what's your address?" The excitement stalls. It's a deceptively simple question with surprisingly complicated answers. Your address affects your driver's license, vehicle registration, voting rights, taxes, insurance rates, and your ability to open a bank account. Getting this wrong costs people hundreds or thousands of dollars every year. Getting it right is one of the most important logistical moves you'll make before hitting the road full time.

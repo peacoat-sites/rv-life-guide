@@ -17,10 +17,10 @@ faqs:
    a: "Remember it's public land. Other people have exactly as much right to be there as you do. A friendly wave goes a long way. If someone sets up uncomfortably close when there's clearly room elsewhere, a polite conversation usually resolves it. Real conflicts are uncommon, because the community self-selects for people who want space and quiet. If a spot genuinely fills up, move on. There are more spots."
  - q: "Can I boondock in a van or smaller rig, or do I need a full RV?"
    a: "Van life often makes boondocking easier, not harder. You fit on roads that 40-foot fifth wheels can't touch. You're less conspicuous. Your power and water demands are smaller. The challenges are similar: battery capacity, water storage, waste management. Many full-time van lifers run a 100Ah lithium battery, 200 watts of solar, a 15-gallon fresh tank, and a composting toilet and live off-grid comfortably. The proportions scale down, but the principles are identical."
-author: "Sandra Park"
-author_slug: "sandra-park"
-author_title: "Trip Planning"
-author_bio: "Sandra Park is the byline used at RV Life Guide for articles on route planning and campground reservations. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "RV Life Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your battery monitor is reading 47% at 9 PM, the wind has been picking up for three hours, and you've got two more nights before you planned to move. You're rationing phone charging, the coffee maker is off-limits, and you're doing mental math on whether that little solar panel on the roof is actually going to save you or just make you feel better about your situation.
