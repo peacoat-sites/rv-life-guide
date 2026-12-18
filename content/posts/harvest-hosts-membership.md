@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think Harvest Hosts is just a fancy campground discount club. It's easy to see why: a mention in passing at a dump station or a quick glance at the website doesn't explain how different it is. Look at it properly and it turns out to be nothing like a campground club. Putting off a real look is a mistake, because every month without it is a month of overnight stays paid for at full campground rates.
 
-Harvest Hosts isn't a campground network. That's the biggest thing people get wrong right out of the gate. It's a membership that lets self-contained RVers stay overnight, usually for free, at wineries, breweries, farms, distilleries, museums, golf courses, and other working businesses that have opted into the program. As of 2024 there are over 5,000 host locations across North America. You're not parking in a gravel lot next to hookups and a laundry room. You're parking in a vineyard, or behind a working lavender farm, or next to a small-batch whiskey distillery in the hill country of Texas. It's categorically different from anything else in the RV space.
+Harvest Hosts isn't a campground network. That's the biggest thing people get wrong right out of the gate. It's a membership that lets self-contained RVers stay overnight, usually for free, at wineries, breweries, farms, distilleries, museums, golf courses, and other working businesses that have opted into the program. As of 2024 there were over 5,000 host locations across North America, though the current count may be higher or different. You're not parking in a gravel lot next to hookups and a laundry room. You're parking in a vineyard, or behind a working lavender farm, or next to a small-batch whiskey distillery in the hill country of Texas. It's categorically different from anything else in the RV space.
 
 ## What You Actually Get (And What You Don't)
 
@@ -70,7 +70,7 @@ Since people always ask, here's a quick comparison of the [main membership alter
 
 These serve different needs. Harvest Hosts is for people who want memorable overnight stops with no hookups required. Boondockers Welcome is for people who're comfortable with the slightly more personal dynamic of staying on another RVer's property. Passport America is for people who want hookups but at a discount.
 
-The Harvest Hosts Plus plan ($135/year as of 2024) bundles Harvest Hosts and Boondockers Welcome together, which is worth it if you'd use both.
+The Harvest Hosts Plus plan cost $135/year as of 2024 (check the current price) and bundles Harvest Hosts and Boondockers Welcome together, which is worth it if you'd use both.
 
 ## How to Get the Most Out of the Membership
 

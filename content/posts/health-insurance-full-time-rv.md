@@ -96,7 +96,7 @@ Here's a practical sequence to follow in the 60-90 days before you go full-time.
 
 **Step 4: Call the insurer directly.** Ask whether the plan has a national network. Ask whether urgent care in another state is covered. Get the name of the rep and a confirmation number. Insurance company websites aren't always current, so the phone call matters.
 
-**Step 5: Set up a Health Savings Account (HSA) if you're on a high-deductible plan.** In 2024, you can contribute up to $4,150 as an individual or $8,300 for a family. Contributions are tax-deductible, the money grows tax-free, and withdrawals for medical expenses are tax-free. For full-timers watching every dollar, this is a meaningful benefit.
+**Step 5: Set up a Health Savings Account (HSA) if you're on a high-deductible plan.** For 2024, the limits were $4,150 for an individual or $8,300 for a family, so check the IRS page for the current figures. Contributions are tax-deductible, the money grows tax-free, and withdrawals for medical expenses are tax-free. For full-timers watching every dollar, this is a meaningful benefit.
 
 **Step 6: Download your insurer's app and know how to find in-network urgent care wherever you are.** Zocdoc, your insurer's provider finder, and the Solv app can all help you locate care quickly when you're in an unfamiliar city.
 
