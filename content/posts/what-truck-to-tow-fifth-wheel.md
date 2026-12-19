@@ -1,5 +1,5 @@
 ---
-title: "Best Truck For Towing Fifth Wheels: Expert Guide"
+title: "Best Truck for Towing Fifth Wheels: Expert Guide"
 date: 2026-05-24T15:51:17.745817+00:00
 draft: false
 description: "Looking to tow a fifth wheel? Learn which trucks have the capacity, payload, and features needed to safely tow your fifth wheel trailer."

@@ -1,5 +1,5 @@
 ---
-title: "Top Fifth Wheels For Full-Time RV Living"
+title: "Top Fifth Wheels for Full-Time RV Living"
 date: 2026-05-29T11:47:38.198160+00:00
 draft: false
 description: "Discover the best fifth wheels for full time living. We compare top models for comfort, durability, and space to help you find your perfect home on wheels."
