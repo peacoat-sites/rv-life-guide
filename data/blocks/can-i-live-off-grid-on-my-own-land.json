@@ -1,0 +1,64 @@
+{
+ "ranges": {
+  "title": "Wells and septic systems cost the most",
+  "cols": [
+   1
+  ]
+ },
+ "decide": {
+  "title": "Which water option fits your site?",
+  "intro": "Answer two questions to see which water option the article points to.",
+  "start": "well_site",
+  "nodes": {
+   "well_site": {
+    "q": "Is a well feasible on your parcel?",
+    "hint": "Ask neighbors how deep their wells were drilled and whether they hit good water.",
+    "options": [
+     {
+      "label": "Yes, a well is feasible",
+      "next": "well_outcome"
+     },
+     {
+      "label": "No, or I'm not sure",
+      "next": "roof_site"
+     }
+    ]
+   },
+   "roof_site": {
+    "q": "Do you have a roof or catchment surface with enough rain?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "rain_outcome"
+     },
+     {
+      "label": "No",
+      "next": "haul_outcome"
+     }
+    ]
+   },
+   "well_outcome": {
+    "tone": "warn",
+    "tag": "Check neighbors first",
+    "title": "Drill a well",
+    "text": "A well is the most convenient option if it's feasible. A dry hole is a real risk, so ask neighbors what their wells were drilled to and whether they hit good water.",
+    "cost": "$10,000 to $30,000+"
+   },
+   "rain_outcome": {
+    "tone": "warn",
+    "tag": "Plan storage carefully",
+    "title": "Use rainwater catchment",
+    "text": "Plan your storage around your dry season, not your average. Water from catchment also needs filtration and treatment before drinking.",
+    "cost": ""
+   },
+   "haul_outcome": {
+    "tone": "warn",
+    "tag": "Works on a small budget",
+    "title": "Haul your water",
+    "text": "Hauling works for a single RV on a small water budget. Each trip costs fuel and time, and you need a safe place to store the water.",
+    "cost": ""
+   }
+  }
+ }
+}
