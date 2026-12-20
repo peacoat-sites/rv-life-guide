@@ -63,7 +63,7 @@ These are base plan prices, current as of July 2026. Every service has upsell ti
 
 **PostScan Mail** is worth considering if you run any kind of business from the road. Multiple address options on one account, solid integration with how small business owners receive mail. It is pricier, and scan sharpness can differ from Traveling Mailbox, so request a sample scan and check that it is readable before you commit.
 
-I'll be honest: **Earth Class Mail** feels designed more for remote businesses than nomadic individuals. If you're a solo traveler with normal personal mail, you'll probably be paying for features you'll never touch.
+**Earth Class Mail** feels designed more for remote businesses than nomadic individuals. If you're a solo traveler with normal personal mail, you'll probably be paying for features you'll never touch.
 
 ## What It Actually Costs Per Year
 

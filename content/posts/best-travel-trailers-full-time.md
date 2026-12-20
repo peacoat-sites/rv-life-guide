@@ -40,7 +40,7 @@ Insulation matters way more than people expect. A 4-season trailer, meaning encl
 
 ## The Travel Trailers Worth Seriously Considering
 
-I'm not going to list 20 options and pretend that helps. Here are the trailers that consistently come up in [full-timer communities](/full-time-rv-living-guide/) for real reasons.
+Listing 20 options doesn't help. Here are the trailers that consistently come up in [full-timer communities](/full-time-rv-living-guide/) for real reasons.
 
 **Grand Design Reflection 337RLS** sits near the top of most full-timer lists. The build quality is noticeably better than competitors in its price range, roughly $55,000 to $65,000 new. The rear living room layout gives you actual couch space facing a proper entertainment center, and the bedroom fits a king-size residential mattress. Storage underneath is generous. The insulation package handles three seasons well; four-season use requires their Cold Weather Package, which you should spec at purchase.
 

@@ -27,7 +27,7 @@ GearJunkie's first-look review from September 2025 highlighted the 800-volt arch
 
 At first glance, making a Class A available to rent before it's for sale sounds like a marketing play. It's probably more than that. Entegra is using THL's rental fleet as a real-world test environment, collecting consumer data on how actual RVers use the rig, not how engineers imagine they will. The gap between those two things can be large. How people manage charge stops, how they use shore power overnight, whether they run the generator lightly or heavily, all of that can differ from lab assumptions. If you rent one, you become part of that data, so pay attention to those same habits yourself: where you stop to charge, how often the extender kicks in, and what shore power you actually need overnight. This rental period looks like smart engineering, not just clever PR.
 
-What surprised me was how narrow the window is. Units are in rental now, retail is expected in late 2026 or early 2027, and pricing is projected between $300,000 and $400,000. That means the feedback loop is tight. Entegra isn't collecting two years of data. They're collecting months.
+The window is narrow. Units are in rental now, retail is expected in late 2026 or early 2027, and pricing is projected between $300,000 and $400,000. That means the feedback loop is tight. Entegra isn't collecting two years of data. They're collecting months.
 
 ## The Range Question, Answered Honestly
 

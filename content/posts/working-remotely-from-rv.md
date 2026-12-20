@@ -29,8 +29,6 @@ You're on a video call with your biggest client. The background shows pine trees
 
 Most coverage of this topic reads like a travel blog written by someone on a two-week vacation. Actual full-time remote workers living in RVs face a completely different set of problems: consistent power, reliable internet in locations that change every few days, a workspace that doesn't wreck your back or your productivity, and a financial reality that includes both campground fees and a regular rent payment somewhere.
 
-Let me tell you what actually works.
-
 ## Internet: Your One Non-Negotiable
 
 Everything else in your RV setup is negotiable. Internet is not.

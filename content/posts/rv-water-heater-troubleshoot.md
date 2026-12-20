@@ -71,7 +71,7 @@ Before you pull the element, though: turn off the water heater, relieve pressure
 
 The thermostat (sometimes called the high-limit switch on the electric circuit) is another failure point. If it's tripped or failed, the element gets no power. On most units it's clipped directly to the tank near the element and held by a bracket. Test it for continuity with your multimeter. If it's reading open, you've found your problem.
 
-One thing I'll be honest about: if you're not comfortable with multimeter work or working around 120V, there's no shame in calling a tech for the electric side. Propane stuff is very accessible. Line voltage, if you're not familiar with it, deserves respect.
+If you're not comfortable with multimeter work or working around 120V, there's no shame in calling a tech for the electric side. Propane stuff is very accessible. Line voltage, if you're not familiar with it, deserves respect.
 
 ## Why Your Hot Water Smells Like Rotten Eggs
 

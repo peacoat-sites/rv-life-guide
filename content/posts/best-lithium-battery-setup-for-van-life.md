@@ -31,7 +31,7 @@ A common first-build pattern goes like this: spend about $800 on AGM batteries, 
 
 Here's the short version: lithium isn't always the right answer, but for full-time van dwellers, it almost always is. The upfront cost stings. The long-term math doesn't lie.
 
-Let me walk you through what a real, functional lithium setup looks like, what it actually costs (not the optimistic version manufacturers advertise), and where most people make decisions they later regret.
+This article walks through what a real, functional lithium setup looks like, what it actually costs (not the optimistic version manufacturers advertise), and where most people make decisions they later regret.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">200Ah of lithium (LiFePO4) is the practical minimum for full-time van life; 300Ah is more comfortable</li><li style="margin:5px 0">Lithium batteries cost roughly $0.40-0.60 per Wh upfront but last 8-12x longer than AGM per dollar</li><li style="margin:5px 0">A 200-400W solar array covers most daily needs; pair it with a DC-DC charger from your alternator as backup</li><li style="margin:5px 0">Always match your battery bank to a proper Battery Management System (BMS), most quality lithium banks include one</li><li style="margin:5px 0">Budget $3,000-5,000 total for a complete 200Ah lithium system done right, including solar and inverter</li></ul></div>
 
@@ -90,7 +90,7 @@ Off-grid heavy user, 400Ah Battle Born + 600W solar + Victron SmartSolar 150/35 
 
 ## Cold Weather and One Thing Most Guides Miss
 
-I'll be honest: LiFePO4 has a real weakness and not enough articles take it seriously. These batteries cannot be charged below 32°F without risking permanent damage to the cells. Discharging in cold is mostly fine; charging is not. Some premium batteries (Battle Born's heated models, for example) have internal heaters that run off the battery itself to warm the cells before allowing charge. They cost more. In a cold-climate build, think the Pacific Northwest winters or the Rockies in November, they're worth it.
+LiFePO4 has a real weakness and not enough articles take it seriously. These batteries cannot be charged below 32°F without risking permanent damage to the cells. Discharging in cold is mostly fine; charging is not. Some premium batteries (Battle Born's heated models, for example) have internal heaters that run off the battery itself to warm the cells before allowing charge. They cost more. In a cold-climate build, think the Pacific Northwest winters or the Rockies in November, they're worth it.
 
 A common surprise in cold climates is a solar charge controller producing plenty of power at 7am while the battery BMS blocks the charge because the cells are at 28°F. That can cost you several hours of prime charging time each morning. If your battery isn't self-heating, insulate the battery compartment well. A few inches of Thinsulate and a small self-regulating heat tape (the kind used for pipe freeze protection, about $24 on Amazon) can solve most of it.
 

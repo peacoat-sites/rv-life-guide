@@ -29,7 +29,7 @@ You're parked at a beautiful dispersed site in the Sonoran Desert, three days fr
 
 ## Why Your AGM Batteries Are Holding You Back
 
-Lead-acid and AGM batteries have been the RV standard for decades, and they work. I'm not going to pretend they're garbage. But there's a fundamental problem with them that nobody explains clearly when you're buying your rig.
+Lead-acid and AGM batteries have been the RV standard for decades, and they work. They are not garbage. But there's a fundamental problem with them that few people explain clearly when buying a rig.
 
 With AGM batteries, you can only safely use about 50% of the rated capacity. A 100Ah AGM battery gives you roughly 50 usable amp-hours before you start damaging the cells and shortening the lifespan. Lithium iron phosphate (LiFePO4) batteries, on the other hand, let you use 80 to 95% of rated capacity. So a 100Ah lithium battery actually delivers close to 100Ah in real use.
 

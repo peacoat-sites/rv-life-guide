@@ -27,8 +27,6 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 You've finally scored a reservation at Yellowstone, and it took you three weeks of hitting refresh on Recreation.gov at exactly 7 a.m. to get it. Now you're 48 hours out and you're wondering if your 32-foot fifth wheel is actually going to fit, whether you'll have hookups, and whether the person in the next site is going to run a generator until midnight. National park RV camping is genuinely one of the best things about this lifestyle, but it has a learning curve that nobody warns you about until you're already white-knuckling a turn in a campground loop designed in 1965.
 
-Let me walk you through what you actually need to know.
-
 ## Why National Parks Are Different From Every Other Campground
 
 Private campgrounds and state parks are generally built with modern RVs in mind. National park campgrounds often aren't. Many were designed decades ago, when the average RV was a 20-foot travel trailer and slide-outs didn't exist. The National Park Service has updated some sites, but a lot of them haven't changed much since the Nixon administration. To pick a month with fewer crowds, see our [national park crowds by month](/national-park-crowds-by-month/) table from Park Service visitor counts.

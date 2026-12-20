@@ -110,8 +110,6 @@ A [surge protector rated for RV use](https://www.amazon.com/s?k=progressive+indu
 
 - [Kampus Production](https://www.pexels.com/@kampus)
 
-I'm going to be honest here because I think people deserve it.
-
 Full-time RV life can be incredibly lonely. This is the thing that catches people off guard more than any mechanical breakdown or budget overrun. When you leave your geographic community, you leave your doctor, your dentist, your friends of 15 years, your favorite coffee shop, the neighbor whose name you barely knew but who still represented continuity. You don't replace all of that quickly.
 
 The first six months are frequently the hardest. You're learning your rig, learning campsite etiquette, learning to navigate with an oversized vehicle, and processing a major life transition simultaneously. Expect a low point around the three-month mark, when the novelty fades and the loss of your old routines sinks in. That's not failure. That's recalibration.
