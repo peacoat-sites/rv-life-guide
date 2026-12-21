@@ -20,7 +20,7 @@ faqs:
   - q: "How do I know if my current regulator is failing?"
     a: "Two symptoms: pressure that feels lower than usual even at well-maintained campgrounds, or pressure that fluctuates during use (you'll notice it in the shower as pulses). Pull the regulator off and use a simple inline gauge to test the campground supply directly. If campground pressure is fine but your downstream pressure is low or erratic, the regulator's diaphragm is worn."
   - q: "Can I leave my pressure regulator connected to the city water inlet all the time?"
-    a: "I wouldn't. UV exposure degrades plastic housings, and having it permanently attached makes it easy to forget about. It's also the first thing to take a mechanical hit if someone bumps your hose. Disconnect it, inspect it, store it properly."
+    a: "Leaving it attached is not advisable. UV exposure degrades plastic housings, and having it permanently attached makes it easy to forget about. It's also the first thing to take a mechanical hit if someone bumps your hose. Disconnect it, inspect it, store it properly."
   - q: "What PSI should I actually set my regulator to?"
     a: "45-55 PSI is the sweet spot for most rigs. This gives adequate flow for two people showering, dishes, and toilet without stressing push-in fittings. Below 40 PSI and your shower feels weak; above 60 PSI and you're starting to push against the limits of budget RV plumbing."
   - q: "Does a pressure regulator also filter my water?"

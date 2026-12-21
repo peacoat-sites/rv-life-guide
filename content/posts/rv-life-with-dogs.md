@@ -10,7 +10,7 @@ slug: "rv-life-with-dogs"
 affiliate_disclosure: false
 faqs:
  - q: "How do I handle my dog when I'm away from the rig?"
-   a: "This is campground-dependent. Most campgrounds don't allow unattended dogs, and leaving a dog in a hot RV in summer is genuinely dangerous (interior temps can hit 120°F+ in direct sun within 30 minutes). If you work remotely, plan your schedule around your dog. For short errands, run a vent fan on high and use a WiFi thermometer that sends an alert to your phone if the interior temp crosses 80°F. That is not a perfect solution, since fans and wifi can fail. In summer in the Southwest, keep absences to 20-30 minutes at most, or take the dog with you."
+   a: "This is campground-dependent. Most campgrounds don't allow unattended dogs, and leaving a dog in a hot RV in summer is dangerous (interior temps can hit 120°F+ in direct sun within 30 minutes). If you work remotely, plan your schedule around your dog. For short errands, run a vent fan on high and use a WiFi thermometer that sends an alert to your phone if the interior temp crosses 80°F. That is not a perfect solution, since fans and wifi can fail. In summer in the Southwest, keep absences to 20-30 minutes at most, or take the dog with you."
  - q: "What's the realistic added cost of a dog on the road?"
    a: "Budget an extra $150-250/month depending on size, diet, and whether you're paying for pet-friendly sites. That covers food, the occasional vet visit, campground pet fees, and a pet insurance premium. Emergency care is separate. Keep $1,500-2,000 in a dedicated 'dog fund' if you can."
  - q: "How do I find dog-friendly trails on the road?"
@@ -39,13 +39,13 @@ What actually works:
 
 Keep a physical folder with your dog's vaccination records, heartworm test dates, any chronic conditions, and a list of every medication they've ever been on. Digital backup too, but the folder matters because some rural clinics still want paper. Get your dog on a pet insurance plan before you start full-timing. Not for routine stuff, those plans rarely pay for themselves, but for the $4,000 emergency surgery that will absolutely happen eventually. Healthy Paws runs about $35-55/month for a healthy adult dog. Trupanion is worth comparing if your dog has a known condition. Read the exclusions on pre-existing conditions and the waiting periods before you sign, because coverage only helps if it applies when you need it.
 
-Also: [Chewy's Connect With a Vet](https://www.chewy.com) service is free with an account and can help you sort out "is this an emergency or is it fine" situations at odd hours. It's not a replacement for a real vet. But at 10pm when your dog is limping and you're in rural Montana, a vet tech on video chat is genuinely useful.
+Also: [Chewy's Connect With a Vet](https://www.chewy.com) service is free with an account and can help you sort out "is this an emergency or is it fine" situations at odd hours. It's not a replacement for a real vet. But at 10pm when your dog is limping and you're in rural Montana, a vet tech on video chat is useful.
 
 Establish a "home base" vet if you can. A lot of full-timers use the clinic in their mail forwarding address state for this. Pick a clinic in a place you return to each year, such as where you winter. Ask whether they will keep your dog's history on file, take calls from you on the road, and call in prescriptions to a local vet or pharmacy when you're traveling. That relationship is worth maintaining.
 
 ## How RV Life Actually Changes a Dog's Day
 
-For most dogs, full-time RV life can be better than a house with a backyard. They're with you constantly. No separation anxiety from 9-hour workdays. The stimulation of new places, new smells, new trails, new other-dogs-at-the-campground is something dogs seem to genuinely thrive on.
+For most dogs, full-time RV life can be better than a house with a backyard. They're with their owners constantly. No separation anxiety from 9-hour workdays. The stimulation of new places, new smells, new trails, new other-dogs-at-the-campground is something dogs seem to thrive on.
 
 But there are dogs who don't adapt well to this. You need to be honest about your dog's temperament before you commit. If your dog is reactive, anxious, or needs a very predictable physical territory to feel safe, life on the road will stress both of you. That's not a dealbreaker necessarily. It's a real consideration. Anxious dogs often need several weeks in a new location before they settle, which doesn't work when you're moving every few days. If that sounds like your dog, talk to a trainer or your vet before you commit, and try a few weeks of short trips first.
 
@@ -70,7 +70,7 @@ A good orthopedic dog bed. Your dog sleeps more than you do and the floors in RV
 
 A hands-free leash system. [This one from Tuff Mutt](https://www.amazon.com/s?k=hands+free+dog+leash) runs about $25 and clips to a hip belt. When you're carrying a water jug and trying to set up camp and your dog wants to investigate every neighboring rig, having both hands isn't optional.
 
-Collapsible water bowls and a dedicated water bottle for the dog. Tap water varies wildly across campgrounds. Some of it is genuinely bad. Run your dog's water through the same [inline water filter](https://www.amazon.com/s?k=rv+inline+water+filter+camco) you use for your drinking water (the Camco TastePURE is about $20 and does the job). Very mineral-heavy water can cause stomach upset in some dogs, so if your dog has loose stools at certain campgrounds, check whether the water is the common factor.
+Collapsible water bowls and a dedicated water bottle for the dog. Tap water varies wildly across campgrounds. Some of it is bad. Run your dog's water through the same [inline water filter](https://www.amazon.com/s?k=rv+inline+water+filter+camco) you use for your drinking water (the Camco TastePURE is about $20 and does the job). Very mineral-heavy water can cause stomach upset in some dogs, so if your dog has loose stools at certain campgrounds, check whether the water is the common factor.
 
 A 30-foot rope lead staked into the ground. It's one of the most useful pieces of gear at campgrounds. It lets your dog be outside while you're setting up, cooking, or sitting at the picnic table without you holding the leash. Make sure your stake is actually rated for your dog's weight and pulling strength. The cheap ones bend on the first serious lunge.
 
@@ -86,7 +86,7 @@ Most private campgrounds (KOA, Thousand Trails, Good Sam parks) allow dogs with 
 
 State parks are generally great for dogs. Most allow them in campsites and on some trails. National Parks are famously restrictive: dogs are allowed on pavement and in parking lots, basically. Not on trails. If your life revolves around hiking with your dog, NPS campgrounds should be lower on your list than BLM land or national forests, where the rules are much looser.
 
-BLM dispersed camping with a dog is, honestly, the best version of this lifestyle. No fee, no neighbors 12 feet away, no campground rules. You and your dog can roam. The tradeoff is you're responsible for knowing about wildlife hazards. Rattlesnakes, prairie dogs (hantavirus risk), coyotes, and depending on the region, mountain lions and bears. Rattlesnake aversion training is about $75-100 in most western cities and I consider it non-negotiable if you're spending significant time in the desert Southwest or Rocky Mountains.
+BLM dispersed camping with a dog is, for many travelers, the best version of this lifestyle. No fee, no neighbors 12 feet away, no campground rules. You and your dog can roam. The tradeoff is you're responsible for knowing about wildlife hazards. Rattlesnakes, prairie dogs (hantavirus risk), coyotes, and depending on the region, mountain lions and bears. Rattlesnake aversion training is about $75-100 in most western cities and is considered non-negotiable for anyone spending significant time in the desert Southwest or Rocky Mountains.
 
 One more thing: not everyone likes dogs. Even friendly, quiet dogs. Some campgrounds are densely packed and if your dog barks every time someone walks past, you become the campground problem. Figure out your dog's triggers before you're in a situation where your neighbor files a complaint at the office. Practice calm behavior as people walk by, and use a window cover or a spot with a less busy view if needed.
 
@@ -99,7 +99,7 @@ One more thing: not everyone likes dogs. Even friendly, quiet dogs. Some campgro
 
 This is where something slightly unpopular needs saying: most full-timers don't properly restrain their dogs while driving.
 
-A dog loose in the cab or passenger seat is a projectile in a collision. A 65-lb dog hits at roughly 2,600 lbs of force in a 40mph crash. That's not a statistic I invented: it comes from the Center for Pet Safety's crash testing research. I know it's comfortable to have your dog next to you. I know most drives go fine. But.
+A dog loose in the cab or passenger seat is a projectile in a collision. A 65-lb dog hits at roughly 2,600 lbs of force in a 40mph crash. That figure comes from the Center for Pet Safety's crash testing research. It's comfortable to have a dog next to you, and most drives go fine. But.
 
 The options that actually work: a crate bolted or strapped down in the truck bed cap or cargo area, or a crash-tested harness tethered to a seatbelt. The Sleepypod Clickit Sport ($80-90) is one of the few harnesses that has passed third-party crash testing. Most harnesses on the market have not. The Center for Pet Safety has a testing database that's worth checking before you buy.
 

@@ -12,7 +12,7 @@ faqs:
  - q: "How much should I budget for my first year of RV ownership beyond the purchase price?"
    a: "Plan conservatively for 20-30% of your purchase price in first-year additional costs. That includes registration, insurance, any upgrades or repairs, campground fees, and a repair reserve. If you paid $40,000 for a travel trailer, budget another $8,000 to $12,000 for year one. Some people do it for less. Some people spend more. That range covers most scenarios without leaving you blindsided."
  - q: "Is a Class A, Class B, or Class C better for full-time living?"
-   a: "There's no universal answer, but here's how I'd frame it: Class B vans are easiest to drive and park but cramped for long-term living unless you're a solo traveler who values stealth and mobility. Class C units hit a reasonable sweet spot for couples, decent driveability, and enough living space. Class A motorhomes offer the most residential feel but come with higher fuel costs, more complicated repairs, and campsite limitations because of their size. For full-timing, I'd lean toward a Class C or a well-equipped fifth wheel towed by a capable truck."
+   a: "There's no universal answer, but here's a way to frame it: Class B vans are easiest to drive and park but cramped for long-term living unless the traveler is solo and values stealth and mobility. Class C units hit a reasonable sweet spot for couples, with decent driveability and enough living space. Class A motorhomes offer the most residential feel but come with higher fuel costs, more complicated repairs, and campsite limitations because of their size. For full-timing, a Class C or a well-equipped fifth wheel towed by a capable truck is often the better fit."
  - q: "Should I buy from a dealer or a private seller?"
    a: "Both have legitimate advantages. Dealers offer some recourse and sometimes financing. Private sellers offer lower prices and often more honest history (especially if they're full-timers who maintained the rig themselves). My preference is private seller for anything over 3 years old, with a third-party inspection as a condition of the sale. The savings usually outweigh the risk when you do your homework."
  - q: "What are the most common problems on used RVs I should specifically look for?"
@@ -66,7 +66,7 @@ This is where most buyers fail. Here's a methodical walkthrough you can actually
 
 Check every cabinet hinge and latch. Cheap hardware fails constantly. Open the wet bay and look at the water heater for rust around the base. Look at the ceiling in every room. Water stains are red flags even if they look old and dry. Smell matters. Musty odors in a closed-up RV usually mean mold somewhere.
 
-For used RVs especially, I'd strongly recommend hiring a professional RV inspector through NRVIA (National Recreational Vehicle Inspectors Association). Expect to pay $300 to $600 for a thorough inspection. It's cheap compared to what you might miss.
+For used RVs especially, hiring a professional RV inspector through NRVIA (National Recreational Vehicle Inspectors Association) is strongly recommended. Expect to pay $300 to $600 for a thorough inspection. It's cheap compared to what might be missed.
 
 ## New vs. Used: A Straight Comparison
 

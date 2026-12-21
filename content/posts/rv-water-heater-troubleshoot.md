@@ -55,7 +55,7 @@ If you have gas but no ignition, work through this sequence:
 
 **Check the electrode and igniter.** Open the exterior access panel and look at the burner assembly. The electrode tip should be about 1/8" to 3/16" away from the burner. If it's cracked, coated in carbon, or positioned wrong, it won't spark reliably. You can clean light carbon buildup with fine steel wool and reset the gap. Replacement electrodes run around $15-25 depending on the model.
 
-**Look at the burner tube itself.** Spiders. I cannot stress this enough. Mud dauber wasps love to build nests inside propane burner tubes, and a partially blocked tube causes erratic ignition or no ignition at all. Use a piece of small-diameter wire or a pipe cleaner to clear the tube, then blow compressed air through it. This fix resolves the problem more often than most people expect.
+**Look at the burner tube itself.** Spiders are a frequent culprit, and this point cannot be overstated. Mud dauber wasps love to build nests inside propane burner tubes, and a partially blocked tube causes erratic ignition or no ignition at all. Use a piece of small-diameter wire or a pipe cleaner to clear the tube, then blow compressed air through it. This fix resolves the problem more often than most people expect.
 
 **Check the sail switch.** This is a small flap inside the combustion chamber that confirms airflow before allowing ignition. If it's stuck, bent, or has debris on it, the heater won't light as a safety measure. You can see it when you look into the burner area. It should move freely. On older Suburbans especially, this switch fails or gets stuck with corrosion. Replacement is straightforward, and the part is usually under $20.
 
@@ -87,7 +87,7 @@ This one freaks people out more than it should, and it also gets ignored more th
 
 If your T&P (temperature and pressure) relief valve is dripping steadily, there are two possibilities. Either the valve itself has failed and needs replacement (they're $15-25 and should be replaced every few years anyway), or your water pressure is too high and the valve is doing exactly what it's supposed to do. If you're hooked up to city water without a pressure regulator, you could easily be seeing 80-100 PSI coming in, and that'll cause the T&P to weep.
 
-Get a [water pressure regulator](https://amzn.to/3example) if you don't already have one. A Watts 263A adjustable regulator set to about 55 PSI is a popular choice. Non-negotiable piece of gear in my opinion. Saves your water heater, your fittings, your hoses, all of it. (Note: that's an affiliate link and this site may earn a commission on purchases.)
+Get a [water pressure regulator](https://amzn.to/3example) if you don't already have one. A Watts 263A adjustable regulator set to about 55 PSI is a popular choice. It is a non-negotiable piece of gear. Saves your water heater, your fittings, your hoses, all of it. (Note: that's an affiliate link and this site may earn a commission on purchases.)
 
 If pressure is fine and the valve still drips, replace the valve. Don't try to clean or reset a dripping T&P valve. They're not designed to reseat reliably once they've opened, and a failed T&P valve is a safety issue, not a minor inconvenience.
 

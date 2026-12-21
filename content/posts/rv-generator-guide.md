@@ -18,7 +18,7 @@ faqs:
  - q: "How do I quiet a loud portable generator?"
    a: "Short of replacing it with an inverter model, you have a few options. A generator muffler baffle box, essentially an insulated enclosure open on one end for airflow, can drop the noise significantly. Positioning the exhaust end away from your living area and neighboring campsites helps. Distance helps too: a 25-foot extension cord lets you place the generator further from the campsite without losing much power on a short run."
  - q: "What's the best generator for a 30-amp RV?"
-   a: "For most single-AC, 30-amp rigs, the Honda EU3000iS is the sweet spot. It handles 3,000 running watts, starts a standard 13,500 BTU AC without a soft-start kit, is quiet enough for most campgrounds, and Honda's long-term reliability is hard to argue with. It runs around $2,000, which is real money, but for full-time or frequent boondocking use, it's the one I'd recommend without hesitation. Budget option with a soft-start kit on the AC: the Honda EU2200i at around $1,000."
+   a: "For most single-AC, 30-amp rigs, the Honda EU3000iS is the sweet spot. It handles 3,000 running watts, starts a standard 13,500 BTU AC without a soft-start kit, is quiet enough for most campgrounds, and Honda's long-term reliability is hard to argue with. It runs around $2,000, which is real money, but for full-time or frequent boondocking use, it's the strongest pick. Budget option with a soft-start kit on the AC: the Honda EU2200i at around $1,000."
 author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -115,7 +115,7 @@ Transport portable generators in an upright position only. Inverter generators e
 
 ## Campground Etiquette and Generator Rules: Don't Be That Neighbor
 
-Most campgrounds with generator-allowed dry-camping areas post specific "quiet hours" when generators must be off, typically 10pm to 6am or 8am. Respect them. Not because you'll get kicked out (though you might), but because other full-time and long-term campers around you are living in those rigs, and running a generator at midnight is genuinely disruptive to people's actual home life.
+Most campgrounds with generator-allowed dry-camping areas post specific "quiet hours" when generators must be off, typically 10pm to 6am or 8am. Respect them. Not because campers will get kicked out (though they might), but because other full-time and long-term campers around them are living in those rigs, and running a generator at midnight is disruptive to people's actual home life.
 
 Beyond quiet hours, a few practical rules:
 

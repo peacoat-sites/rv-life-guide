@@ -63,7 +63,7 @@ These companies are built specifically for full-time travelers, and they're wort
 
 A UPS Store mailbox gives you a real street address (not a PO Box number), which matters because many institutions won't accept a PO Box. Cost is typically $20-50 per month depending on location. The catch: they don't forward proactively. You have to arrange forwarding yourself, and you lose access to the box entirely if you're not in that city. A USPS PO Box has similar limitations and many institutions won't accept packages from UPS or FedEx.
 
-Neither works well as your primary address if you're genuinely mobile.
+Neither works well as your primary address if you're mobile.
 
 **Option 3: Family or Trusted Friends**
 
@@ -95,7 +95,7 @@ Most people get overwhelmed here. There are more places to update your address t
 
 Regular mail is straightforward. Packages are harder. Most RV parks accept packages for guests, but you need to call ahead and confirm. Many require you to give them a heads-up with the expected delivery date and the carrier tracking number. Some parks charge a small fee, usually $2-5 per package.
 
-For Amazon specifically, use Amazon Locker locations. They're free, available in most metro areas at Whole Foods, Kohl's, and other retailers, and you get three days to pick up. It takes about 60 seconds to select a Locker at checkout. This is genuinely one of the most underrated tools for full-time RV living.
+For Amazon specifically, use Amazon Locker locations. They're free, available in most metro areas at Whole Foods, Kohl's, and other retailers, and offer three days to pick up. It takes about 60 seconds to select a Locker at checkout. This is one of the most underrated tools for full-time RV living.
 
 Time-sensitive documents like jury summons, IRS notices, or certified letters require extra attention. This is one reason the scanning services like Traveling Mailbox are worth considering. A physical mail service might not flag an IRS notice as urgent, but if you can see your mail digitally within 24 hours, you catch it fast.
 
@@ -121,6 +121,6 @@ Also worth mentioning: when shopping for your rig, reliability matters as much a
 
 ---
 
-The mail problem is genuinely solvable in a weekend if you tackle it systematically. Pick a domicile state, pick a mail service that matches how you travel, and spend a few focused hours updating your accounts. After that initial sprint, most full-timers check their digital mail dashboard a couple times a week and request a physical forward maybe once a month. It becomes background noise. The RV life logistics that seemed overwhelming before you started almost always shrink down to size once you're actually living it.
+The mail problem is solvable in a weekend if you tackle it systematically. Pick a domicile state, pick a mail service that matches how you travel, and spend a few focused hours updating your accounts. After that initial sprint, most full-timers check their digital mail dashboard a couple times a week and request a physical forward maybe once a month. It becomes background noise. The RV life logistics that seemed overwhelming before you started almost always shrink down to size once you're actually living it.
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

@@ -10,7 +10,7 @@ slug: "leveling-rv-guide"
 affiliate_disclosure: false
 faqs:
  - q: "How do I know if my RV is level enough without a level tool?"
-   a: "Your refrigerator is actually a decent indicator. If the door swings open or closed on its own, you're off-level enough to matter. A glass of water on a flat counter surface is another rough check. But honestly, a bubble level costs $8 and removes all guesswork. It's one of the first things I'd put in any new RVer's kit."
+   a: "Your refrigerator is actually a decent indicator. If the door swings open or closed on its own, you're off-level enough to matter. A glass of water on a flat counter surface is another rough check. But honestly, a bubble level costs $8 and removes all guesswork. It's one of the first things worth putting in any new RVer's kit."
  - q: "Can I use my RV's stabilizer jacks to level the rig?"
    a: "No. Stabilizer jacks are designed to reduce rocking and sway once you're parked, not to raise or lower the RV for leveling. Using them to level puts stress on the frame that they're not designed to handle. For a trailer, you correct side-to-side with blocks under the tires. For a motorhome, the leveling jacks (usually larger and hydraulically operated) do that job."
  - q: "My RV has an automatic leveling system. Do I still need leveling blocks?"
@@ -60,7 +60,7 @@ Here's the distinction that trips up newcomers: you level side-to-side first, th
 
 Once you understand this order, everything moves faster. Say a good site takes under 10 minutes, while a sloped gravel site that fights you takes closer to 20 (example times, not a rule). Either way, it gets faster each time you repeat the same sequence: side-to-side, then front-to-back, then verify.
 
-A decent bubble level placed on a countertop works fine for checking your work. I prefer a two-axis level you can leave sitting on the counter and glance at from outside. The [Camco RV Level](https://www.amazon.com/s?k=camco+rv+two+way+level&tag=contentportfo-20) is basic and reliable at about $10. *(This site may earn a commission on qualifying purchases.)*
+A decent bubble level placed on a countertop works fine for checking your work. A two-axis level that can be left sitting on the counter and glanced at from outside is a convenient option. The [Camco RV Level](https://www.amazon.com/s?k=camco+rv+two+way+level&tag=contentportfo-20) is basic and reliable at about $10. *(This site may earn a commission on qualifying purchases.)*
 
 ---
 

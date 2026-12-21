@@ -14,7 +14,7 @@ faqs:
   - q: "Which is easier for solo travelers?"
     a: "Motorhomes win on solo convenience by a meaningful margin. Backing a trailer alone requires skill and either a backup camera system or a lot of trial and error. In a motorhome, you're just parking a big vehicle. That said, plenty of solo travelers tow trailers successfully. It's a skill, not an impossibility."
   - q: "What's a realistic total budget to start RV life, including the tow vehicle?"
-    a: "For a travel trailer setup, plan for $60,000 to $100,000 total if you need to buy both a truck and a trailer new. Used, you can get into a solid setup for $35,000 to $55,000 if you're patient and do your homework. For a motorhome that's genuinely livable and mechanically sound, budget at least $60,000 to $80,000 used for a Class C, more for a Class A. The rigs you see advertised for $15,000 usually need another $15,000 in repairs before they're road-worthy."
+    a: "For a travel trailer setup, plan for $60,000 to $100,000 total if you need to buy both a truck and a trailer new. Used, you can get into a solid setup for $35,000 to $55,000 if you're patient and do your homework. For a motorhome that's livable and mechanically sound, budget at least $60,000 to $80,000 used for a Class C, more for a Class A. The rigs you see advertised for $15,000 usually need another $15,000 in repairs before they're road-worthy."
   - q: "Do motorhomes or travel trailers handle bad weather better?"
     a: "Motorhomes generally have better insulation and more robust HVAC systems, especially in the four-season Class A and C models. But a well-built trailer with Arctic package insulation can handle cold temperatures surprisingly well. The bigger weather issue with trailers is wind: a parked trailer with slides out has a significant surface area that catches gusts differently than a motorhome sitting on its jacks. Strong gusts around 50 mph make for an uncomfortable night in a trailer, so check the forecast, pull in your slides and awning when high wind is predicted, and point the nose into the wind if the site allows."
   - q: "Is it cheaper to insure a motorhome or a travel trailer?"
@@ -66,7 +66,7 @@ Fuel is where motorhome owners get a rude wake-up call. A Class A gas coach migh
 
 ## Driving and Day-to-Day Livability
 
-Here's something nobody tells you at the dealership: driving a 40-foot motorhome is genuinely hard at first.
+Here's something nobody tells you at the dealership: driving a 40-foot motorhome is hard at first.
 
 You're piloting a vehicle that's 13 feet tall, possibly 8.5 feet wide, and has a turning radius that requires advance planning at every fuel stop, restaurant, and national park entrance. Low bridges, tight campground loops, propane filling stations with canopies. All of it becomes obstacles you have to think about constantly.
 

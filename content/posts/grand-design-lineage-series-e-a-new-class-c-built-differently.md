@@ -15,7 +15,7 @@ slug: "grand-design-lineage-series-e-a-new-class-c-built-differently"
 affiliate_disclosure: false
 ---
 
-Grand Design just did something it has never done in its 13-year history: it built a motorhome. The Lineage Series E, announced July 8, 2026, is the company's first gas Class C, and units are arriving at dealer lots this week. Most coverage is treating this as a feel-good product launch story. It isn't. It's a calculated bet on a motorized market that's genuinely struggling, dropped by a brand that built its reputation entirely on towables. Whether that bet pays off for buyers is a different question than whether it pays off for Grand Design.
+Grand Design just did something it has never done in its 13-year history: it built a motorhome. The Lineage Series E, announced July 8, 2026, is the company's first gas Class C, and units are arriving at dealer lots this week. Most coverage is treating this as a feel-good product launch story. It isn't. It's a calculated bet on a motorized market that's struggling, dropped by a brand that built its reputation entirely on towables. Whether that bet pays off for buyers is a different question than whether it pays off for Grand Design.
 
 The timing matters. May 2026 RV production hit 22,900 units shipped, the lowest monthly figure in over a decade per RVIA data, and buyer confidence in new motorhome build quality is at a low point that any dealer will confirm off the record. Into that environment, Grand Design is walking in with a single floorplan, no announced MSRP, and a list of specs that reads like they actually talked to people who live in these things. That's either gutsy or very well-researched. Probably both.
 
@@ -25,7 +25,7 @@ The timing matters. May 2026 RV production hit 22,900 units shipped, the lowest 
 
 ## The Chassis and Suspension: Where This Gets Interesting
 
-Ford E-450 with a 7.3L V8 is the expected choice. That's not a knock. The E-450 is proven, parts are everywhere, and any competent mechanic can work on it. For full-timers who aren't always near an RV dealership (most of us), that matters more than any proprietary drivetrain decision ever could. The 7.3L gets reasonable real-world fuel economy for its class, and Ford's service network is genuinely extensive.
+Ford E-450 with a 7.3L V8 is the expected choice. That's not a knock. The E-450 is proven, parts are everywhere, and any competent mechanic can work on it. For full-timers who aren't always near an RV dealership (most of them), that matters more than any proprietary drivetrain decision ever could. The 7.3L gets reasonable real-world fuel economy for its class, and Ford's service network is extensive.
 
 The FOX Factory suspension is the actual news here. As autoevolution noted, that's not something Class C buyers have seen as a standard feature before. FOX makes suspension components for off-road trucks and performance vehicles. Putting their hardware under a Class C isn't just a comfort upgrade. It's a statement about how Grand Design wants this rig to handle loaded at highway speed, which is exactly when most production Class C motorhomes feel like they're negotiating with physics. If the tuning is done right, this could meaningfully change the driving experience. We won't know until people have logged real miles, but the component choice alone is worth attention.
 
@@ -33,7 +33,7 @@ The FOX Factory suspension is the actual news here. As autoevolution noted, that
 
 Grand Design launched with a single floorplan, the 30DC. That's a bold call. It either means they've done deep research on what buyers actually want, or they're hedging while they learn the motorized manufacturing process. Either explanation is plausible for a brand new to this segment.
 
-What's in the 30DC is genuinely well-considered for people who actually live in these things:
+What's in the 30DC is well-considered for people who actually live in these things:
 
 | Feature | Spec |
 |---|---|
@@ -65,7 +65,7 @@ No MSRP has been announced. For a rig with a FOX suspension, Lithionics lithium,
 
 There's also no track record. Grand Design built excellent towables and earned a loyal following in that space. Motorhomes are manufactured differently, serviced differently, and used differently. The FOX suspension and Lithionics batteries suggest they hired people who understand motorized RVs, not just people who understand Grand Design towables. But that's an inference, not a guarantee. The first production year of any new-to-motorized brand will reveal things no spec sheet predicts. Buy in 2027 and you'll know a lot more.
 
-Grand Design entering the Class C market at the exact moment the segment is under pressure from low production numbers and skeptical buyers is a gamble that could pay off well for everyone involved, or could expose exactly the gaps a new motorhome manufacturer doesn't know it has. The specs are genuinely impressive. The FOX suspension alone makes this worth watching. But for full-timers betting their home on a rig, watching closely from a distance for six months costs nothing.
+Grand Design entering the Class C market at the exact moment the segment is under pressure from low production numbers and skeptical buyers is a gamble that could pay off well for everyone involved, or could expose exactly the gaps a new motorhome manufacturer doesn't know it has. The specs are impressive. The FOX suspension alone makes this worth watching. But for full-timers betting their home on a rig, watching closely from a distance for six months costs nothing.
 
 ## Sources
 - [Grand Design RV Unveils the All-New Lineage Series E (GlobeNewswire)](https://www.globenewswire.com/news-release/2026/07/08/3324216/0/en/grand-design-rv-unveils-the-all-new-lineage-series-e-redefining-innovation-in-motorized-rv-travel.html) (July 8, 2026)

@@ -14,7 +14,7 @@ faqs:
  - q: "Is diesel cheaper per mile than gas for RVs?"
    a: "Not always. Diesel engines in large motorhomes often deliver comparable mpg to gas engines in similar rigs, and diesel fuel typically costs 30-60 cents more per gallon than regular gas. The advantage of diesel is usually longevity and torque, not necessarily lower fuel costs. A diesel pusher might outlast a gas engine significantly, which changes the long-term math, but the per-mile fuel cost is often similar or slightly higher."
  - q: "Does driving slower actually make a significant difference?"
-   a: "Yes, genuinely. The aerodynamic drag on a large RV scales with the square of speed. Dropping from 70 to 60 mph on a flat road can improve fuel economy by 1 to 2 mpg on a big rig. Over 20,000 miles per year, 1.5 mpg improvement at $3.80/gallon gas might save you $800 to $1,000 annually. The trade-off is time on the road. That's a personal decision."
+   a: "Yes. The aerodynamic drag on a large RV scales with the square of speed. Dropping from 70 to 60 mph on a flat road can improve fuel economy by 1 to 2 mpg on a big rig. Over 20,000 miles per year, 1.5 mpg improvement at $3.80/gallon gas might save you $800 to $1,000 annually. The trade-off is time on the road. That's a personal decision."
  - q: "How do I account for fuel costs when planning a specific trip?"
    a: "Use a trip planning tool like GasBuddy's trip cost calculator or RV LIFE's route planner, which accounts for RV fuel economy. Enter your actual mpg (from your own tank-to-tank tracking, not the manufacturer's estimate), your tank size, and your destination. Then add 10-15% as a buffer for terrain, wind, and routing inefficiencies. Never plan a fuel budget on best-case numbers."
  - q: "What's the cheapest RV to operate per mile from a fuel standpoint?"
@@ -31,7 +31,7 @@ If you're trying to figure out what RV travel actually costs per mile to drive, 
 
 ## What Determines Your RV's Fuel Cost Per Mile
 
-The number varies wildly depending on your rig, and I mean *wildly*. A Class B campervan getting 22 mpg on regular gasoline is living in a completely different financial reality than a diesel pusher Class A pulling a toad car at 7 mpg.
+The number varies wildly depending on your rig, and that is not an exaggeration. A Class B campervan getting 22 mpg on regular gasoline is living in a completely different financial reality than a diesel pusher Class A pulling a toad car at 7 mpg.
 
 Here's how to think about it:
 
@@ -47,7 +47,7 @@ Running the dash AC in Texas summer costs you real mpg. Some estimates put it at
 
 ## Real-World MPG Ranges by RV Class
 
-Let me give you actual numbers rather than marketing material. Manufacturers list "highway mpg" figures that are optimistic under ideal conditions. Real-world owners report something different.
+Actual numbers are more useful than marketing material. Manufacturers list "highway mpg" figures that are optimistic under ideal conditions. Real-world owners report something different.
 
 | RV Type | Typical Real-World MPG | Fuel Type | Approx. Cost Per Mile at $3.80/gal |
 |---|---|---|---|

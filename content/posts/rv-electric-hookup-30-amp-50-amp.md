@@ -95,13 +95,13 @@ This is the routine to use every single time, without shortcuts. Experienced RVe
 
 ## Voltage, Amperage, and Why Campground Power is Often Terrible
 
-The power quality at many campgrounds is genuinely bad, and this doesn't get talked about enough. During summer peak hours, when half the park runs their ACs simultaneously, voltage can sag to 105 or even lower. This is called "low voltage" or a "brownout," and it's brutal on your equipment.
+The power quality at many campgrounds is bad, and this doesn't get talked about enough. During summer peak hours, when half the park runs their ACs simultaneously, voltage can sag to 105 or even lower. This is called "low voltage" or a "brownout," and it's brutal on your equipment.
 
 Here's what happens physically: when voltage drops, your appliances draw more amperage to try to maintain the same power output. Your AC compressor works harder. Your converter runs hotter. Everything runs less efficiently. Over time, this degrades equipment life, particularly compressors, which are expensive.
 
 A [50 amp surge protector with EMS](https://www.amazon.com/s?k=rv+surge+protector+50+amp+ems&tag=contentportfo-20) that includes voltage protection will disconnect your rig automatically when voltage falls outside a safe range. Worth every penny. *(This site may earn a commission on qualifying purchases.)*
 
-Most manufacturers rate appliances for 110-120V nominal operation, and consistent operation below 108V is generally considered risky for compressor-based equipment. I treat anything below 108V as "shut off the ACs and call the camp host."
+Most manufacturers rate appliances for 110-120V nominal operation, and consistent operation below 108V is generally considered risky for compressor-based equipment. A sensible rule is to treat anything below 108V as "shut off the ACs and call the camp host."
 
 ## Boondocking, Solar, and the 30/50 Amp Conversation
 

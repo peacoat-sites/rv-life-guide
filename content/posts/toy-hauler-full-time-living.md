@@ -84,7 +84,7 @@ Solar is almost always worth it. Four 200W panels on a toy hauler's flat roof is
 
 Water filtration in the garage matters if you're converting it to a workspace. The connection is dust. Garage doors open constantly, particulates get everywhere, and if your water connection runs through that space, it's worth adding a [whole-rig sediment filter](https://www.amazon.com/s?k=rv+whole+rig+sediment+filter&tag=contentportfo-20) before your first long stint in a dry-climate desert park.
 
-One thing that surprises first-time toy hauler full-timers: the rear garage often has its own 30-amp subpanel, a separate entry door, and sometimes its own water hookup point. That infrastructure is genuinely useful, or genuinely confusing if you don't know it's there. On a walkthrough of a used rig, open every cabinet and compartment and look for a second breaker box. Finding one is standard, not a sign something is wrong. Ask the seller or dealer what each breaker feeds and get the panel labeled before you plug in.
+One thing that surprises first-time toy hauler full-timers: the rear garage often has its own 30-amp subpanel, a separate entry door, and sometimes its own water hookup point. That infrastructure is useful, or confusing if you don't know it's there. On a walkthrough of a used rig, open every cabinet and compartment and look for a second breaker box. Finding one is standard, not a sign something is wrong. Ask the seller or dealer what each breaker feeds and get the panel labeled before you plug in.
 
 ## Campground Realities
 

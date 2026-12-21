@@ -55,7 +55,7 @@ The catch is real, though. You're looking at fuel economy of 7-10 mpg if you're 
 
 **Fifth Wheels**
 
-Here is the direct answer: fifth wheels are probably the best value for couples or small families who want residential space. You get the most square footage per dollar, the bedroom over the hitch pin gives you actual separation from the living area, and modern fifth wheels can be genuinely comfortable. The trade-off is that you need a capable truck to pull one, which means owning two vehicles and managing the fuel costs of a half-ton or three-quarter-ton diesel.
+Here is the direct answer: fifth wheels are probably the best value for couples or small families who want residential space. You get the most square footage per dollar, the bedroom over the hitch pin gives you actual separation from the living area, and modern fifth wheels can be comfortable. The trade-off is that you need a capable truck to pull one, which means owning two vehicles and managing the fuel costs of a half-ton or three-quarter-ton diesel.
 
 A used 2018-2020 Keystone Montana or [Grand Design Reflection](/best-fifth-wheels-full-time/) will run you $35,000 to $55,000 in decent condition. Grand Design in particular has a reputation for building quality that holds up better than average under full-time use, though no RV manufacturer is going to win awards for construction standards compared to a stick-built home.
 
@@ -73,7 +73,7 @@ For budget-conscious full-timers, a travel trailer under 30 feet towed by a mid-
 
 **Converted Vans and Skoolies**
 
-I'll mention these because they're real options for solo travelers willing to trade space for flexibility. A professionally built Sprinter van conversion runs $60,000 to $100,000. A DIY build can be done for $15,000-$25,000 if you have skills and time. You won't have a bathroom most full-timers would recognize, but you can park almost anywhere, your fuel costs are manageable, and stealth camping in cities becomes possible. This is a genuinely different lifestyle than traditional RVing, and it's not for everyone.
+These are worth mentioning because they're real options for solo travelers willing to trade space for flexibility. A professionally built Sprinter van conversion runs $60,000 to $100,000. A DIY build can be done for $15,000-$25,000 with the right skills and time. Most full-timers wouldn't recognize the bathroom setup, but a van can be parked almost anywhere, fuel costs are manageable, and stealth camping in cities becomes possible. This is a different lifestyle than traditional RVing, and it's not for everyone.
 
 ---
 
@@ -142,6 +142,6 @@ Never buy a used full-timer without doing these steps, in this order:
 
 ---
 
-There is no perfect RV to recommend, because the right answer genuinely depends on your life. Full-timers who stay happy on the road for years tend to share one habit: they choose based on how they actually live, not the fantasy version they see in an Instagram feed. Take your time, ask hard questions, hire an inspector, and budget for the unexpected. The sunsets really are that good. Just go in with your eyes open.
+There is no perfect RV to recommend, because the right answer depends on your life. Full-timers who stay happy on the road for years tend to share one habit: they choose based on how they actually live, not the fantasy version they see in an Instagram feed. Take your time, ask hard questions, hire an inspector, and budget for the unexpected. The sunsets really are that good. Just go in with your eyes open.
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

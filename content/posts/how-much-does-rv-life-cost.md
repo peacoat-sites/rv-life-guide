@@ -51,7 +51,7 @@ This is where the lifestyle can be cheap or shockingly expensive, and where the 
 
 A full hookup site at a private campground like KOA in a popular area runs $50 to $80 per night. Do that every night and you're at $1,500 to $2,400 a month just in site fees. That's more than rent in a lot of American cities.
 
-On the other end, serious boondockers who rely on Bureau of Land Management (BLM) land, National Forest dispersed camping, and Walmart/Cracker Barrel overnights can camp for free or near-free. A multi-week stretch with a $0 campground bill is realistic in Arizona and Utah if you have the power and water to support it. BLM land around Quartzsite, Moab, and Escalante is staggeringly beautiful and genuinely free for up to 14 days per location.
+On the other end, serious boondockers who rely on Bureau of Land Management (BLM) land, National Forest dispersed camping, and Walmart/Cracker Barrel overnights can camp for free or near-free. A multi-week stretch with a $0 campground bill is realistic in Arizona and Utah if you have the power and water to support it. BLM land around Quartzsite, Moab, and Escalante is staggeringly beautiful and free for up to 14 days per location.
 
 The realistic middle is a hybrid approach. Many full-timers combine free or cheap BLM/dispersed camping when they can, Harvest Hosts membership ($99/year) for overnights at wineries and farms, Thousand Trails or Passport America memberships for discounted private parks, and the occasional splurge on a full-hookup site when they need laundry, water refill, or a proper power connection.
 
@@ -93,7 +93,7 @@ That sounds like a lot until you realize it can reduce campground spending by $4
 
 A [battery monitor like the Victron BMV-712](https://www.amazon.com/s?k=Victron+BMV-712+battery+monitor) ($85 to $100) tells you exactly what's going into and coming out of your battery bank. Without one, you're guessing, and guessing wrong kills batteries early.
 
-For water, a quality inline filter like the [Camco TastePURE](https://www.amazon.com/s?k=Camco+TastePURE+water+filter) ($20) protects your tank from campground water that varies from perfectly fine to genuinely questionable. A [Renogy leveling kit](https://www.amazon.com/s?k=RV+leveling+blocks) or Lynx leveling blocks ($30 to $60) are small costs that protect your refrigerator operation and make daily life just better.
+For water, a quality inline filter like the [Camco TastePURE](https://www.amazon.com/s?k=Camco+TastePURE+water+filter) ($20) protects your tank from campground water that varies from perfectly fine to questionable. A [Renogy leveling kit](https://www.amazon.com/s?k=RV+leveling+blocks) or Lynx leveling blocks ($30 to $60) are small costs that protect your refrigerator operation and make daily life just better.
 
 ---
 

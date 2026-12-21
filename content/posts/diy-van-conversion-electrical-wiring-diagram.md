@@ -35,7 +35,7 @@ A proper electrical diagram isn't fancy. It doesn't need to be colored or photog
 
 Here's what most people get wrong: they sketch a diagram based on what they *wish* they had (unlimited power! all the devices!), not what they're really installing. Then they run out of money, swap out components halfway through, and the diagram becomes worthless.
 
-Before you touch a single wire, answer these questions in writing. I'm not exaggerating about "in writing." Open a notebook or a Google Doc right now.
+Before touching a single wire, answer these questions in writing. This is not an exaggeration about "in writing." Open a notebook or a Google Doc right now.
 
 What's your [power budget](/how-much-solar-for-rv/)? Not the theoretical maximum of your battery bank. The real budget: how many days do you want to run between charges, and what are you actually running (fridge, laptop, phone, heater, water pump)? Add it up in watt-hours per day. If you're vague here, everything else fails.
 

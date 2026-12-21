@@ -35,7 +35,7 @@ The biggest mistake is treating "working from the road" like it's a solved equat
 
 Say a full-timer leaves an HR job with a solid $4,200/month freelance writing contract. By month six, that client cuts the budget and income drops to $1,800. She can keep the rig only if she has two smaller clients she's been cultivating on the side. That's not luck. That's the model. Build the backup clients while the big one is still paying.
 
-Don't think "I need a remote job." Think "I need income streams that don't depend on a single point of failure." You want at least two, ideally three, sources with different payers and different risk profiles. Yes, that sounds like business school talk. But I mean it practically, and it matters.
+Don't think "I need a remote job." Think "I need income streams that don't depend on a single point of failure." You want at least two, ideally three, sources with different payers and different risk profiles. Yes, that sounds like business school talk. But the point is practical, and it matters.
 
 ---
 
@@ -50,11 +50,11 @@ Don't think "I need a remote job." Think "I need income streams that don't depen
 | Online course creation | Varies | High initial, Low ongoing | Digital product builders |
 | Monthly living expenses (paid-off rig) | $3,500 | N/A | Baseline full-timer budget |
 
-Most advice on this makes it sound like remote employment is the safe choice and freelancing is the risky one. I'd flip that.
+Most advice on this makes it sound like remote employment is the safe choice and freelancing is the risky one. The reverse is arguably closer to the truth.
 
 Remote employment, especially the W2 kind, comes with a landmine that nobody warns you about: state taxes. If your employer is based in Texas but you spend six weeks parked in Colorado, some states will argue you've created a tax nexus there. HR departments at larger companies often have explicit policies against employees working from certain states (or any state other than the one on their contract). Getting fired over this is a real risk, and not for bad work. An employer who discovers you're in Nevada when your contract says Oregon can treat it as a policy violation. Ask HR in writing which states you're allowed to work from before you commit to a route.
 
-The IRS and individual state tax authorities are genuinely complicated here. Talk to a CPA who specializes in nomadic or multi-state situations before you assume your employer is cool with full-timing. Keystone CPA or Greenback Tax Services handle location-independent earners specifically and are worth the $300-400 consultation fee.
+The IRS and individual state tax authorities are complicated here. Talk to a CPA who specializes in nomadic or multi-state situations before you assume your employer is cool with full-timing. Keystone CPA or Greenback Tax Services handle location-independent earners specifically and are worth the $300-400 consultation fee.
 
 Freelance and contract work puts you in control of where your clients think you are (usually nowhere in particular, since you're using a mail forwarding address anyway). You own the relationship. The volatility is real, but so is the flexibility.
 
@@ -63,7 +63,7 @@ Here are the income types that tend to work consistently for full-timers:
 - **Software development and QA testing.** The gold standard. A solid mid-level developer can clear $8,000-12,000/month on Toptal or direct contracts. No client cares where you're parked.
 - **Copywriting and content strategy.** Saturated but not dead. If you have a specialty (SaaS, healthcare, legal), you can still get $0.15-0.25/word consistently. Generalists struggle.
 - **Online course creation and digital products.** Front-loaded work, but passive once it's built. Teachable and Gumroad both work fine on campground wifi.
-- **Virtual bookkeeping.** Underrated. Steady monthly retainers, not much glamour, genuinely hard to automate. $40-75/hour is realistic once you have a small client base. Bookkeeper Launch is a training program aimed at this path; check current reviews and pricing before you enroll.
+- **Virtual bookkeeping.** Underrated. Steady monthly retainers, not much glamour, and hard to automate. $40-75/hour is realistic once you have a small client base. Bookkeeper Launch is a training program aimed at this path; check current reviews and pricing before you enroll.
 - **Customer success and account management.** Plenty of SaaS companies hire fully remote for these roles and don't care about state as long as you're available during business hours. FlexJobs and We Work Remotely post these regularly.
 
 If you don't have a marketable skill yet, learn one before you hit the road. People who plan to figure out remote work once traveling often struggle to stabilize income and may end up selling their rigs within eighteen months.
@@ -100,7 +100,7 @@ A sensible floor for comfortable full-timing with a modest safety net is $5,000/
 
 - [www.kaboompics.com](https://www.pexels.com/@karola-g)
 
-If I were advising someone starting from scratch today, here's the sequence I'd recommend.
+For someone starting from scratch today, here is the sequence to follow.
 
 Start 12-18 months before your planned departure date. Use that time to pick up freelance work on the side while you still have stable housing and reliable internet. Get two or three clients paying you consistently before you leave. Don't leave with one client. Don't leave with the promise of a client. Leave with 90 days of invoices sent and paid.
 
@@ -110,6 +110,6 @@ The first six months on the road, don't try to grow your income. Just protect wh
 
 ---
 
-Even well-built remote income has months where it dips, and that means making uncomfortable calls. That's the reality. But there can also be great months, when you earn real money from a quiet campsite while others sit in office park traffic. The life is genuinely good. You just can't stumble into the financial side of it. You have to build it with intention, a little ahead of when you need it.
+Even well-built remote income has months where it dips, and that means making uncomfortable calls. That's the reality. But there can also be great months, when you earn real money from a quiet campsite while others sit in office park traffic. The life is good. You just can't stumble into the financial side of it. You have to build it with intention, a little ahead of when you need it.
 
 *Photo: [www.kaboompics.com](https://www.pexels.com/@karola-g) via Pexels*

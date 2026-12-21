@@ -15,7 +15,7 @@ faqs:
  - q: "Can I leave my sewer hose connected the whole time I'm at a site?"
    a: "You can, but don't leave the valves open. Keep the hose connected for convenience, keep the valves closed until you're actively dumping. The one exception some people make is the gray tank on a long stay, but even then, leaving it open means the P-trap in the connection can dry out and you'll get sewer gas smell in the rig."
  - q: "My water pressure feels low even with city water hookup. What's happening?"
-   a: "A few possibilities: your pressure regulator may be set too conservatively (some cheap preset regulators drop to 40 PSI or lower), the campground pressure is genuinely low, or there's a partially closed valve somewhere in your system. Check that your onboard pump is off (it can interfere with city water pressure on some rigs), and if you have an adjustable regulator, try dialing it up slightly."
+   a: "A few possibilities: your pressure regulator may be set too conservatively (some cheap preset regulators drop to 40 PSI or lower), the campground pressure is low, or there's a partially closed valve somewhere in your system. Check that your onboard pump is off (it can interfere with city water pressure on some rigs), and if you have an adjustable regulator, try dialing it up slightly."
  - q: "How often should I dump my black tank?"
    a: "At minimum, when it reaches two-thirds to three-quarters full. If you're on full hookups and staying more than a week, that's typically every three to five days for two people. Always do a tank flush after dumping if your rig has a built-in flush system. If it doesn't, a tank rinser wand that goes in through the toilet works reasonably well. (This site may earn a commission on qualifying purchases.)"
  - q: "Is it okay to drink the water from the campground hookup?"
@@ -104,6 +104,6 @@ Full hookups are the most convenient, but they're also the most expensive and in
 
 ---
 
-The full-hookup routine becomes genuinely automatic after a few months. You stop thinking about the order and just do it. But getting to that point means building the habit correctly from the start, with the right gear and the right sequence. Get those pieces in place and you'll spend a lot less time troubleshooting and a lot more time actually enjoying wherever you've landed.
+The full-hookup routine becomes automatic after a few months. You stop thinking about the order and just do it. But getting to that point means building the habit correctly from the start, with the right gear and the right sequence. Get those pieces in place and you'll spend a lot less time troubleshooting and a lot more time actually enjoying wherever you've landed.
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

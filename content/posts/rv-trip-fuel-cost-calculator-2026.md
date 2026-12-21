@@ -151,7 +151,7 @@ Propane isn't a trip killer, but it's real money that deserves a line in your bu
 
 ## The Honest Forecast: 2026-2027
 
-As of June 2026, fuel prices are declining from their April-May peak. I expect:
+As of June 2026, fuel prices are declining from their April-May peak. Expectations include:
 
 - Summer 2026: $4-4.50/gal diesel, $3.50-3.80/gal gas (seasonal spike likely July-August)
 - Winter 2026-2027: $3.50-4.00/gal diesel, $3.00-3.50/gal gas (best time to travel cheaply)

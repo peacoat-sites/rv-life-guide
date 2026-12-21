@@ -10,7 +10,7 @@ slug: "rv-full-time-address-setup"
 affiliate_disclosure: false
 faqs:
  - q: "Can I use a family member's address as my legal domicile?"
-   a: "Technically yes, but only if you're genuinely maintaining ties to that state and intend it to be your true legal home. If you're using a relative's Ohio address while driving a South Dakota-registered RV with a South Dakota driver's license, you have conflicting domicile signals that can cause problems with the IRS and insurance companies. Simplicity wins here. Pick one state and be consistent across all records."
+   a: "Technically yes, but only if you're maintaining ties to that state and intend it to be your true legal home. If you're using a relative's Ohio address while driving a South Dakota-registered RV with a South Dakota driver's license, you have conflicting domicile signals that can cause problems with the IRS and insurance companies. Simplicity wins here. Pick one state and be consistent across all records."
  - q: "Do I have to pay income tax in every state I travel through?"
    a: "Generally no. Driving through or camping in a state briefly doesn't trigger income tax obligations there. You pay income tax (if any) in your domicile state. The exception is if you're physically working in a state for extended periods, particularly more than 30 consecutive days. Remote workers who simply receive a paycheck from an employer back home typically don't have this problem, but consult a tax professional if you spend months at a time in high-tax states."
  - q: "What happens if I'm already domiciled somewhere and want to change states?"
@@ -54,7 +54,7 @@ If you want more on the overall logistics of making this lifestyle work, our [fu
 
 Full-timers generally use one of three approaches: a family member's address, a commercial mail forwarding service, or a private mailbox service. Each has real trade-offs.
 
-**Using a family member's address** is free and feels simple. But it creates problems. If you're using your mom's house in Ohio as your legal address while you're actually domiciled in South Dakota for tax purposes, you're mixing signals across different official records. That inconsistency can cause issues with banking, insurance, and the IRS. Only use this option if you're genuinely maintaining ties to that state.
+**Using a family member's address** is free and feels simple. But it creates problems. If you're using your mom's house in Ohio as your legal address while you're actually domiciled in South Dakota for tax purposes, you're mixing signals across different official records. That inconsistency can cause issues with banking, insurance, and the IRS. Only use this option if you're maintaining ties to that state.
 
 **Commercial mail forwarding services** are built specifically for full-timers and travelers. The big names:
 

@@ -41,7 +41,7 @@ New RVs depreciate approximately 20-30% the moment you drive off the lot, and so
 
 The reason is partly structural. RVs are discretionary purchases. Nobody "needs" one the way they need a reliable car for work. So the resale market is highly sensitive to economic wobbles, fuel prices, and even interest rates, all of which have been making life interesting as of 2026. When buyers get squeamish, dealers drop offers fast.
 
-For example, a Class A purchased new in 2017 for $89,000 might fetch only around $54,000 at trade-in by 2021 in good condition.  That is $35,000 gone in four years, even with genuinely good upkeep. 
+For example, a Class A purchased new in 2017 for $89,000 might fetch only around $54,000 at trade-in by 2021 in good condition.  That is $35,000 gone in four years, even with good upkeep. 
 
 ## Depreciation by RV Type
 
@@ -57,7 +57,7 @@ Not all RVs fall off the cliff at the same rate. Here's a realistic picture base
 | Travel Trailer | $15,000-$65,000 | 15-22% | 62-68% | 52-60% |
 | Toy Hauler | $30,000-$90,000 | 18-25% | 58-65% | 48-55% |
 
-The Class B (camper van) category has done something interesting over the past several years: resale values have stayed stronger than almost any other RV type. Partly that's the van life cultural moment, partly it's that they're easier to use as daily drivers, and partly it's that quality builders like Airstream and Winnebago have limited production on the most popular models. A used Airstream Interstate from 2021 is still pulling close to 70% of original MSRP in many markets right now. That's genuinely unusual.
+The Class B (camper van) category has done something interesting over the past several years: resale values have stayed stronger than almost any other RV type. Partly that's the van life cultural moment, partly it's that they're easier to use as daily drivers, and partly it's that quality builders like Airstream and Winnebago have limited production on the most popular models. A used Airstream Interstate from 2021 is still pulling close to 70% of original MSRP in many markets right now. That's unusual.
 
 ## What Actually Accelerates Depreciation
 

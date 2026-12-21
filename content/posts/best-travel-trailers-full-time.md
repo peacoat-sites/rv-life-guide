@@ -44,7 +44,7 @@ Listing 20 options doesn't help. Here are the trailers that consistently come up
 
 **Grand Design Reflection 337RLS** sits near the top of most full-timer lists. The build quality is noticeably better than competitors in its price range, roughly $55,000 to $65,000 new. The rear living room layout gives you actual couch space facing a proper entertainment center, and the bedroom fits a king-size residential mattress. Storage underneath is generous. The insulation package handles three seasons well; four-season use requires their Cold Weather Package, which you should spec at purchase.
 
-**Keystone Montana 3855BR** is a [fifth wheel](/fifth-wheel-vs-travel-trailer/). Yes, I know you said travel trailer, but I'd feel dishonest not mentioning it. If you have a pickup capable of pulling a fifth wheel, the Montana's bunkhouse layout is the closest thing to a stick-built floor plan you'll find on wheels.
+**Keystone Montana 3855BR** is a [fifth wheel](/fifth-wheel-vs-travel-trailer/). A travel trailer may have been the original goal, but leaving it out would be an omission. For anyone with a pickup capable of pulling a fifth wheel, the Montana's bunkhouse layout is the closest thing to a stick-built floor plan available on wheels.
 
 For travel trailers specifically, the **Lance 2465** deserves attention. Lance builds with aluminum framing throughout, which eliminates the rot-prone wood frame issues that kill so many trailers used heavily over years. It's lighter than most in its class, which matters for fuel costs over time. Expect to pay $45,000 to $55,000.
 
@@ -74,7 +74,7 @@ A few things stand out: fresh water tank size matters enormously if you dry camp
 
 ## The Tow Vehicle Math Nobody Warns You About
 
-Picking a trailer without already owning the right tow vehicle is the mistake that costs people real money. Not slightly wrong money. I'm talking about buying a $48,000 trailer and then discovering you need a $65,000 truck to tow it safely, when you were expecting to use your 2018 F-150 with a 3.5L EcoBoost.
+Picking a trailer without already owning the right tow vehicle is the mistake that costs people real money. Not slightly wrong money. The scenario looks like buying a $48,000 trailer and then discovering a $65,000 truck is needed to tow it safely, when the plan was to use a 2018 F-150 with a 3.5L EcoBoost.
 
 Here's how to actually check compatibility:
 

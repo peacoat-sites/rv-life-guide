@@ -48,13 +48,13 @@ Here is what full-time RVers who avoid catastrophic breakdowns have learned.
 | Coachmen | Leprechaun, Viking | Poor | Entry-level | Built to price; thin walls, early component failure |
 | Fleetwood | Bounder, Discovery | Inconsistent | Varies | Some loyal fans; highly variable quality control by run |
 
-**Airstream** sits at the top of most experienced RVers' lists, and there are legitimate reasons for that. Their aluminum shell construction is genuinely different from the fiberglass-over-wood-frame approach that most manufacturers use. Wood rots. Aluminum doesn't. The bones of a well-maintained 1980s Airstream are still solid today, which says something real about the design philosophy. Their travel trailers, particularly the Classic and International lines, hold up under full-time use better than almost anything else in the towable category.
+**Airstream** sits at the top of most experienced RVers' lists, and there are legitimate reasons for that. Their aluminum shell construction is different from the fiberglass-over-wood-frame approach that most manufacturers use. Wood rots. Aluminum doesn't. The bones of a well-maintained 1980s Airstream are still solid today, which says something real about the design philosophy. Their travel trailers, particularly the Classic and International lines, hold up under full-time use better than almost anything else in the towable category.
 
 The tradeoff is cost: a new 28-foot Airstream International runs around $90,000 to $110,000, and even used models stay expensive. You'll also sacrifice some interior square footage compared to competitors at the same price point.
 
-**Winnebago** has quietly rebuilt its reputation over the past decade after some rough years in the early 2000s. Their Travato and Revel van conversions get high marks from the van-life community for thoughtful design and build quality. The Adventurer and Sunstar Class A lines have improved consistency. Winnebago also owns Grand Design, which brings me to the next name worth knowing.
+**Winnebago** has quietly rebuilt its reputation over the past decade after some rough years in the early 2000s. Their Travato and Revel van conversions get high marks from the van-life community for thoughtful design and build quality. The Adventurer and Sunstar Class A lines have improved consistency. Winnebago also owns Grand Design, which leads to the next name worth knowing.
 
-**Grand Design** is the most interesting reliability story in recent RV history. Founded in 2012 by former Jayco executives, they built a reputation almost entirely on customer service and build quality improvements. Their Solitude fifth wheel line and Reflection travel trailers consistently score high in owner satisfaction surveys. iRV2 forums and RV Talk community threads light up with Grand Design owners who are genuinely satisfied, which is rare enough to notice. They were acquired by Winnebago in 2016 but have remained largely operationally independent, and so far quality hasn't slipped the way it sometimes does post-acquisition.
+**Grand Design** is the most interesting reliability story in recent RV history. Founded in 2012 by former Jayco executives, they built a reputation almost entirely on customer service and build quality improvements. Their Solitude fifth wheel line and Reflection travel trailers consistently score high in owner satisfaction surveys. iRV2 forums and RV Talk community threads light up with Grand Design owners who are satisfied, which is rare enough to notice. They were acquired by Winnebago in 2016 but have remained largely operationally independent, and so far quality hasn't slipped the way it sometimes does post-acquisition.
 
 **Newmar** makes expensive coaches, and for the money ($150,000 and well above), they deliver a level of fit and finish and quality control that most RV companies don't attempt. Their Dutch Star and King Aire lines are built with more attention to detail than a typical Elkhart production run. If you're buying in that price range and you don't at least look at Newmar, you're leaving serious quality on the table.
 
@@ -64,17 +64,17 @@ The tradeoff is cost: a new 28-foot Airstream International runs around $90,000 
 
 Being honest here matters more than being diplomatic.
 
-**Keystone** (owned by Thor) has some genuinely good products but also produces a lot of the warranty horror stories you'll find on RV forums. The Keystone Cougar gets complaints about delamination and water intrusion. The Montana fifth wheel, which markets itself as a premium full-timer option, has a mixed record on slide seal durability and electrical gremlins. Some owners are perfectly happy. Many are not.
+**Keystone** (owned by Thor) has some good products but also produces a lot of the warranty horror stories you'll find on RV forums. The Keystone Cougar gets complaints about delamination and water intrusion. The Montana fifth wheel, which markets itself as a premium full-timer option, has a mixed record on slide seal durability and electrical gremlins. Some owners are perfectly happy. Many are not.
 
 **Coachmen** (Forest River) products at the entry-level price points, the Leprechaun and Viking lines in particular, are built to a price that shows. Thin walls, cheap cabinetry hardware, questionable plumbing connections. You can make them work, but you'll be replacing components within the first two years.
 
 **Fleetwood** once meant something in this industry. Today, as a Thor brand, the name carries less assurance than it did 20 years ago. Their Bounder and Discovery lines have die-hard fans, and some units are great. But quality control varies wildly by production run and model year. A 2021 Bounder from one quarter might be notably better built than one from the next quarter.
 
-I don't say any of this to doom-scroll. I say it because knowing which brands to scrutinize harder during a pre-purchase inspection, and which ones deserve more trust, is genuinely useful information.
+None of this is meant to doom-scroll. It is meant to show which brands deserve closer scrutiny during a pre-purchase inspection, and which ones deserve more trust, which is useful information.
 
 ## How to Evaluate Any RV's Reliability Before You Buy
 
-Here's a practical process I'd follow if I were buying tomorrow.
+Here's a practical process to follow when buying an RV.
 
 1. **Check the NHTSA complaints database.** Go to nhtsa.gov, search the manufacturer and model year. Patterns of complaints, especially on brake systems, chassis, or propane, are red flags worth heeding.
 

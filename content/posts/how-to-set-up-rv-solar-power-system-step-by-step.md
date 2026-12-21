@@ -13,7 +13,7 @@ faqs:
  - q: "How many solar panels do I need to run an RV air conditioner?"
    a: "Honestly, solar alone is rarely the right answer for AC. A 15,000 BTU rooftop AC pulls 1,200-1,800 watts continuously. Running it for four hours a day is 5,000-7,000Wh, which requires a massive battery bank and panel array. The Eco-Flow or Bluetti whole-home systems market toward this, but the cost approaches $10,000+. Most full-timers run a generator for extended AC use and use solar for everything else."
  - q: "Can I install RV solar myself without electrical experience?"
-   a: "Yes, but you need to do your homework on DC wiring safety specifically. The voltages involved won't kill you like AC household wiring, but the amperage in a 12V system can start fires immediately. Learn wire sizing, fuse sizing, and proper termination before you start. The AM Solar DIY guides and the r/vandwellers subreddit are genuinely good resources."
+   a: "Yes, but DC wiring safety requires specific homework. The voltages involved won't kill like AC household wiring, but the amperage in a 12V system can start fires immediately. Learning wire sizing, fuse sizing, and proper termination should come before starting. The AM Solar DIY guides and the r/vandwellers subreddit are good resources."
  - q: "What's the difference between a 12V and 24V solar system?"
    a: "A 24V system cuts the amperage on your wire runs in half for the same wattage, which lets you use smaller (cheaper) wire on long runs. It's worth considering for systems above 600 watts or with long cable runs from roof to batteries. The tradeoff is that your inverter, charge controller, and any DC appliances must match your bank voltage, which complicates parts sourcing slightly."
  - q: "Do I need a battery disconnect switch?"
@@ -63,7 +63,7 @@ Batteries first. Always batteries first.
 
 The battery bank determines the charge controller size, which partly determines the panel configuration, which determines the wire sizing and fuse ratings. Work backwards from that and you'll end up making compromises that cost you money or performance or both.
 
-**Batteries:** Lithium iron phosphate (LiFePO4) costs more upfront, but for full-time RVers it wins. You charge faster, discharge deeper, weigh less, and get 3,000-5,000 cycles instead of 400-500 for AGM. Over five years, it's almost always cheaper. If budget is genuinely tight, 6-volt AGM golf cart batteries wired in series-parallel are the next best thing: $120-$160 each at Costco or Sam's Club.
+**Batteries:** Lithium iron phosphate (LiFePO4) costs more upfront, but for full-time RVers it wins. It charges faster, discharges deeper, weighs less, and delivers 3,000-5,000 cycles instead of 400-500 for AGM. Over five years, it's almost always cheaper. If budget is tight, 6-volt AGM golf cart batteries wired in series-parallel are the next best thing: $120-$160 each at Costco or Sam's Club.
 
 **Charge controller:** MPPT beats PWM in nearly every RV setup. The efficiency gain in real conditions (partial shade, cold mornings, panels not at perfect angles) is 15-30%. Victron SmartSolar is a common choice. The 100/30 handles most van and small RV setups. The 100/50 or 150/35 covers larger Class A or fifth wheel builds. Budget $150-$280 depending on the model. Renogy's Wanderer and Rover series are solid alternatives if you're watching costs.
 

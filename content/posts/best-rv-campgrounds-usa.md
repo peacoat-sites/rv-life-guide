@@ -55,7 +55,7 @@ Ranking individual campgrounds without context misses the point. The park is onl
 
 **1. The Southwest Desert (Arizona, New Mexico, Southern Utah)**
 
-The Sonoran Desert around Quartzsite, Arizona is where full-time RV living gets its most honest expression. Every January, tens of thousands of rigs converge on Bureau of Land Management land where you can camp free for up to 14 days at a time, then move a few miles and reset. Longer-term permits run $180 for the season. The La Posa Long-Term Visitor Area south of Quartzsite is dusty, utilitarian, and genuinely freeing. Tucson's Rincon Country RV Resort offers a completely different experience: paved sites, 50-amp service, and a community that skews snowbird but welcomes full-timers with monthly rates that beat most major cities.
+The Sonoran Desert around Quartzsite, Arizona is where full-time RV living gets its most honest expression. Every January, tens of thousands of rigs converge on Bureau of Land Management land where you can camp free for up to 14 days at a time, then move a few miles and reset. Longer-term permits run $180 for the season. The La Posa Long-Term Visitor Area south of Quartzsite is dusty, utilitarian, and freeing. Tucson's Rincon Country RV Resort offers a completely different experience: paved sites, 50-amp service, and a community that skews snowbird but welcomes full-timers with monthly rates that beat most major cities.
 
 Summers are brutal above 110 degrees in the low desert. This is a fall-through-spring region.
 
@@ -65,7 +65,7 @@ Kerrville-Schreiner Park on the Guadalupe River is one of the better state parks
 
 **3. The Pacific Northwest (Oregon and Washington)**
 
-Oregon's coast is spectacular and genuinely livable May through September. Honeyman State Park near Florence is a strong pick, with reliable hookups and access to the Oregon Dunes. The trade-off: state park availability is tight and reservation windows open 6 months out. If you're not booking Honeyman in March for an August stay, you're not getting in. Private parks in the Willamette Valley offer more flexibility and strong agricultural scenery without the coastal crowds.
+Oregon's coast is spectacular and livable May through September. Honeyman State Park near Florence is a strong pick, with reliable hookups and access to the Oregon Dunes. The trade-off: state park availability is tight and reservation windows open 6 months out. Anyone not booking Honeyman in March for an August stay is unlikely to get in. Private parks in the Willamette Valley offer more flexibility and strong agricultural scenery without the coastal crowds.
 
 **4. The Southeast (Florida, Georgia, Carolinas)**
 

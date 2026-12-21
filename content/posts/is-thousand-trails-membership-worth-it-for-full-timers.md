@@ -51,7 +51,7 @@ Expect real-world savings to come in lower, maybe $1,500 to $2,000 in that examp
 
 This is where full-timers need to get honest with themselves. Park quality across the Thousand Trails system is wildly inconsistent.
 
-Some parks are genuinely excellent. The TT Orlando/Clermont property in Florida has been a reader favorite for years. TT Leavenworth in Washington is stunning. Idyllwild in California is often named among the better mountain parks in the system.
+Some parks are excellent. The TT Orlando/Clermont property in Florida has been a reader favorite for years. TT Leavenworth in Washington is stunning. Idyllwild in California is often named among the better mountain parks in the system.
 
 Facilities vary widely. Some Thousand Trails properties have electric hookups insufficient for high-draw appliances, Wi-Fi that fails at higher occupancy, and sites designed before modern slide-outs. A 40-foot fifth wheel with two slides may not fit comfortably at every location.
 
@@ -67,7 +67,7 @@ Resale Thousand Trails memberships show up constantly on Facebook Marketplace, e
 
 Even factoring in the transfer fee, buying resale at $200 instead of $699 saves you $500 right out of the gate. Over five years, that's $100 per year back in your pocket on top of whatever campsite savings you generate.
 
-What I'd scrutinize carefully on a resale membership: whether there's any outstanding balance owed on it, and whether it includes full nationwide access or only a limited zone. Ask for documentation. Get the membership number and verify it directly with Thousand Trails member services before you send any money.
+What deserves careful scrutiny on a resale membership: whether there's any outstanding balance owed on it, and whether it includes full nationwide access or only a limited zone. Ask for documentation. Get the membership number and verify it directly with Thousand Trails member services before sending any money.
 
 ## Stacking It With Other Memberships
 
@@ -89,7 +89,7 @@ If you buy a resale membership for around $200 to $300, pay the transfer fee, an
 
 #### Can you use Thousand Trails as your only camping membership as a full-timer?
 
-Technically yes, but I wouldn't recommend it. The 14-day-stay, 7-day-off rule means you'll always have gap weeks, and TT park coverage is uneven enough geographically that you'll hit stretches where there's nothing useful on your route. Most full-timers stack it with free options like boondocking or at least one other membership.
+Technically yes, but it is not recommended. The 14-day-stay, 7-day-off rule means there will always be gap weeks, and TT park coverage is uneven enough geographically that there will be stretches with nothing useful on the route. Most full-timers stack it with free options like boondocking or at least one other membership.
 
 #### Is Thousand Trails good for full-timers with larger rigs?
 
@@ -105,6 +105,6 @@ There are no formal blackout dates on TT-owned properties for Elite members, but
 
 ---
 
-Whether a Thousand Trails membership pencils out for you isn't really a question I can answer without knowing your travel map, your rig size, and your camping style. But if you've read this far and you're doing math on 50 or more nights a year at mid-range campgrounds with hookups, it's probably worth at least pricing out a resale membership and laying your planned route over their park map. The answer will become obvious pretty fast. And if the parks on that map look thin, save your money.
+Whether a Thousand Trails membership pencils out depends on the traveler's route, rig size, and camping style, and no answer is possible without knowing those details. But for anyone who has read this far and is doing math on 50 or more nights a year at mid-range campgrounds with hookups, it's probably worth at least pricing out a resale membership and laying the planned route over the park map. The answer will become obvious pretty fast. And if the parks on that map look thin, save the money.
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

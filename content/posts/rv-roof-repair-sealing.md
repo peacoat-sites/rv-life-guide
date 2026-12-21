@@ -16,16 +16,16 @@ faqs:
  - q: "My RV ceiling has a brown stain but the roof looks okay from outside. What's going on?"
    a: "The stain inside almost always means water has been entering and traveling before you see it. A roof that 'looks okay' on the surface can have sealant that's cracked just enough to let water wick in during heavy rain. Check every single penetration and seam around the area above that stain. Use a hose with a helper inside while you systematically wet each section to locate the entry point."
  - q: "Is EternaBond tape a permanent fix or a temporary patch?"
-   a: "EternaBond is genuinely durable when applied correctly to a clean, prepared surface. It's not a band-aid: a well-applied EternaBond patch can outlast several recoats of the roof around it. That said, proper surface prep is non-negotiable. Stick it on a dusty or damp surface and it'll fail."
+   a: "EternaBond is durable when applied correctly to a clean, prepared surface. It's not a band-aid: a well-applied EternaBond patch can outlast several recoats of the roof around it. That said, proper surface prep is non-negotiable. Stick it on a dusty or damp surface and it'll fail."
  - q: "What happens if I ignore a small RV roof leak?"
-   a: "The honest answer is that small leaks become large structural problems faster than most people expect. Water in an RV doesn't drain the way it might in a house. It saturates the wood framing, the lauan underlayment, the subflooring. Once rot sets in, you're not fixing a leak anymore, you're doing a partial deconstruction and rebuild. A $15 tube of sealant applied at the right moment can genuinely save you several thousand dollars. This isn't an exaggeration."
+   a: "The honest answer is that small leaks become large structural problems faster than most people expect. Water in an RV doesn't drain the way it might in a house. It saturates the wood framing, the lauan underlayment, the subflooring. Once rot sets in, you're not fixing a leak anymore, you're doing a partial deconstruction and rebuild. A $15 tube of sealant applied at the right moment can save you several thousand dollars. This isn't an exaggeration."
 author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-If you've noticed a soft spot near your slide-out, a brown water stain creeping across your ceiling, or a smell somewhere between wet cardboard and mildew, something's wrong. What you might not know yet is how far the damage has actually gone. Roof leaks in RVs are sneaky. By the time you see evidence inside, water's often been sitting in your walls or subflooring for weeks, sometimes months. A rig can look totally fine from outside while a pinhole-sized crack in the sealant lets water spread rot through the panels and framing behind the ceiling. That's the bad news. The good news is that sealing an RV roof is genuinely a DIY job, and catching it early makes an enormous difference.
+If you've noticed a soft spot near your slide-out, a brown water stain creeping across your ceiling, or a smell somewhere between wet cardboard and mildew, something's wrong. What you might not know yet is how far the damage has actually gone. Roof leaks in RVs are sneaky. By the time you see evidence inside, water's often been sitting in your walls or subflooring for weeks, sometimes months. A rig can look totally fine from outside while a pinhole-sized crack in the sealant lets water spread rot through the panels and framing behind the ceiling. That's the bad news. The good news is that sealing an RV roof is a DIY job, and catching it early makes an enormous difference.
 
 ## Understanding What Kind of Roof You Have
 
@@ -129,7 +129,7 @@ A basic resealing job you do yourself might run $50-150 in materials. A full rub
 
 Here's a simple way to decide: if the damage is isolated to failed sealant with no structural rot underneath, DIY is a reasonable call. If you're finding soft spots in the roof decking, water damage in walls, or any sign of delamination on the exterior sidewalls, get a professional involved before you seal over the top of a bigger problem. Sealing over wet rot accelerates the damage. The moisture gets trapped and has nowhere to go.
 
-A moisture meter is genuinely useful here. You can get a basic one for under $20 and probe the ceiling and wall panels near any stain to see if moisture is still present. If readings are high, you haven't found the source yet.
+A moisture meter is useful here. You can get a basic one for under $20 and probe the ceiling and wall panels near any stain to see if moisture is still present. If readings are high, the source has not been found yet.
 
 ---
 

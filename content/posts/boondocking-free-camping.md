@@ -33,7 +33,7 @@ This guide covers the actual mechanics of making it work.
 
 ## Where to Find Free Camping Land
 
-The U.S. has roughly 245 million acres of BLM land. Most of it allows dispersed camping. Add National Forests (193 million acres) and you're staring at an genuinely enormous amount of free territory. The problem is knowing which spots allow it and where exactly to park.
+The U.S. has roughly 245 million acres of BLM land. Most of it allows dispersed camping. Add National Forests (193 million acres) and the result is an enormous amount of free territory. The problem is knowing which spots allow it and where exactly to park.
 
 **BLM Land** is where boondocking happens. Quartzsite, Arizona. The Alabama Hills near Lone Pine, California. Grand Staircase-Escalante in Utah. These areas pull thousands of boondockers annually. The BLM's website has an interactive map. The free [Motor Vehicle Use Maps (MVUM)](https://www.fs.usda.gov/maps) app shows where you can legally drive and camp on Forest Service roads.
 

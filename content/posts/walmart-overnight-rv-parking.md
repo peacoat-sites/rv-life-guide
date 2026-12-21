@@ -47,13 +47,13 @@ Urban stores and stores in states with aggressive anti-camping ordinances are yo
 
 Rural and suburban stores in the South and Midwest tend to be more welcoming. Texas, Tennessee, Arkansas, Missouri, and Kansas are common overnight destinations. Lots in these areas are often large and flat, and staff may appreciate the customer traffic overnighters bring.
 
-These figures are ballpark estimates from community-sourced data, not a formal survey. I don't have a clean dataset on this, so treat them as directional.
+These figures are ballpark estimates from community-sourced data, not a formal survey. No clean dataset is available on this, so they should be treated as directional.
 
 {{< ib "decide" />}}
 
 ## The Unwritten Rules That Keep This Going
 
-The reason Walmart parking still exists as an option in hundreds of locations is because enough RVers have been respectful enough that stores keep allowing it. That's genuinely fragile. A few bad actors in a lot are enough for a manager to decide it's not worth it.
+The reason Walmart parking still exists as an option in hundreds of locations is because enough RVers have been respectful enough that stores keep allowing it. That's fragile. A few bad actors in a lot are enough for a manager to decide it's not worth it.
 
 The short version of what ruins it for everyone else:
 
@@ -79,7 +79,7 @@ Here's a comparison of what Walmart overnight offers versus a few common alterna
 | Harvest Hosts winery/farm | $99/yr membership | None | Low | Host on property |
 | Budget campground (full hookup) | $35-$65/night | Water, Electric, Sewer | Low-Moderate | Varies |
 
-[Cracker Barrel](/cracker-barrel-rv-parking/) is often genuinely better if there's one on your route. Quieter, more consistent policy, and the lots are designed with trucks in mind. I'd pick it over Walmart every time it's available.
+[Cracker Barrel](/cracker-barrel-rv-parking/) is often better if there's one on your route. Quieter, more consistent policy, and the lots are designed with trucks in mind. It's the stronger choice over Walmart whenever it's available.
 
 ## Sources
 

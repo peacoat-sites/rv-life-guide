@@ -24,15 +24,15 @@ Pebble announced on July 28, 2026 that it has crossed 100 deliveries and 250,000
 
 ## The Usage Rate Is the Real Story
 
-Four times the industry average isn't a rounding error. The conventional RV sits unused because ownership is friction-heavy: propane tanks to fill, systems to winterize, generators to maintain, and enough failure modes that a spontaneous weekend trip turns into a checklist project. If the Flow's all-electric, app-driven approach is genuinely cutting that friction, then the usage rate is the first honest evidence that the concept works in practice, not just in demos.
+Four times the industry average isn't a rounding error. The conventional RV sits unused because ownership is friction-heavy: propane tanks to fill, systems to winterize, generators to maintain, and enough failure modes that a spontaneous weekend trip turns into a checklist project. If the Flow's all-electric, app-driven approach is cutting that friction, then the usage rate is the first honest evidence that the concept works in practice, not just in demos.
 
 More than half of Flow owners are first-time RV buyers, according to Futurride's reporting on the July milestone. That's the more interesting number. It suggests Pebble isn't converting seasoned RVers who got tired of propane. It's pulling in people who looked at traditional RVing and said no thanks, then saw the Flow and reconsidered. That's a different product doing a different job.
 
 ## What 45 kWh Actually Means Off-Grid
 
-The Flow's LFP battery pack holds 45 kWh. Pebble says that supports up to seven days of off-grid living. I'm skeptical of manufacturer duration claims in general, but the chemistry choice here is telling: lithium iron phosphate runs cooler, degrades more slowly, and handles deep cycles better than the NMC cells in most EV packs. For a camping application where the battery might sit at partial charge for weeks, that matters more than peak energy density.
+The Flow's LFP battery pack holds 45 kWh. Pebble says that supports up to seven days of off-grid living. Manufacturer duration claims in general warrant skepticism, but the chemistry choice here is telling: lithium iron phosphate runs cooler, degrades more slowly, and handles deep cycles better than the NMC cells in most EV packs. For a camping application where the battery might sit at partial charge for weeks, that matters more than peak energy density.
 
-The 12 kW export capability is the spec that tends to catch people off guard. For reference, a Tesla Powerwall 3 delivers about 11.5 kW continuous. The Flow can run your campsite like a serious power station, and in a grid-down situation, a parked Flow is genuinely useful infrastructure. That's a different value proposition than "no propane smell."
+The 12 kW export capability is the spec that tends to catch people off guard. For reference, a Tesla Powerwall 3 delivers about 11.5 kW continuous. The Flow can run your campsite like a serious power station, and in a grid-down situation, a parked Flow is useful infrastructure. That's a different value proposition than "no propane smell."
 
 The tow vehicle math still needs honest attention, though. The Flow requires a capable truck or SUV, and your tow vehicle's range drops significantly pulling a trailer at highway speeds. The all-electric trailer doesn't solve the fueling equation for the truck. That's not a dealbreaker, but it's the gap between "propane-free camping" and "truly electric camping."
 

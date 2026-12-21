@@ -27,7 +27,7 @@ faqs:
 
 The GPS market is flooded with options, but only a handful are actually built for the specific demands of RV travel. The right answer depends on your rig size and how you travel, but for most full-timers and serious RV travelers, a dedicated RV GPS unit (Garmin's RV-specific lineup being the most widely recommended) beats a phone app or a standard car GPS by a significant margin. If you're in a Class A pushing 40 feet and 26,000 pounds, that distinction isn't academic.
 
-The core problem with generic GPS units is that they don't know you're driving a truck with a 13.5-foot trailer through a tunnel rated for 11 feet. Phone apps are genuinely useful for a lot of things, but most still lack the routing profiles that account for your rig's height, weight, length, and propane restrictions. That gap has caused real damage to real Rigs. Bridges, low overhangs, steep grades, and weight-restricted roads are the hazards that make RV-specific routing worth paying for.
+The core problem with generic GPS units is that they don't know you're driving a truck with a 13.5-foot trailer through a tunnel rated for 11 feet. Phone apps are useful for a lot of things, but most still lack the routing profiles that account for your rig's height, weight, length, and propane restrictions. That gap has caused real damage to real Rigs. Bridges, low overhangs, steep grades, and weight-restricted roads are the hazards that make RV-specific routing worth paying for.
 
 One more thing before getting into specifics: no GPS is a substitute for pre-trip route research. Use your GPS as a decision-support tool, not an autopilot. Cross-check unusual routes on Google Maps satellite view or state DOT sites, especially in mountainous terrain.
 
@@ -57,7 +57,7 @@ Here's an honest comparison of the GPS options most RV travelers actually use, w
 
 Prices shift, so verify current pricing on the manufacturer's site or a retailer before buying.
 
-The Garmin RV 895 is where most people land. The 8-inch screen is readable while driving, the routing profile is the most configurable in its class, and Garmin's map update frequency is better than most competitors. The RV 1095 makes sense if you have a large dash, genuinely want the bigger display, and don't mind the price. For anyone running a smaller rig, a Class B van, or a pop-up, the cost of the 1095 is hard to justify.
+The Garmin RV 895 is where most people land. The 8-inch screen is readable while driving, the routing profile is the most configurable in its class, and Garmin's map update frequency is better than most competitors. The RV 1095 makes sense for those with a large dash who want the bigger display and don't mind the price. For anyone running a smaller rig, a Class B van, or a pop-up, the cost of the 1095 is hard to justify.
 
 Rand McNally deserves mention because they've been in the trucking and RV GPS space for years and their RVND units work well for many people. The knock on them is that map database updates have historically lagged behind Garmin, and customer support experiences reported by owners are more mixed. If you can find a Rand McNally unit on sale, it's a reasonable choice. At full price, Garmin wins on updates and reliability.
 
@@ -96,7 +96,7 @@ If you want to get a handle on what a full season of campground costs actually a
 
 ## What About Traffic and Real-Time Updates?
 
-Garmin's higher-end RV units support Bluetooth connection to your phone for live traffic data through the Garmin Drive app. This is genuinely useful, particularly around urban areas and during peak travel weekends. The catch: it requires a data connection. If you're in a dead zone, the live traffic feed drops and you're back to static routing.
+Garmin's higher-end RV units support Bluetooth connection to your phone for live traffic data through the Garmin Drive app. This is useful, particularly around urban areas and during peak travel weekends. The catch: it requires a data connection. If you're in a dead zone, the live traffic feed drops and you're back to static routing.
 
 For full-timers running in areas with solid cell coverage, enabling live traffic is a no-brainer. For anyone frequently traveling in rural areas with spotty signal, don't count on it. Download offline maps before you leave and treat live traffic as a bonus feature, not a foundation.
 

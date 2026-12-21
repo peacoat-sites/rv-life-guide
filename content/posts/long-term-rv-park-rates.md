@@ -53,7 +53,7 @@ Location changes everything. A long-term site in Tucson might run $500 a month. 
 
 Most people walk up to the office, get quoted a rate, and either say yes or drive away. Almost nobody negotiates. That's a mistake.
 
-Park managers, especially at privately-owned parks, have real flexibility on pricing. Their worst case is an empty site generating zero revenue. You're worth more to them than nothing, and they know it. Here's how I approach it:
+Park managers, especially at privately-owned parks, have real flexibility on pricing. Their worst case is an empty site generating zero revenue. You're worth more to them than nothing, and they know it. Here's how to approach it:
 
 **Ask explicitly for the long-term rate.** Don't assume they'll volunteer it. The quoted nightly or weekly rate is what you get if you don't ask. Say "what's your best monthly rate if I stay at least 90 days" instead of "how much per night." It opens a different conversation.
 

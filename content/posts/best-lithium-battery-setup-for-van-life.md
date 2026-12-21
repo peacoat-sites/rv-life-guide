@@ -20,7 +20,7 @@ faqs:
   - q: "Can I charge lithium batteries from my van's alternator?"
     a: "Yes, but you need a DC-DC charger (also called a B2B charger) between the alternator and your lithium bank. Running lithium directly off the alternator without one can damage the alternator over time because lithium's low internal resistance allows it to pull too much current. A 30-40A unit like the Renogy or Victron Orion models handles this correctly."
   - q: "Is 200Ah enough for full-time van life?"
-    a: "For a solo traveler with modest power use (fridge, laptop, lighting, phone), 200Ah is workable but tight. Couples or anyone with higher loads, CPAP, multiple laptops, regular inverter use, will be happier at 300Ah. I'd rather build to 300Ah upfront than regret it at 200Ah."
+    a: "For a solo traveler with modest power use (fridge, laptop, lighting, phone), 200Ah is workable but tight. Couples or anyone with higher loads, CPAP, multiple laptops, regular inverter use, will be happier at 300Ah. Building to 300Ah upfront is usually preferable to regretting it at 200Ah."
   - q: "Do I need a pure sine wave inverter or will a modified sine wave work?"
     a: "For anything with a motor (blenders, fans, some CPAP machines), sensitive electronics, or any device with a transformer, get a pure sine wave inverter. Modified sine wave inverters are cheaper but will damage some devices over time and run motors less efficiently. The price difference is small enough that pure sine is almost always worth it."
   - q: "What's the best budget lithium battery for a first van build?"
@@ -39,7 +39,7 @@ This article walks through what a real, functional lithium setup looks like, wha
 
 Not all lithium is the same, and this matters more than most YouTube videos let on. Lithium Iron Phosphate (LiFePO4) is the chemistry you want for van life. Not NMC (lithium nickel manganese cobalt), not the lithium-ion cells in your phone. LiFePO4 runs cooler, handles deeper discharge cycles, is far more stable chemically (lower fire risk in a hot van), and lasts longer. We're talking 2,000 to 4,000 cycles at 80% depth of discharge versus maybe 300-500 for AGM at the same depth.
 
-Renogy, Battle Born, Battleborn, Ampere Time (formerly LiTime), and SOK are the names you'll actually encounter. Battle Born 100Ah batteries run about $949 each as of mid-2026. Ampere Time's 100Ah units come in around $229-$269 depending on where you buy, which is a dramatic price difference. The BMS isn't quite as sophisticated, and their cold-weather performance is slightly worse below 25°F, but for someone building their first real system on a budget, they're genuinely solid.
+Renogy, Battle Born, Battleborn, Ampere Time (formerly LiTime), and SOK are the names you'll actually encounter. Battle Born 100Ah batteries run about $949 each as of mid-2026. Ampere Time's 100Ah units come in around $229-$269 depending on where you buy, which is a dramatic price difference. The BMS isn't quite as sophisticated, and their cold-weather performance is slightly worse below 25°F, but for someone building their first real system on a budget, they're solid.
 
 SOK deserves a mention too. They publish their BMS specs openly, which is unusual, and that transparency matters when you're depending on a battery bank for everything from your CPAP to your refrigerator.
 
@@ -59,7 +59,7 @@ Here's the part that doesn't get explained well in most "van build" content. The
 
 **A solar charge controller.** Get an MPPT, not PWM. Victron SmartSolar is the industry standard and worth the ~$180 for the 100/30 model. The Bluetooth monitoring lets you spot problems early, such as a charge current that suddenly drops, which can point to a loose connection before it becomes a fire risk.
 
-**A DC-DC charger (also called a battery-to-battery charger or B2B charger)** to charge your lithium bank from your van's alternator while driving. This is genuinely important and a lot of builds skip it. You cannot just run a wire from your starter battery to your lithium bank, lithium's charge profile will hammer your alternator. The Renogy 40A DC-DC charger (~$149) or the Victron Orion-Tr Smart (~$189 for the 12/12-30) are both solid. Driving two hours charges roughly 60-80Ah with a quality 40A unit.
+**A DC-DC charger (also called a battery-to-battery charger or B2B charger)** to charge your lithium bank from your van's alternator while driving. This is important and a lot of builds skip it. You cannot just run a wire from your starter battery to your lithium bank, lithium's charge profile will hammer your alternator. The Renogy 40A DC-DC charger (~$149) or the Victron Orion-Tr Smart (~$189 for the 12/12-30) are both solid. Driving two hours charges roughly 60-80Ah with a quality 40A unit.
 
 **An inverter** if you need 120V AC output. A 2,000W pure sine wave unit handles most appliances. Renogy makes a decent one around $199. Victron's Multiplus is the premium option and costs accordingly ($600-800), but it also doubles as a shore power charger when you're at a campground with hookups.
 

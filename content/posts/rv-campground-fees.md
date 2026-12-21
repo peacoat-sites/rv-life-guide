@@ -49,7 +49,7 @@ Public land and county parks operate differently. Fees usually run $15 to $30 a 
 | Destination resorts & premium | $90-$200+ | $1,500-$2,000+ | Vacation stays, full amenities |
 | National parks (Yellowstone, Zion) | $20-$35 | N/A | Popular destinations, advance booking required |
 
-Let me give you actual numbers because vague ranges are useless.
+Actual numbers are more useful than vague ranges, so here are the specifics.
 
 **Free camping (dispersed/BLM):** $0. You can stay up to 14 days on most Bureau of Land Management land. No hookups, no trash service, no toilets in many areas. You need to be self-sufficient. This is where a quality [portable solar setup](https://www.amazon.com/s?k=rv+solar+panel+kit&tag=contentportfo-20) and a serious battery bank earn their keep.
 
@@ -82,7 +82,7 @@ Use this process when evaluating a new park for a monthly stay:
 
 ## Campground Membership Programs: Worth It or Not?
 
-This comes up constantly in full-timer Facebook groups and the answer is genuinely: it depends on how you travel.
+This comes up constantly in full-timer Facebook groups and the answer is: it depends on how you travel.
 
 **Thousand Trails:** You pay a membership fee (typically $500 to $700 a year for the base zone pass) and get unlimited stays at their network of parks. If you stay in their parks often and for longer periods, the math works. If you're moving fast and prefer dispersed camping, you'll never recoup the cost.
 

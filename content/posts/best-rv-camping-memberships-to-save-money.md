@@ -14,7 +14,7 @@ faqs:
  - q: "Can I use multiple RV memberships at the same time?"
    a: "Yes, and you should. Most experienced full-timers stack two or three memberships because they cover different park networks. Passport America and Thousand Trails don't significantly overlap, so using both makes sense if your camping volume supports it. There's no conflict between any of the major programs."
  - q: "Does Passport America work at KOA campgrounds?"
-   a: "No. KOA runs its own loyalty program (KOA Rewards, $30/year), which gives 10% off at their locations. Passport America and KOA are entirely separate networks. If you stay at KOA frequently, their program is worth having, though I'll be honest, the price-per-night at KOA even after a 10% discount is rarely the best value on the market."
+   a: "No. KOA runs its own loyalty program (KOA Rewards, $30/year), which gives 10% off at their locations. Passport America and KOA are entirely separate networks. If you stay at KOA frequently, their program is worth having, though the price-per-night at KOA even after a 10% discount is rarely the best value on the market."
  - q: "What's the best membership for occasional RVers who only camp 20-30 nights per year?"
    a: "At that volume, Passport America is probably the only one that makes mathematical sense. Harvest Hosts could also work well if you're self-contained and enjoy unique stops. Skip Thousand Trails entirely unless you can identify specific parks you'll use repeatedly."
  - q: "Are any of these memberships transferable if I sell my RV?"
@@ -66,7 +66,7 @@ Harvest Hosts ($99/year, though promos run around $79 fairly often) connects sel
 
 The catch: you need self-containment. No hookups, no dump stations on-site. If you're running a 40-foot diesel pusher with three air conditioners, skip it. For Class B rigs, small Class C, or van conversions, it's one of the best $99 spends you'll make.
 
-Boondockers Welcome ($50/year) works differently: you're parking in driveways or private land from other RVers who've opened their spots. Stays are genuinely free. The community is generous, though any host-based system can produce an occasional awkward stay, so read host reviews and confirm expectations before you arrive. It's now merged with Harvest Hosts. You can buy both together for around $119, which is a no-brainer.
+Boondockers Welcome ($50/year) works differently: you're parking in driveways or private land from other RVers who've opened their spots. Stays are free. The community is generous, though any host-based system can produce an occasional awkward stay, so read host reviews and confirm expectations before you arrive. It's now merged with Harvest Hosts. You can buy both together for around $119, which is a no-brainer.
 
 ## Escapees and Good Sam: The Practical Reality
 
@@ -76,7 +76,7 @@ Escapees RV Club ($49/year) is better. The discount network overlaps some Good S
 
 ## Boondocking and the Apps That Cost Nothing (Almost)
 
-I'd be doing you a disservice if I only talked about paid memberships without mentioning free or nearly-free options that sometimes beat every paid program.
+Paid memberships are only part of the picture, since free or nearly-free options sometimes beat every paid program.
 
 BLM and National Forest land in the western U.S. is free camping, no membership required. The Dyrt Pro ($35.99/year) and iOverlander (free) are apps that map dispersed camping with user reviews and GPS coordinates. The Pro version adds offline maps, which matter when you're in the desert with no signal.
 

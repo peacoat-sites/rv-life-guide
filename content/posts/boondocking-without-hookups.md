@@ -14,7 +14,7 @@ faqs:
  - q: "How long can I realistically boondock before needing to resupply?"
    a: "With a well-built system: 7 to 14 days comfortably for two people. Water is usually the limiting factor before power. If you have a 50-gallon tank, carry two backup 5-gallon jugs, and practice conservative use, 10 days is very doable. Power with 400+ watts of solar and 200Ah lithium is essentially unlimited in sunny conditions. Black and gray tanks at 7 to 10 days become a concern. Plan dump station stops into your route rather than treating them as emergencies."
  - q: "What do I do when someone else shows up to 'my' spot?"
-   a: "Remember it's public land. Other people have exactly as much right to be there as you do. A friendly wave goes a long way. If someone sets up uncomfortably close when there's clearly room elsewhere, a polite conversation usually resolves it. Real conflicts are uncommon, because the community self-selects for people who want space and quiet. If a spot genuinely fills up, move on. There are more spots."
+   a: "Remember it's public land. Other people have exactly as much right to be there as you do. A friendly wave goes a long way. If someone sets up uncomfortably close when there's clearly room elsewhere, a polite conversation usually resolves it. Real conflicts are uncommon, because the community self-selects for people who want space and quiet. If a spot fills up, move on. There are more spots."
  - q: "Can I boondock in a van or smaller rig, or do I need a full RV?"
    a: "Van life often makes boondocking easier, not harder. You fit on roads that 40-foot fifth wheels can't touch. You're less conspicuous. Your power and water demands are smaller. The challenges are similar: battery capacity, water storage, waste management. Many full-time van lifers run a 100Ah lithium battery, 200 watts of solar, a 15-gallon fresh tank, and a composting toilet and live off-grid comfortably. The proportions scale down, but the principles are identical."
 author: "RV Life Guide Editorial Team"
@@ -83,7 +83,7 @@ Dump stations are everywhere if you know where to look. Sanidumps.com is a bette
 
 This is where people make the most avoidable mistakes.
 
-Public land boondocking in the US is genuinely abundant. The Bureau of Land Management oversees around 245 million acres, most of it open to dispersed camping. The US Forest Service adds another 193 million acres with similar rules. In both cases, the general rule is: no permit needed for stays under 14 days, and you must move at least 25 miles after that 14-day limit. Some specific zones have tighter rules. Always verify with the local field office before a long stay.
+Public land boondocking in the US is abundant. The Bureau of Land Management oversees around 245 million acres, most of it open to dispersed camping. The US Forest Service adds another 193 million acres with similar rules. In both cases, the general rule is: no permit needed for stays under 14 days, and campers must move at least 25 miles after that 14-day limit. Some specific zones have tighter rules. Always verify with the local field office before a long stay.
 
 **How to find spots:**
 

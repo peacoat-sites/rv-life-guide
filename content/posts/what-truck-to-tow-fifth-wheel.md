@@ -59,7 +59,7 @@ The F-350 with the diesel engine is arguably the gold standard for fifth wheel t
 
 ### Ram 3500 HD (6.7L Cummins Diesel)
 
-Ram's Cummins diesel is legendary for a reason. The Ram 3500 dually in its highest configuration exceeds 37,000 lbs of 5th wheel towing capacity, which is genuinely absurd in the best possible way. If you're running a heavy luxury fifth wheel like a Keystone Montana High Country or a DRV Mobile Suites, this is the truck that makes it feel boring on the highway.
+Ram's Cummins diesel is legendary for a reason. The Ram 3500 dually in its highest configuration exceeds 37,000 lbs of 5th wheel towing capacity, which is absurd in the best possible way. If you're running a heavy luxury fifth wheel like a Keystone Montana High Country or a DRV Mobile Suites, this is the truck that makes it feel boring on the highway.
 
 ### Chevy Silverado 3500HD / GMC Sierra 3500HD (6.6L Duramax)
 

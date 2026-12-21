@@ -87,7 +87,7 @@ South Dakota's process is the most streamlined of the big three. Here's how it a
 
 6. **Close ties with your previous state.** Surrender your old driver's license when you get your South Dakota one. Change your address with banks, the IRS, Social Security, and any other institutions. Some people also open a South Dakota bank account for added documentation.
 
-The whole process can genuinely happen in a single business day if you're organized. Many RVers plan a one-week South Dakota trip just to handle domicile, explore the Badlands, and enjoy the area before moving on.
+The whole process can happen in a single business day if you're organized. Many RVers plan a one-week South Dakota trip just to handle domicile, explore the Badlands, and enjoy the area before moving on.
 
 ## How Domicile Affects Insurance, Healthcare, and Taxes
 

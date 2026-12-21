@@ -29,7 +29,7 @@ faqs:
 
 Picture this: you pull into a Walmart parking lot at 11 PM after a long drive, turn the key, and get nothing. Not even a click. It is dark, the temperature is dropping toward 38°F, and everyone aboard wants to go to bed. The instinct is to go straight for the house batteries. That is usually the wrong place to start, because the house batteries rarely have anything to do with the engine starting. Stay calm and work through the problem in order, starting with the chassis battery.
 
-What most people don't realize is that an RV that won't start is almost never one single mystery. It's usually one of about six things, and four of those six you can diagnose yourself in under 15 minutes with basic tools. The frustrating part is that a lot of the advice online assumes you know nothing, so it's vague and useless, or it assumes you're a mechanic, so it skips the steps you actually need. Let me try to thread that needle.
+What most people don't realize is that an RV that won't start is almost never one single mystery. It's usually one of about six things, and four of those six you can diagnose yourself in under 15 minutes with basic tools. The frustrating part is that a lot of the advice online assumes you know nothing, so it's vague and useless, or it assumes you're a mechanic, so it skips the steps you actually need. The steps below aim to thread that needle.
 
 ## Start Here: The Chassis Battery Is Not the Same as Your House Battery
 
@@ -96,7 +96,7 @@ The intermittent no-start is the most annoying category because it's so hard to 
 
 ## Grounds, Grounds, Grounds
 
-I'm going to sound like a broken record here but I don't care: bad ground connections cause more mysterious RV electrical failures than almost anything else. The chassis of the RV is the return path for electrical current. Corrosion, loose bolts, or frayed wires at any ground point add resistance and cause weird symptoms: slow cranking, dim lights when cranking, gauges that don't read right, and intermittent no-starts.
+This point bears repeating: bad ground connections cause more mysterious RV electrical failures than almost anything else. The chassis of the RV is the return path for electrical current. Corrosion, loose bolts, or frayed wires at any ground point add resistance and cause weird symptoms: slow cranking, dim lights when cranking, gauges that don't read right, and intermittent no-starts.
 
 Check the negative battery terminal first. It should be tight and clean. Then follow the negative cable to where it attaches to the chassis or engine block and check that connection too. If you see green or white corrosion, a wire brush and dielectric grease will often fix a problem that's been mysteriously plaguing you for months.
 

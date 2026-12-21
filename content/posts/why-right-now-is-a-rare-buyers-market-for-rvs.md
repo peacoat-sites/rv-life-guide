@@ -31,7 +31,7 @@ The motorized segment, specifically Class A diesel pushers and gas motorhomes, i
 
 ## What the Numbers Mean at the Negotiating Table
 
-I want to be specific here, because vague encouragement to "negotiate hard" doesn't actually help anyone.
+Specifics matter here, because vague encouragement to "negotiate hard" doesn't actually help anyone.
 
 When production is down, dealers aren't getting restocked quickly. When retail sales are also down 14 to 15%, floorplan financing costs are piling up on every unit sitting on the lot. Dealers pay interest on inventory. Every day a 2026 model sits while 2027 units take up space is money out of the dealer's pocket. That's not a minor detail. That's the entire reason this moment is different from shopping in, say, late 2024.
 
@@ -52,7 +52,7 @@ The diesel number matters more than people realize. At $4.843 per gallon as of e
 
 Full disclosure: diesel pushers and Class A RVs are the focus here. Right now, that segment has the most motivated sellers.
 
-Towables (fifth wheels and [travel trailers](/best-travel-trailers-full-time/)) are still moving comparatively better. They're cheaper to entry, don't require a special license in most states, and appeal to a broader buyer pool. The discounts are real but not dramatic. Class A motorhomes, especially diesel units in the $150,000 to $300,000 range, are where dealers are genuinely hurting. Production cuts from manufacturers like Thor and Forest River have helped slow new supply, but the existing inventory overhang is still significant.
+Towables (fifth wheels and [travel trailers](/best-travel-trailers-full-time/)) are still moving comparatively better. They're cheaper to enter, don't require a special license in most states, and appeal to a broader buyer pool. The discounts are real but not dramatic. Class A motorhomes, especially diesel units in the $150,000 to $300,000 range, are where dealers are hurting. Production cuts from manufacturers like Thor and Forest River have helped slow new supply, but the existing inventory overhang is still significant.
 
 The research here is mixed on exactly how deep discounts are going. Bi-State Honda's June 2026 industry analysis suggests buyers can realistically expect to negotiate 10 to 20% off MSRP on 2026 models, depending on the unit and the dealer's situation. Treat that as a range to test, not a promise, and compare it against out-the-door quotes from more than one dealer. On a $200,000 Class A, that's a $20,000 to $40,000 swing. That's not small.
 

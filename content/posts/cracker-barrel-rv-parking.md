@@ -35,7 +35,7 @@ Here's the real picture, built from eight years of doing exactly that.
 
 No app. No reservation system. No membership card. You pull into the lot, you park, you sleep. That's it.
 
-Cracker Barrel has a long-standing informal policy of welcoming RVers to overnight in their parking lots, and it's one of the last genuinely free, no-strings-attached options left on the road. They don't advertise it loudly anymore (corporate liability, presumably), but the practice is widely known and, at most locations, actively tolerated. The understanding is simple: you're a guest, not a squatter. Buy breakfast. Don't treat the lot like a campground. Leave before the morning rush gets ugly.
+Cracker Barrel has a long-standing informal policy of welcoming RVers to overnight in their parking lots, and it's one of the last truly free, no-strings-attached options left on the road. They don't advertise it loudly anymore (corporate liability, presumably), but the practice is widely known and, at most locations, actively tolerated. The understanding is simple: you're a guest, not a squatter. Buy breakfast. Don't treat the lot like a campground. Leave before the morning rush gets ugly.
 
 The policy isn't written down anywhere official, which is both the charm and the problem. Individual managers have full discretion. Some are enthusiastic. Some are indifferent. A small number have gone full "no overnight parking" and put up signs. The signs are usually obeyed; the indifferent managers are usually grateful for the business.
 
@@ -76,7 +76,7 @@ And the bathroom situation: you're welcome to use the restaurant restrooms, but 
 
 ## Which Locations Are Best
 
-Here's my take, and some people will disagree: rural and small-city Cracker Barrels beat highway-interchange locations almost every time. The lots are bigger, the managers tend to be more laid-back, and the noise is lower. Locations directly off I-95 in the mid-Atlantic corridor or I-4 in Florida can be chaotic and crowded, especially during peak travel season.
+Rural and small-city Cracker Barrels tend to beat highway-interchange locations almost every time, though some travelers will disagree. The lots are bigger, the managers tend to be more laid-back, and the noise is lower. Locations directly off I-95 in the mid-Atlantic corridor or I-4 in Florida can be chaotic and crowded, especially during peak travel season.
 
 A great Cracker Barrel overnight usually looks like this: a rural spot with a lot the size of a small campground, a manager who waves you to a back corner, and no car doors until 6 AM. A bad one usually looks like a busy interchange location where one rig runs its diesel engine for two hours at midnight and the manager looks at a cluster of five rigs the next morning like he never agreed to any of this. Before you settle in, check for the warning signs: a tight lot, no other RVs, and heavy truck traffic. Then keep your own engine and generator quiet so you don't become the reason a manager says no.
 

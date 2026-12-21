@@ -52,7 +52,7 @@ Budgeting for repairs means setting aside a minimum of $200 to $300 per month in
 
 We're not fancy people. We cook at home constantly. We boondock several nights per week. That $310 monthly maintenance average includes the $4,200 slide-out motor replacement we had in New Mexico and the $1,800 water pump disaster in a Walmart parking lot in February. Spread across months, it adds up.
 
-Health insurance deserves its own mention because it genuinely surprises people. When you leave employer-sponsored coverage, you're looking at marketplace plans that, depending on your income and state of domicile, can run $400 to $800 per month for a couple. This is non-negotiable. One ER visit without coverage will end your full-time RV dream faster than anything else.
+Health insurance deserves its own mention because it surprises people. When you leave employer-sponsored coverage, you're looking at marketplace plans that, depending on your income and state of domicile, can run $400 to $800 per month for a couple. This is non-negotiable. One ER visit without coverage will end your full-time RV dream faster than anything else.
 
 ---
 
@@ -122,6 +122,6 @@ And protect your relationship, if you have one. This lifestyle amplifies everyth
 
 ---
 
-Full-time life can still deliver mornings that genuinely take your breath away. Picture coffee outside your trailer at sunrise at a place like Chiricahua National Monument in Arizona, in an empty campground with absolute silence, the kind of stillness that's impossible to explain to someone who hasn't felt it. That part is real. So is the repair bill that can arrive soon after. Say an axle repair runs $2,300 (an example figure) just two weeks later. Both of those things are the full truth of this life, and you deserve to know both before you sign anything.
+Full-time life can still deliver mornings that take your breath away. Picture coffee outside your trailer at sunrise at a place like Chiricahua National Monument in Arizona, in an empty campground with absolute silence, the kind of stillness that's impossible to explain to someone who hasn't felt it. That part is real. So is the repair bill that can arrive soon after. Say an axle repair runs $2,300 (an example figure) just two weeks later. Both of those things are the full truth of this life, and you deserve to know both before you sign anything.
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

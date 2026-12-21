@@ -45,7 +45,7 @@ Then there's the hitch hardware. A quality weight-distribution hitch with sway c
 
 Here's where it gets expensive: the tow vehicle itself. Many families already own a half-ton truck or large SUV that can tow 7,000 to 9,000 lbs. Go fifth wheel and you almost always need a three-quarter ton or one-ton truck. That's diesel in most cases. That's $55,000 to $90,000 if you're buying new. Finance that alongside a $60,000 fifth wheel and you're suddenly looking at a $140,000 commitment before you've bought your first box of RV toilet paper.
 
-I'm not saying fifth wheels aren't worth it. I'm saying go in with open eyes.
+This is not a claim that fifth wheels aren't worth it. The point is to go in with open eyes.
 
 ## Towing Experience and Stability
 
@@ -75,7 +75,7 @@ Weekend camping? This matters less. Living in the rig full-time? It matters a lo
 
 Fifth wheels win on usable space in most floor plans. That raised bedroom creates real separation from the living area, which matters enormously if you're working from the road, have kids, or simply want privacy at 7 a.m. when your partner is still sleeping. The main living area often gets a higher ceiling, making the space feel less claustrophobic.
 
-Travel trailers have closed the gap with clever layouts. Bunkhouse designs, rear kitchen models, front-bedroom floorplans from Lance and Airstream work remarkably well for couples or solo travelers. Airstream's 28-foot Interstate-style trailers aren't cheap, but the build quality and livability are genuinely different from a typical fiberglass-and-staple-gun unit.
+Travel trailers have closed the gap with clever layouts. Bunkhouse designs, rear kitchen models, front-bedroom floorplans from Lance and Airstream work remarkably well for couples or solo travelers. Airstream's 28-foot Interstate-style trailers aren't cheap, but the build quality and livability are different from a typical fiberglass-and-staple-gun unit.
 
 Here's a comparison that might help you think through your situation:
 
@@ -105,7 +105,7 @@ Electrical protection matters on both. A surge protector like the Progressive In
 
 Water quality is another one. Both types benefit from an inline [RV water filter](https://www.amazon.com/s?k=rv+inline+water+filter&tag=contentportfo-20) at the hookup point. *(Affiliate link.)* Municipal water supplies vary wildly across regions, and the taste and sediment from some campground spigots will make you wish you'd spent the $30 on a filter.
 
-If you're going solar, which I'd recommend evaluating for any serious RV use, fifth wheels typically have more roof real estate and better battery compartment space for a larger lithium bank. That's not a reason to choose one over the other, but it's worth knowing if off-grid capability matters to you.
+If you're going solar, which is worth evaluating for any serious RV use, fifth wheels typically have more roof real estate and better battery compartment space for a larger lithium bank. That's not a reason to choose one over the other, but it's worth knowing if off-grid capability matters to you.
 
 ## How to Actually Decide
 

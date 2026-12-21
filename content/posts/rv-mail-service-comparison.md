@@ -78,7 +78,7 @@ Scenario 2: Active mail user, two forwards per month, some packages, Traveling M
 Cost breakdown: $180/year subscription + ~$540 forwarding = roughly $720/year.
 
 Scenario 3: Business owner, frequent forwarding, Earth Class Mail upper tier.
-Could easily hit $1,200+ per year, which is real money but potentially tax-deductible depending on your situation (ask your accountant, not me).
+Could easily hit $1,200+ per year, which is real money but potentially tax-deductible depending on your situation (an accountant can confirm).
 
 ## The Scan Quality Problem Nobody Talks About
 

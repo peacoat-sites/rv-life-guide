@@ -48,13 +48,13 @@ A few things drive pricing more than amenity lists do: whether water and sewer a
 
 ## The Parks and Regions That Consistently Deliver
 
-I'll give you actual names with caveats, because nameless "look for a park with good amenities" advice helps nobody.
+Actual names with caveats follow, because nameless "look for a park with good amenities" advice helps nobody.
 
 **Sun Outdoors** (formerly Jellystone and KOA-adjacent properties, now under Sun Communities) runs dozens of parks with monthly options. Quality varies by location, but Sun Outdoors Cape Charles in Virginia and Sun Outdoors Chesapeake Bay are legitimately good. Expect $700-950/month depending on season. Sites are level, full hookups are standard, and the management infrastructure is real. The tradeoff: weekend tourist traffic from May through September turns these into a different park than the one you're staying in on weekdays.
 
 **Thousand Trails and Encore Resorts** deserve their own paragraph because they operate on a membership/subscription model that changes the math entirely. A Thousand Trails Camping Pass runs around $600-700/year and gives you access to 80+ parks with stays up to 14 or 21 days, zone-dependent. This isn't technically a monthly stay, but full-timers use it by cycling between nearby parks. The parks themselves are older and not fancy. The value is real if you're strategic.
 
-For the **Southwest**, Tucson and the surrounding desert is genuinely one of the best long-term stay ecosystems in the country. Rincon Country RV Resort East and West in Tucson run $700-850/month with incredible amenities: pools, clubs, fitness centers, organized activities. These skew older, but if that's your demographic or you just want quiet neighbors who are asleep by 9pm, they're exceptional. Saguaro National Park is twenty minutes away.
+For the **Southwest**, Tucson and the surrounding desert is one of the best long-term stay ecosystems in the country. Rincon Country RV Resort East and West in Tucson run $700-850/month with incredible amenities: pools, clubs, fitness centers, organized activities. These skew older, but for that demographic, or for anyone who wants quiet neighbors who are asleep by 9pm, they're exceptional. Saguaro National Park is twenty minutes away.
 
 **Texas** offers some of the best value density you will find. Medina Lake Camping Resort, about 40 miles northwest of San Antonio, hovers around $450-600/month and the scenery is legitimately beautiful. In the Hill Country, Kerrville-Schreiner Park (state park) caps stays at 14 days, so keep that in mind. Private parks around Kerrville and Fredericksburg fill that gap, though monthly rates get harder to nail down and you'll need to call.
 
@@ -68,7 +68,7 @@ The trap: snowbird season runs roughly November through March, and monthly rates
 
 Parks worth knowing specifically:
 
-**Moss Park Campground** (Orange County, near Orlando): county-run, around $700/month off-season, wooded sites that are genuinely pretty. Monthly availability is limited. Call before planning around it.
+**Moss Park Campground** (Orange County, near Orlando): county-run, around $700/month off-season, wooded sites that are quite pretty. Monthly availability is limited. Call before planning around it.
 
 **Emerald Pointe RV Resort** in Clermont: well-managed, full hookups, around $750-850/month in shoulder season. Close enough to Orlando for errands, far enough to feel like you're not living in a theme park parking lot.
 

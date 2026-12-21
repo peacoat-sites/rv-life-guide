@@ -18,7 +18,7 @@ faqs:
  - q: "What's the best app if I have no cell service at all?"
    a: "The Dyrt PRO with offline maps downloaded in advance. Download before you leave signal range. Gaia GPS is worth mentioning too, it's popular with overlanders and lets you cache large areas for offline use, though it's more navigation-focused than camp-finding."
  - q: "Do these apps work outside the United States?"
-   a: "iOverlander is the strongest option internationally. It has active data in Mexico, Central America, Europe, and parts of South America. Freecampsites.net is almost entirely US-focused. The Dyrt is US and some Canada. If you're headed into Baja or beyond, iOverlander plus some offline mapping in Gaia or Maps.me is the combination I'd use."
+   a: "iOverlander is the strongest option internationally. It has active data in Mexico, Central America, Europe, and parts of South America. Freecampsites.net is almost entirely US-focused. The Dyrt is US and some Canada. If you're headed into Baja or beyond, iOverlander plus some offline mapping in Gaia or Maps.me is a strong combination."
 author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -42,7 +42,7 @@ If you're reading this, you're probably in one of two places: either you just st
 
 ## The App That Actually Changes Routing
 
-Freecampsites.net exists as a website, but the app is the better way to use it. It's not beautiful. The UI looks like nobody's touched it since 2014, and honestly that might be true. But the data is community-sourced and genuinely extensive, covering dispersed camping on BLM land, National Forests, and the weird stuff that doesn't show up anywhere else. A pull-out on some county road in New Mexico that fits a 34-foot fifth wheel with room to spare, for example.
+Freecampsites.net exists as a website, but the app is the better way to use it. It's not beautiful. The UI looks like nobody's touched it since 2014, and honestly that might be true. But the data is community-sourced and extensive, covering dispersed camping on BLM land, National Forests, and the weird stuff that doesn't show up anywhere else. A pull-out on some county road in New Mexico that fits a 34-foot fifth wheel with room to spare, for example.
 
 Here's a process worth copying: before you leave a spot, punch in your next destination and spend fifteen minutes reading reviews sorted by recent. The date matters enormously. A spot reviewed in 2019 might now have a gate, a fee, or a fire closure. Sort by recency and don't trust anything older than about eight months without cross-referencing somewhere else. Otherwise you risk rolling up to a locked gate at dusk with no backup plan.
 
@@ -54,7 +54,7 @@ Most people don't realize that Freecampsites.net also lists Harvest Hosts and Bo
 
 Why does iOverlander keep showing up in van life communities? Its user base skews heavily toward overlanders and international travelers, which means the data quality in the American West and border regions is really strong. Genuinely excellent for the Southwest, Baja, and anywhere you're in a 4WD van or small rig.
 
-I wouldn't use it as my primary app in a 36-foot Class A. That's a real limitation. The filters aren't set up well for length restrictions. But for smaller rigs, the reviews include genuinely useful notes like "rutted road past the turnoff, high clearance needed" or "lots of ATV traffic on weekends, noisy." That's the thing that saves you a miserable night.
+It is not well suited as a primary app in a 36-foot Class A. That's a real limitation. The filters aren't set up well for length restrictions. But for smaller rigs, the reviews include useful notes like "rutted road past the turnoff, high clearance needed" or "lots of ATV traffic on weekends, noisy." That's the thing that saves you a miserable night.
 
 Free to download. Free to use. No paywall.
 
@@ -62,7 +62,7 @@ Free to download. Free to use. No paywall.
 
 ## The One Worth Paying For
 
-The Dyrt PRO costs $35.99 a year right now, and I'll say plainly: it's worth it if you're doing this full-time or even half-time.
+The Dyrt PRO costs $35.99 a year right now, and it's worth it for anyone doing this full-time or even half-time.
 
 The free version is a solid campground discovery tool. The PRO version is a different animal. The offline maps are the reason to pay. If you travel through places like Wyoming, Montana, and northern Nevada, cell service isn't something you can plan around. Having fully loaded offline maps with user reviews cached before you lose signal can get you into free camps you would never have found otherwise. Download your maps and reviews while you still have a connection, then check they opened offline before you drive out of range.
 
@@ -108,7 +108,7 @@ Know what you're signing up for before you hand over a credit card.
 
 Recreation.gov covers National Park campgrounds, most with fees. But it also lists some first-come, first-served sites at smaller areas that people don't know about. Not free, but often $5 to $10 a night, which starts to matter when you're budgeting $600 to $800 a month for all campsite costs, as many new full-timers do in their first couple of years.
 
-For genuinely free federal land camping, don't skip the BLM's own website before you start an app search. Go to blm.gov, find the state office for wherever you're headed, and look for their camping or recreation page. Many field offices post PDF maps of dispersed camping areas that never show up in apps. Download the map, check it for fire restrictions and stay limits, then look for a pullout that fits your rig's length.
+For free federal land camping, don't skip the BLM's own website before you start an app search. Go to blm.gov, find the state office for wherever you're headed, and look for their camping or recreation page. Many field offices post PDF maps of dispersed camping areas that never show up in apps. Download the map, check it for fire restrictions and stay limits, then look for a pullout that fits your rig's length.
 
 ---
 
