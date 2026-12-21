@@ -27,7 +27,7 @@ faqs:
     a: "Every service handles this differently. Most will scan the outside of the package and hold it until you request forwarding. Some charge a storage fee after 30-60 days. Escapees holds packages for a reasonable period at no extra charge for active members; check the current terms since policies do update."
 ---
 
-Most full-timers don't think hard about mail service until something goes wrong, like a [vehicle registration](/vehicle-registration-full-time-rv/) renewal notice that went to an address they haven't used in two years. By then the renewal window may be closing and the DMV is on the phone line. Set up your mail address and forwarding before you need them, and update your address with the DMV, insurer, and bank right away.
+Most full-timers don't think hard about mail service until something goes wrong, like a [vehicle registration](/rv-domicile-state-options/) renewal notice that went to an address they haven't used in two years. By then the renewal window may be closing and the DMV is on the phone line. Set up your mail address and forwarding before you need them, and update your address with the DMV, insurer, and bank right away.
 
 The RV mail service world has a few dominant players, a handful of scrappy regional options, and a lot of confused advice floating around full-timer forums. This comparison goes through each service's published pricing, scan policies, and forwarding costs, and flags what "unlimited scans" tends to mean in the fine print. Prices are as of July 2026.
 
@@ -37,7 +37,7 @@ The RV mail service world has a few dominant players, a handful of scrappy regio
 
 Before you pick a mail service, you need to pick a state. Because these services don't just forward your mail, they give you a street address that becomes your legal residence, the state where you register your vehicle, pay income tax (or don't), and vote. This is not a minor detail. It's the whole ballgame.
 
-[South Dakota](/south-dakota-rv-domicile/) has no state income tax, relatively cheap vehicle registration, and is generally considered the most full-timer-friendly state. Getting established there requires one night at a campground and a trip to the DMV. Texas also has no income tax, but vehicle registration can be expensive depending on the value of your rig, and the inspection requirements are stricter. Florida has no income tax either, but insurance rates in Florida tend to be higher, and the annual vehicle inspection exemption is a draw for some people.
+[South Dakota](/rv-domicile-state-options/) has no state income tax, relatively cheap vehicle registration, and is generally considered the most full-timer-friendly state. Getting established there requires one night at a campground and a trip to the DMV. Texas also has no income tax, but vehicle registration can be expensive depending on the value of your rig, and the inspection requirements are stricter. Florida has no income tax either, but insurance rates in Florida tend to be higher, and the annual vehicle inspection exemption is a draw for some people.
 
 Some states require physical presence to maintain legitimate residency. If you choose a residency state, check its specific requirements and make sure you can meet them. Documenting your visits is a sensible precaution.
 
