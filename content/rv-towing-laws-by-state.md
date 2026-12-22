@@ -43,7 +43,7 @@ Triple towing, pulling a second trailer behind your fifth-wheel or travel traile
 
 The rule that trips people up is jurisdiction: while you are in a state, that state's limits apply, no matter what is legal back home. So the practical method is simple. List the states your route crosses, find the lowest combined-length cap and the triple-towing status among them, and build to that. If one state on the line is stricter than your rig allows, either reroute or check whether it offers an oversize trip permit. Our RV towing safety tips and weight-distribution hitch guide cover the handling side once the legal side checks out.
 
-State DOTs adjust these codes periodically, and special permits can raise several of the limits shown. I keep this table aligned with the published size-and-weight codes, and the note above it carries the caveats. When in doubt for a specific trip, the state DOT's oversize-permit page is the definitive source.
+State DOTs adjust these codes periodically, and special permits can raise several of the limits shown. The note above the table explains its limits. When in doubt for a specific trip, the state DOT's oversize-permit page is the definitive source.
 
 ## Sources
 
