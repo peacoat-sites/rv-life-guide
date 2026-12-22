@@ -1,0 +1,86 @@
+{
+ "steps": {
+  "title": "Run a seasonal moisture check",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Check roof seams and vents",
+   "",
+   "Check cabinets for staining",
+   "Check belly and wheel wells",
+   "Recheck hygrometer after repairs"
+  ],
+  "watch": {
+   "1": "A closed rig with wet towels inside becomes a greenhouse by the second day.",
+   "2": "Sealing over wet or dirty material just traps water underneath.",
+   "4": "A slow drip under a cabinet is one of the most common ways mold gets established, because no one opens that cabinet every day."
+  }
+ },
+ "decide": {
+  "title": "What to do about visible mold",
+  "intro": "Work out how serious the growth is before you clean.",
+  "start": "size",
+  "nodes": {
+   "size": {
+    "q": "How big is the mold area?",
+    "hint": "",
+    "options": [
+     {
+      "label": "A few square feet or less",
+      "next": "surface"
+     },
+     {
+      "label": "More than a few square feet",
+      "next": "big_area"
+     },
+     {
+      "label": "Behind a panel I can't remove",
+      "next": "hidden"
+     }
+    ]
+   },
+   "surface": {
+    "q": "Is the surface soft or delaminated?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, it feels soft or is peeling",
+      "next": "soft"
+     },
+     {
+      "label": "No, it is firm",
+      "next": "clean"
+     }
+    ]
+   },
+   "clean": {
+    "tone": "ok",
+    "tag": "Weekend job",
+    "title": "Clean small surface patches",
+    "text": "Clean small surface mold with a detergent solution and a stiff brush, then dry it thoroughly. Fix the moisture source first, or the mold will come back.",
+    "cost": ""
+   },
+   "soft": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Reassess before cleaning",
+    "text": "Mold on a soft or delaminated surface means rot and possible structural damage. Decide whether to repair or replace.",
+    "cost": ""
+   },
+   "big_area": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Reassess the damage",
+    "text": "Mold covering more than a few square feet means you need to reassess the area. Decide whether to repair or replace.",
+    "cost": ""
+   },
+   "hidden": {
+    "tone": "stop",
+    "tag": "Get it inspected",
+    "title": "Mold behind a panel",
+    "text": "Mold behind a panel you can't remove means rot and possible structural damage. Get a professional inspection.",
+    "cost": ""
+   }
+  }
+ }
+}
