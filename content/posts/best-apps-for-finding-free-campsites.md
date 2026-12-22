@@ -54,6 +54,8 @@ Most people don't realize that Freecampsites.net also lists Harvest Hosts and Bo
 
 Why does iOverlander keep showing up in van life communities? Its user base skews heavily toward overlanders and international travelers, which means the data quality in the American West and border regions is really strong. Genuinely excellent for the Southwest, Baja, and anywhere you're in a 4WD van or small rig.
 
+![A phone, a paper map and a coffee mug on a camp table with a van behind](/img/heroes/z2-best-apps-for-finding-free-campsites.jpg)
+
 It is not well suited as a primary app in a 36-foot Class A. That's a real limitation. The filters aren't set up well for length restrictions. But for smaller rigs, the reviews include useful notes like "rutted road past the turnoff, high clearance needed" or "lots of ATV traffic on weekends, noisy." That's the thing that saves you a miserable night.
 
 Free to download. Free to use. No paywall.

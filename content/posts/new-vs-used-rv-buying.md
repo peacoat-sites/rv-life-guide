@@ -45,6 +45,8 @@ Here's the part dealers won't emphasize: new RVs come with bugs. The RV manufact
 
 A used RV that's been properly maintained often comes with this advantage: the early failure points have already happened and been fixed. The previous owners have dealt with minor issues, and the bones of the rig remain solid.
 
+![Two travel trailers side by side on gravel, one shiny and new, one older and weathered](/img/heroes/z2-new-vs-used-rv-buying.jpg)
+
 That's the concept experienced RVers call "buying past the problems." New RVs have systems that fail in the first year or two: slide seals dry out, fan motors die, LP regulators act up, water heaters develop igniter issues. If you buy a rig that's three to five years old and has been properly maintained, a lot of those early failures are already in the rearview mirror.
 
 Used also means you can get significantly more rig for your money. A five-year-old Class A diesel pusher that retailed new for $250,000 might be available for $110,000 to $130,000 today. That's a real number, not a hypothetical. You're buying a nicer unit than you could otherwise afford.

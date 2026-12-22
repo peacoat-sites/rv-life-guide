@@ -69,6 +69,8 @@ The average full-hookup site at a private campground in the U.S. ran about $50 t
 
 If you're living in your RV rather than vacationing, nightly rates will kill your budget. Monthly rates change the equation entirely.
 
+![A campground with a numbered post, picnic tables and parked trailers](/img/heroes/z2-rv-campground-fees.jpg)
+
 Many private parks offer monthly rates that work out to $600 to $1,200 all-in for a full hookup site. In high cost-of-living areas, that same rate might reach $1,500 to $2,000, but compare that to renting an apartment in Austin or Denver and it still looks reasonable. Some snowbird parks in Florida, Arizona, and Texas go even lower for three to six month contracts, sometimes as cheap as $500 a month for a decent site.
 
 Use this process when evaluating a new park for a monthly stay:

@@ -63,6 +63,8 @@ These companies are built specifically for full-time travelers, and they're wort
 
 A UPS Store mailbox gives you a real street address (not a PO Box number), which matters because many institutions won't accept a PO Box. Cost is typically $20-50 per month depending on location. The catch: they don't forward proactively. You have to arrange forwarding yourself, and you lose access to the box entirely if you're not in that city. A USPS PO Box has similar limitations and many institutions won't accept packages from UPS or FedEx.
 
+![A row of rural mailboxes by a roadside with a motorhome parked behind](/img/heroes/z2-mail-forwarding-full-time-rv.jpg)
+
 Neither works well as your primary address if you're mobile.
 
 **Option 3: Family or Trusted Friends**

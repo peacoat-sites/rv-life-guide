@@ -7,7 +7,8 @@ description: "Calculate how long your RV fresh water, gray tank, and black tank 
 categories: ["RV Boondocking"]
 author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
-image: "/img/heroes/8243201.jpg"
+image: "/img/heroes/z-rv-water-tank-calculator.jpg"
+image_alt: "A blue water jug standing on the ground being filled from a metal outdoor faucet on a post, a motorhome parked behind it"
 ---
 
 The moment you leave a campground with full hookups and head into dry camping territory, water management becomes the central logistics challenge of your trip. How long your fresh water lasts determines how far you can go and how long you can stay. How fast your gray and black tanks fill determines when you need to move or dump. Getting this calculation wrong leads to the trip-ruining moments boondockers describe most often: running out of water on day two of a planned five-day boondock, or cutting a remote stay short because the gray tank overflowed.

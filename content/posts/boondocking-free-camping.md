@@ -58,6 +58,8 @@ Call the local BLM field office before your first trip to any new area. A five-m
 
 Most people end their boondocking trips early for one reason: dead batteries. Not empty water tanks. Not a full gray tank. Dead batteries. If your RV has just the factory setup (usually one or two 100Ah lead-acid batteries), you're working with roughly 50 usable amp-hours before you risk damage. That's not much.
 
+![A camper van parked alone on open flat land at dawn](/img/heroes/z2-boondocking-free-camping.jpg)
+
 Here's what actually drains power:
 
 | Item | Draw | Hours/Day | Daily Ah |

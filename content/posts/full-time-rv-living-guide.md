@@ -47,6 +47,8 @@ Full time RV living means making a rig your only home, and it takes four things 
 
 Let's start with money, because it will make or break your experience faster than any mechanical failure or bad campsite.
 
+![An open camper van with a made bed and a laptop on a counter](/img/heroes/z2-full-time-rv-living-guide.jpg)
+
 The number thrown around most often is $1,500 to $2,500 per month as a "reasonable" full-time RV budget. Here's the honest read: $1,500 a month is survivable if you stay at free dispersed camping almost exclusively, cook every single meal from scratch, and have zero unexpected repairs. That last condition is the killer. RVs break. Constantly.
 
 Budgeting for repairs means setting aside a minimum of $200 to $300 per month into a dedicated maintenance fund, and even that won't always cover you. Our actual average monthly spending over six years breaks down roughly like this:

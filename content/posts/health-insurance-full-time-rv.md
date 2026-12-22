@@ -48,6 +48,8 @@ Then there's legal domicile. Full-time RVers need to establish residency somewhe
 
 Let's go through the realistic options one by one, because the right answer depends on your age, income, health status, and travel style.
 
+![A first aid kit and a folder on the dinette table of a motorhome with a mountain view](/img/heroes/z2-health-insurance-full-time-rv.jpg)
+
 **ACA Marketplace Plans (Obamacare)**
 
 If you're under 65 and not covered by an employer or a spouse's employer, ACA plans are the most common route. The key move here is choosing a plan in your domicile state that offers a broad PPO network, ideally a national PPO. Some plans specifically advertise coverage for travelers, though that language isn't standardized. What you want to look for is coverage that includes out-of-network emergency care at in-network rates, or at least caps out-of-network costs at a reasonable amount.

@@ -47,6 +47,8 @@ Establish a "home base" vet if you can. A lot of full-timers use the clinic in t
 
 For most dogs, full-time RV life can be better than a house with a backyard. They're with their owners constantly. No separation anxiety from 9-hour workdays. The stimulation of new places, new smells, new trails, new other-dogs-at-the-campground is something dogs seem to thrive on.
 
+![A happy dog sitting in the open doorway of a camper with a leash hanging beside it](/img/heroes/z2-rv-life-with-dogs.jpg)
+
 But there are dogs who don't adapt well to this. You need to be honest about your dog's temperament before you commit. If your dog is reactive, anxious, or needs a very predictable physical territory to feel safe, life on the road will stress both of you. That's not a dealbreaker necessarily. It's a real consideration. Anxious dogs often need several weeks in a new location before they settle, which doesn't work when you're moving every few days. If that sounds like your dog, talk to a trainer or your vet before you commit, and try a few weeks of short trips first.
 
 What actually matters most is consistency of routine, not consistency of place. Same feeding times. Same exercise amount. Same sleep arrangement. Dogs read your behavior more than their surroundings. If you're relaxed and structured, most dogs figure it out within a few weeks.

@@ -43,6 +43,8 @@ Stays are typically one night. Most hosts allow one night, occasionally two if y
 
 The membership runs $99 per year for the standard tier (as of this writing, they've also rolled out a family plan option). There's also a Harvest Hosts Plus tier that bundles in Boondockers Welcome access, which is covered below.
 
+![A motorhome parked beside a vineyard with rows of vines at sunset](/img/heroes/z2-harvest-hosts-membership.jpg)
+
 On a per-stay basis, if you use Harvest Hosts 10 times in a year, you've paid roughly $10 per night in membership cost, plus your patron purchase. That's still well under $30 total per stay at most locations, versus the $45 to $75 you'd spend at an average private campground. If you're doing 20 or more Harvest Hosts nights a year, the math gets almost embarrassing in your favor.
 
 Here's a hypothetical example of how the math can work. Say you use Harvest Hosts for 34 nights over 14 months, and your average spend per stop, patron purchase plus the prorated membership cost, comes to $19. If the campgrounds you skipped would have averaged around $52 per night, that's $33 saved per night, or roughly $1,100 over 34 nights. To check your own numbers, track each stay's purchase, add your prorated membership cost, and compare the total to what a nearby campground would have charged.

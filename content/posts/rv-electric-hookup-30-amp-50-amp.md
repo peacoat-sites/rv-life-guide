@@ -51,6 +51,8 @@ The physical difference is the first clue. The 50 amp plug has four prongs: two 
 
 Before you worry about the campground hookup, check your rig's electrical panel sticker. It'll say either 30 amp or 50 amp. That's not a preference, it's a hard spec.
 
+![A campground electrical pedestal box on a post beside a parked RV, a thick black power cord plugged into the box and running along the grass to the RV](/img/heroes/z2-rv-electric-hookup-30-amp-50-amp.jpg)
+
 Think about your real-world load. Add up what you'd run simultaneously:
 
 - A single roof AC unit: roughly 1,200 to 1,500 watts running (more on startup)
