@@ -4,7 +4,7 @@ hide_title: true
 date: 2026-06-10T09:00:00Z
 draft: false
 description: "Calculate your RV's daily power needs, battery bank size, and number of solar panels with our free RV solar sizing calculator. Works for boondocking and full-time living."
-image: "https://images.pexels.com/photos/9875441/pexels-photo-9875441.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+image: "/img/heroes/9875421.jpg"
 categories: ["RV Equipment"]
 slug: "rv-solar-calculator"
 author: "RV Life Guide Editorial Team"

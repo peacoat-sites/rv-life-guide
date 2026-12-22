@@ -3,7 +3,7 @@ title: "RV Electrical System Basics: Power Your Rig Right"
 date: 2026-12-17T22:44:53.699562+00:00
 draft: false
 description: "Learn how RV electrical systems work, from batteries and converters to 12V and 30-amp circuits. Essential knowledge for safe off-grid camping."
-image: ""
+image: "/img/heroes/6519918.jpg"
 categories: ["setup"]
 tags: ["rv electrical", "solar power"]
 author: "RV Life Guide Editorial Team"

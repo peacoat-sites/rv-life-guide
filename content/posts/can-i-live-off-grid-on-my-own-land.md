@@ -3,7 +3,7 @@ title: "Off-Grid Living on Your Land: What's Actually Possible"
 date: 2026-12-19T21:54:17.244859+00:00
 draft: false
 description: "Learn what off-grid living requires, legal restrictions you'll face, and realistic steps to make it work on your own property."
-image: ""
+image: "/img/heroes/5322775.jpg"
 categories: ["lifestyle"]
 tags: ["solar power", "full-time living", "water systems"]
 author: "RV Life Guide Editorial Team"

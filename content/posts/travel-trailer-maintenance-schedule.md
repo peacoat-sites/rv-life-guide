@@ -3,7 +3,7 @@ title: "Travel Trailer Maintenance Schedule: Monthly & Seasonal Checklist"
 date: 2026-12-16T09:00:24.410760+00:00
 draft: false
 description: "Essential maintenance tasks to keep your travel trailer in top condition. Monthly, seasonal, and annual checklist for RV owners."
-image: ""
+image: "/img/heroes/38308085.jpg"
 categories: ["maintenance"]
 tags: ["rv maintenance", "winterizing"]
 author: "RV Life Guide Editorial Team"

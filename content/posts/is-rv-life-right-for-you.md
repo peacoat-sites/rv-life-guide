@@ -10,6 +10,7 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
+image: "/img/heroes/7967387.jpg"
 ---
 There's a daydream a lot of us share: waking up to a new view out the window, coffee in hand, with the freedom to point the rig wherever the road looks good. But RV life is also small spaces, dump stations, spotty Wi-Fi, and figuring out where to park for the night. The dream and the reality both deserve an honest look.
 

@@ -4,7 +4,7 @@ hide_title: true
 date: 2026-06-10T08:00:00Z
 draft: false
 description: "Use our free RV towing capacity calculator to check if your tow vehicle can safely pull your trailer. Enter real weights and get instant pass/fail safety checks."
-image: "https://images.pexels.com/photos/5257603/pexels-photo-5257603.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+image: "/img/heroes/11280665.jpg"
 categories: ["RV Safety"]
 slug: "rv-towing-capacity-calculator"
 author: "RV Life Guide Editorial Team"

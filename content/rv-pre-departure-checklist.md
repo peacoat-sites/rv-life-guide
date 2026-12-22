@@ -3,7 +3,7 @@ title: "RV Pre-Departure Safety Checklist: 30+ Items to Check Before Every Trip"
 date: 2026-06-10T10:00:00Z
 draft: false
 description: "A complete RV pre-departure checklist covering exterior, hitch, interior, propane, and walk-around. Save your progress and print for the road."
-image: "https://images.pexels.com/photos/1687845/pexels-photo-1687845.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+image: "/img/heroes/7967374.jpg"
 categories: ["RV Travel Tips"]
 slug: "rv-pre-departure-checklist"
 author: "RV Life Guide Editorial Team"
