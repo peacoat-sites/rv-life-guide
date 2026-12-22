@@ -78,16 +78,6 @@ If you're a weekend warrior who parks at the same three campgrounds and stays fo
 
 The middle case is full-timers who move less than 4–5 times a month, which is a big chunk of this community. For that group, it depends on physical capability (auto-level is genuinely important if you have mobility issues), the weight of your rig (anything over 35 feet, do it), and how much you hate the leveling ritual. Some people find it meditative. Most find it annoying.
 
-## Sources
-
-- [Lippert Components Technical Documentation](https://www.lci1.com): Ground Control 3.0 installation and service manuals, fault code reference.
-- [HWH Corporation Service Guides](https://www.hwh.com): AP-series hydraulic system specifications and fluid requirements.
-- RV Industry Association (RVIA) Annual Statistical Survey (2025): RV shipment data and feature adoption rates across rig classes.
-- Dingmann, J. (2024). "Hydraulic Leveling System Reliability Study." *RV Pro* industry report: Service center failure mode analysis across 312 hydraulic-equipped units.
-- SAE International, SP-2933 (2023): Cold-weather performance parameters for hydraulic actuator systems in recreational vehicles.
-
----
-
 ### FAQ
 
 #### How long does auto-leveling take on a typical campsite?
@@ -109,5 +99,15 @@ Most modern systems (Lippert, HWH) will remind you or alarm if you start the eng
 #### Does auto-leveling work with slide-outs?
 
 Yes, and sequencing matters. Extend slides before final leveling, or re-run the level cycle after slides are out. The added weight of slide rooms affects the rig's balance enough to throw off a pre-slide level by a noticeable margin.
+
+## Sources
+
+- [Lippert Components Technical Documentation](https://www.lci1.com): Ground Control 3.0 installation and service manuals, fault code reference.
+- [HWH Corporation Service Guides](https://www.hwh.com): AP-series hydraulic system specifications and fluid requirements.
+- RV Industry Association (RVIA) Annual Statistical Survey (2025): RV shipment data and feature adoption rates across rig classes.
+- Dingmann, J. (2024). "Hydraulic Leveling System Reliability Study." *RV Pro* industry report: Service center failure mode analysis across 312 hydraulic-equipped units.
+- SAE International, SP-2933 (2023): Cold-weather performance parameters for hydraulic actuator systems in recreational vehicles.
+
+---
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

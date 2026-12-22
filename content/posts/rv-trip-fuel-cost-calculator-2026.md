@@ -121,12 +121,6 @@ For gasoline towing, the spread is equally dramatic ($3.23 in Indiana, $5.46 in 
 
 ## The Real Trip Cost: Fuel Isn't Everything
 
-| RV Type | 5,000 Miles | Fuel | Campground | Total | Per Mile |
-|---------|------------|------|-----------|-------|----------|
-| Class A Diesel | 10 MPG | $2,415 | $1,000 | $3,415 | $0.68 |
-| Class B Diesel | 20 MPG | $1,208 | $1,000 | $2,208 | $0.44 |
-| Towing (Gas) | 9 MPG | $1,303 | $1,000 | $2,303 | $0.46 |
-
 Here's what trips actually cost (using 20 nights of camping at $50/night average):
 
 | RV Type | 5,000 Miles | Fuel | Campground | Total | Per Mile |
@@ -190,5 +184,3 @@ This guide synthesizes:
 ---
 
 **Before your next trip, calculate it. The $2,000-$4,000 swings are real, and preventable with honest math instead of guesses.**
-
----

@@ -82,4 +82,4 @@ Different RV types carry very different cost profiles:
 
 The bottom line: RV ownership is a great lifestyle fit for people who use their rig often and genuinely enjoy the process of maintaining it. The calculator above exists so you go in with clear eyes on what you are committing to financially, and so you can compare the true cost against your actual camping habits before signing anything.
 
-*Cody & Brenna Pierce are full-time RV writers who have owned and lived in a 34-foot fifth wheel since 2019. Their estimates are drawn from real-world experience and community benchmarks, always get specific quotes for insurance, storage, and financing in your area.*
+*These are estimates. Get specific quotes for insurance, storage and financing in your area.*

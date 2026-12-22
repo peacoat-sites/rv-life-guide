@@ -90,9 +90,6 @@ The app worth mentioning here that often gets overlooked is **Campsite Photos**,
 
 ---
 
-
----
-
 You don't need to run all of these on day one. Start with The Dyrt Pro and RV LIFE, learn them well, and add the others as your travel style clarifies. After a few months on the road you'll know exactly which gaps need filling. The system you build in year one won't look like the system you're running in year three, and that's completely fine.
 
 *Photo: [AS Photography](https://www.pexels.com/@asphotography) via Pexels*

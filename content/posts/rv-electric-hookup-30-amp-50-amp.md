@@ -107,10 +107,6 @@ Most manufacturers rate appliances for 110-120V nominal operation, and consisten
 
 ## Boondocking, Solar, and the 30/50 Amp Conversation
 
-## Sources
-
-- [zvika shmaya](https://www.pexels.com/@zvika-shmaya-1391475)
-
 If you're spending significant time off-grid, the 30 vs. 50 amp question shifts entirely. You're not plugging into a pedestal, so shore power capacity matters less than your battery bank, solar input, and inverter capacity.
 
 What does matter off-grid is understanding your rig's 12-volt DC system versus its 120-volt AC system. Most RVs run lights, fans, and the furnace blower on 12V DC. Your ACs, microwave, and residential fridge run on 120V AC, which off-grid means you need an inverter pulling from your batteries.
@@ -120,5 +116,7 @@ Solar panels can offset daytime consumption significantly, but if you're running
 ---
 
 The honest version is that neither 30 amp nor 50 amp service is inherently better. It's about matching your rig's requirements to what's available and knowing what to do when they don't match. The takeaway: the campground electrical system is not your friend by default. It's an unknown you have to verify every single time. Check the pedestal, watch your voltage, know your loads, and manage adapters carefully. Build the habit, use the protection, and you'll sidestep most of the ugly surprises.
+
+---
 
 *Photo: [zvika shmaya](https://www.pexels.com/@zvika-shmaya-1391475) via Pexels*

@@ -86,10 +86,6 @@ If the refrigerator is more than 12-15 years old and the cooling unit is gone, r
 
 ## Ventilation and Ambient Temperature (Seriously Underrated)
 
-## Sources
-
-- [Caio](https://www.pexels.com/@caio)
-
 This factor comes up repeatedly because it's the most consistently overlooked one. Absorption refrigerators are rated to cool to a certain temperature *differential* below ambient, not to a fixed temperature. Most are rated for something like 50°F below the temperature at the cooling fins. When it's 100°F outside and your refrigerator compartment vents are in direct sun, that fridge is working against serious heat load.
 
 Parking with the refrigerator side of the rig in shade matters too. On an east-west parked rig, that can mean the difference between adequate cooling and a warm fridge by afternoon. Little things, but they add up.

@@ -93,15 +93,16 @@ If pressure is fine and the valve still drips, replace the valve. Don't try to c
 
 ## What Most Troubleshooting Guides Won't Tell You
 
-## Sources
-
-- [water pressure regulator](https://amzn.to/3example)
-- [Juan Hernandez Jr](https://www.pexels.com/@r7shutter)
-
 The bypass valve. When you winterize an RV, you (or someone) engages the water heater bypass to keep antifreeze out of the tank. If spring rolls around and you forget to switch it back, you'll get hot water at some fixtures but not others, or dramatically reduced flow, or the heater will cycle constantly trying to heat water that isn't really in the tank properly. This oversight is extremely common. Check your bypass valve configuration before you diagnose anything else in spring.
 
 Also: if your water heater is taking forever to produce hot water or you're constantly running out, the problem might not be the heater at all. Check for a cross-connection between your hot and cold lines. This happens sometimes after plumbing work or fitting failures, and cold water bleeds back into the hot side. A quick test is simple. Turn off cold water supply and open a hot tap. If water keeps flowing, you've got a cross-connection somewhere.
 
 Carrying a spare anode rod, a spare electrode, and a small jar of pipe cleaning brushes costs roughly $40 in parts and can prevent cold showers in the field.  The water heater is one of those systems that's really not that intimidating once you understand what each piece does. Open the panel, take a look, and trust yourself to figure it out.
+
+## Sources
+
+- [water pressure regulator](https://amzn.to/3example)
+
+---
 
 *Photo: [Juan Hernandez Jr](https://www.pexels.com/@r7shutter) via Pexels*

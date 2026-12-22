@@ -129,5 +129,3 @@ The expensive Mastervolt system and the Blue Sea fuse block are both protecting 
 - [NFPA 1192, Standard on Recreational Vehicles](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192): NFPA's RV standard, which references NFPA 70 (NEC) for electrical requirements.
 
 *Photo: [La Miko](https://www.pexels.com/@lamiko) via Pexels*
-
----

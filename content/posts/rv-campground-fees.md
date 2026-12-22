@@ -114,10 +114,6 @@ Protecting your rig when you do arrive matters too. A quality [surge protector](
 
 ## Comparison: Full Hookup Private Park vs. BLM/Free Camping (Monthly Cost Breakdown)
 
-## Sources
-
-- [Yakup Polat](https://www.pexels.com/@yakup-polat-420882786)
-
 | Category | Private Park (Monthly) | BLM/Free Camping (Monthly) |
 |---|---|---|
 | Site fee | $700 avg | $0 |
@@ -129,5 +125,7 @@ Protecting your rig when you do arrive matters too. A quality [surge protector](
 | **Monthly ongoing total** | **$780 to $900** | **$10 to $80** |
 
 Campground costs are the single line item in full-time RV budgets that catches people most off guard, and they keep climbing. The good news is that with some planning, the right memberships for your travel style, and honest self-assessment about what amenities you actually need, you can control this cost more than almost any other part of the lifestyle. A month of mostly free and dispersed camping can come in under $300, while a month in premium parks can top $1,800. Knowing what drives those numbers is what keeps you on the right side of the budget.
+
+---
 
 *Photo: [Yakup Polat](https://www.pexels.com/@yakup-polat-420882786) via Pexels*

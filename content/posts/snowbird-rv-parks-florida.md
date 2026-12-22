@@ -86,10 +86,6 @@ And that heat: even in January you might run your AC in the afternoon. Your roof
 
 ## What Nobody Warns You About
 
-## Sources
-
-- [Arian Fernandez](https://www.pexels.com/@troopper84)
-
 The social dynamics of a big Florida snowbird park can be intense. You're living at close quarters with hundreds of other people, many of whom have been coming to the same park for 15 years and have strong opinions about where you park your golf cart and how loud your grandkids are.
 
 Most parks are genuinely wonderful communities. I don't want to overstate the negative. But if you're introverted, or you're younger than 55 and trying to fit into a 55+ park on a "family member" exception, or you just want to be left alone to read your book, some parks are better fits than others. Read reviews specifically for those dynamics.
@@ -101,5 +97,7 @@ Traffic on US-41 (Tamiami Trail) in the Fort Myers and Naples corridor gets abso
 ---
 
 Florida as a snowbird destination is genuinely good. The winters are mild, the sunsets on the Gulf coast are the real deal, and there's a reason the same people come back to the same parks for 20 years running. Book early, protect your electrical, and go easy on the Tamiami Trail during rush hour. The rest tends to take care of itself.
+
+---
 
 *Photo: [Arian Fernandez](https://www.pexels.com/@troopper84) via Pexels*

@@ -99,14 +99,6 @@ Specialty camps work too. Not full-time summer camps, but week-long programs in 
 
 ## Keeping Records (So Future You Doesn't Panic)
 
-## Sources
-
-- [Escapees RV Club](https://www.escapees.com/)
-- [Boondockers Welcome](https://boondockerswelcome.com/)
-- [WeBoost Drive Reach](https://amzn.to/3xample)
-- [VIVO laptop stand](https://amzn.to/3example)
-- [Mikhail Nilov](https://www.pexels.com/@mikhail-nilov)
-
 If your child might ever return to traditional school, apply to college, or need a transcript, keeping reasonable records from the start saves an enormous headache later.
 
 You don't need to be elaborate. A simple spreadsheet logging hours by subject, plus a folder where you save completed work samples, tests, and projects, is enough to construct a transcript or satisfy a school district if you need to re-enroll. Google Drive is free and accessible from anywhere.
@@ -116,5 +108,14 @@ For high school: get familiar with the CLEP exam program. It lets students test 
 ---
 
 Families who struggle with RV homeschooling often try to replicate traditional school in a rolling box: same hours, same subjects in the same order, same anxiety about being "on grade level." The ones that thrive treat the road as part of the education. That shift in framing matters more than any curriculum you'll buy.
+
+## Sources
+
+- [Escapees RV Club](https://www.escapees.com/)
+- [Boondockers Welcome](https://boondockerswelcome.com/)
+- [WeBoost Drive Reach](https://amzn.to/3xample)
+- [VIVO laptop stand](https://amzn.to/3example)
+
+---
 
 *Photo: [Mikhail Nilov](https://www.pexels.com/@mikhail-nilov) via Pexels*

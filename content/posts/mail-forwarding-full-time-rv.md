@@ -105,10 +105,6 @@ Medications are another challenge. If you get regular prescriptions, switch to a
 
 ## Comparing Popular Mail Forwarding Services
 
-## Sources
-
-- [RDNE Stock project](https://www.pexels.com/@rdne)
-
 | Service | Best For | Price Range | State | Digital Scanning |
 |---|---|---|---|---|
 | Escapees Mail | Full-timers wanting community | $50-80/quarter | Texas | Available as add-on |
@@ -124,5 +120,7 @@ Also worth mentioning: when shopping for your rig, reliability matters as much a
 ---
 
 The mail problem is solvable in a weekend if you tackle it systematically. Pick a domicile state, pick a mail service that matches how you travel, and spend a few focused hours updating your accounts. After that initial sprint, most full-timers check their digital mail dashboard a couple times a week and request a physical forward maybe once a month. It becomes background noise. The RV life logistics that seemed overwhelming before you started almost always shrink down to size once you're actually living it.
+
+---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

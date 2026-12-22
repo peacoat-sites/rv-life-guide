@@ -75,5 +75,3 @@ But the overall trajectory here is unmistakable. The de minimis loophole that ma
 - [RVIA, Latest Tariff Developments](https://www.rvia.org/news-insights/latest-tariff-developments) (June 25, 2026)
 
 *Photo: [Timothy Huliselan](https://www.pexels.com/@timothy-huliselan-205951426) via Pexels*
-
----

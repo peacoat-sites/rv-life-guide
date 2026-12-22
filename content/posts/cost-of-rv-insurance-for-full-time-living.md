@@ -85,6 +85,8 @@ Most people focus on the headline premium and miss the three places that actuall
 
 **Emergency expense coverage.** This is the one that surprised me the first time I actually used it. After a transmission issue in the middle of New Mexico in the summer of 2021, my policy covered $1,500 in hotel costs while the rig was being repaired. Not all policies include this. For full-timers it's not optional, it's practical necessity. Check the daily limit and the total cap. Some policies cap it at $500 total, which doesn't get you far.
 
+If you're still on a recreational policy and living in your rig full-time, do yourself a favor and call your insurer this week, not to update them but to ask a specific question: "Does my current policy cover full-time residential use?" Their answer will tell you everything you need to know about whether it's time to switch.
+
 ## Sources
 
 - [RV Industry Association 2025 Member & Consumer Survey](https://www.rvia.org): Annual survey of full-timer demographics, insurance experience, and coverage gaps reported by policy holders.
@@ -94,9 +96,5 @@ Most people focus on the headline premium and miss the three places that actuall
 - Foremost Insurance Group: Policy documents and full-timer endorsement terms, reviewed for coverage definitions used in this article.
 
 ---
-
----
-
-If you're still on a recreational policy and living in your rig full-time, do yourself a favor and call your insurer this week, not to update them but to ask a specific question: "Does my current policy cover full-time residential use?" Their answer will tell you everything you need to know about whether it's time to switch.
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

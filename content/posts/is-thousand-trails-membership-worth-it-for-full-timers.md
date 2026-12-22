@@ -79,10 +79,6 @@ The people who get the least value out of Thousand Trails are the ones who bough
 
 ### FAQ
 
-## Sources
-
-- [Viktoria B.](https://www.pexels.com/@viktoriab)
-
 #### How long does it take to "break even" on a Thousand Trails membership?
 
 If you buy a resale membership for around $200 to $300, pay the transfer fee, and your annual maintenance is around $350, you're looking at roughly $650 in year one. At average campsite rates of $45 per night, you break even at around 15 nights of use. For a full-timer spending even a few weeks at TT parks, that's achievable pretty quickly. Buying retail at $699 pushes that break-even point out to 30 or more nights in year one.
@@ -106,5 +102,7 @@ There are no formal blackout dates on TT-owned properties for Elite members, but
 ---
 
 Whether a Thousand Trails membership pencils out depends on the traveler's route, rig size, and camping style, and no answer is possible without knowing those details. But for anyone who has read this far and is doing math on 50 or more nights a year at mid-range campgrounds with hookups, it's probably worth at least pricing out a resale membership and laying the planned route over the park map. The answer will become obvious pretty fast. And if the parks on that map look thin, save the money.
+
+---
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

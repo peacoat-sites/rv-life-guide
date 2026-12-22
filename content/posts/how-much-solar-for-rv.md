@@ -114,10 +114,6 @@ A [surge protector](https://www.amazon.com/s?k=rv+surge+protector&tag=contentpor
 
 ## Roof Space, Portable Panels, and Real-World Constraints
 
-## Sources
-
-- [Los Muertos Crew](https://www.pexels.com/@cristian-rojas)
-
 Math says you need 3,000 watts. Your roof holds 1,800 watts. Now what?
 
 A standard RV roof yields somewhere between 15 and 30 square feet of workable panel space after you subtract vents, AC units, antennas, and roof rails. A 400-watt monocrystalline panel runs about 22 square feet. You see how fast roof real estate disappears.
@@ -125,5 +121,7 @@ A standard RV roof yields somewhere between 15 and 30 square feet of workable pa
 **Tilting panel mounts** can increase production 15-25% compared to flat-mounted panels in northern latitudes, especially in winter. If your panels are fixed flat, you're leaving production on the table from November through February.
 
 **A generator as part of the system** is not a failure. A small inverter generator such as a Honda EU2200i, run for 2-3 hours on heavy cloudy days, can top off the batteries faster than a full day of weak sun. Purists will disagree. Purists also run out of power. A generator is a tool, not a crutch, when it's part of a planned system.
+
+---
 
 *Photo: [Los Muertos Crew](https://www.pexels.com/@cristian-rojas) via Pexels*

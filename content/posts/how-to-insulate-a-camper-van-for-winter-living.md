@@ -89,12 +89,8 @@ Good insulation lets your heater run less, which extends its life and saves fuel
 
 ## The One Thing People Almost Always Underspend On
 
-## Sources
-
-- [Thirdman](https://www.pexels.com/@thirdman)
+Get the insulation right the first time and you'll stop thinking about temperature management entirely, which is exactly the point. The van becomes a home instead of a survival challenge, and you can think about where you're going next instead of whether you'll sleep warm tonight.
 
 ---
-
-Get the insulation right the first time and you'll stop thinking about temperature management entirely, which is exactly the point. The van becomes a home instead of a survival challenge, and you can think about where you're going next instead of whether you'll sleep warm tonight.
 
 *Photo: [Thirdman](https://www.pexels.com/@thirdman) via Pexels*

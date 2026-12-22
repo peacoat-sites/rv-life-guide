@@ -107,7 +107,3 @@ A realistic all-in operating cost for a large gas Class A driven 20,000 miles pe
 The point isn't to discourage full-timing. Rather, many people run out of money by month three because they budgeted based on optimistic mpg estimates and underestimated how many fill-ups 25,000 miles requires. Know your number before you go. Recalculate it after your first month on the road. Adjust accordingly. The road is worth it when you've done the math honestly.
 
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*
-
-## Sources
-
-- [cottonbro studio](https://www.pexels.com/@cottonbro)

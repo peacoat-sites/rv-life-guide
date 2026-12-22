@@ -105,10 +105,6 @@ One thing that table can't capture: water and electrical systems are a major var
 
 ## How to Actually Choose: A Practical Framework
 
-## Sources
-
-- [Bryan Mendez](https://www.pexels.com/@lightskiing)
-
 Don't start with the rig. Start with these questions.
 
 **Step 1: Define your use pattern.** Are you full-timing year-round, or weekend tripping 20 times a year? Weekend warriors get more mileage out of a Class B or smaller Class C. Full-timers who work remotely generally need a Class A or larger Class C for the workspace.
@@ -122,5 +118,7 @@ Don't start with the rig. Start with these questions.
 ---
 
 Six years and 90,000 miles have made me a firm believer in one thing: the best RV is the one that matches your actual life, not the aspirational version of your life you have while watching YouTube at 11pm. Talk to people who've lived in the class you're considering for at least a year. Ask them what they'd change. Most of them will tell you something that no dealer ever will.
+
+---
 
 *Photo: [Bryan Mendez](https://www.pexels.com/@lightskiing) via Pexels*

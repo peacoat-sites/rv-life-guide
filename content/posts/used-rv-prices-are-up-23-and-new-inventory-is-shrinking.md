@@ -74,6 +74,6 @@ The market right now is confusing precisely because it has two things happening 
 - [NPA Report Finds Higher Wholesale Prices Slowing in Fall](https://www.rvnews.com/npa-report-finds-higher-wholesale-prices-slowing-in-fall/) (November 2026)
 - [NPA Pre-Owned RV Reports (November 2026)](https://www.npauctions.com/cp/npa-rv-preowned-report) (November 2026)
 - [2026 RV Regulations: What's New for RV Owners and Renters](https://rvshare.com/blog/new-rv-regulations/) (2026)
-- [More States Are Banning RV Sales Next Year](https://www.outdoorrevival.com/tips/more-states-are-banning-rv-sales-next-year-what-you-need-to-know.html) (2025/2026)
+- More States Are Banning RV Sales Next Year (2025/2026)
 
 *Photo: [James Collington](https://www.pexels.com/@james-collington-2147687246) via Pexels*

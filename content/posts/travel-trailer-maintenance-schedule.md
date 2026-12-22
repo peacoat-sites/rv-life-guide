@@ -128,13 +128,6 @@ Roof work at height, electrical changes beyond replacing a fuse, and gas applian
 
 If you can't keep up with the schedule because of time or money, prioritize tires, brakes, roof seals, and the water heater. Those four cover most of the costly failures.
 
-## Sources
-
-- [Tire and Rim Association](https://www.us-tra.org/): Load and inflation tables and guidance on tire age and inspection for trailer tires.
-- [Tire Industry Association](https://www.tireindustry.org/): Consumer guidance on tire aging, date codes, and inspection.
-- [RV Industry Association](https://www.rvia.org/): Industry publications and owner guidance on RV maintenance and safety.
-- [NHTSA Research Report to Congress on Tire Aging (DOT HS 810 799)](https://www.litigationandtrial.com/files/2012/03/Tire_Aging_NHTSA.pdf): Trailer and tire safety guidance, including tire date code and aging information.
-
 ### How often should I replace travel trailer tires?
 
 Most manufacturers and tire makers recommend replacing trailer tires about every 5 to 6 years from their date of manufacture, even if the tread looks good. Check the four-digit DOT code on the sidewall to find the production date.
@@ -154,3 +147,10 @@ No. Roofs can leak while parked, especially after storms, hail, or heavy snow. A
 ### What does a basic travel trailer maintenance budget look like?
 
 A common planning figure is $800 to $2,000 per year for routine upkeep and small repairs, though older trailers, heavy use, or full-time living can push it higher. Tires and brakes are usually the largest single items.
+
+## Sources
+
+- [Tire and Rim Association](https://www.us-tra.org/): Load and inflation tables and guidance on tire age and inspection for trailer tires.
+- [Tire Industry Association](https://www.tireindustry.org/): Consumer guidance on tire aging, date codes, and inspection.
+- [RV Industry Association](https://www.rvia.org/): Industry publications and owner guidance on RV maintenance and safety.
+- [NHTSA Research Report to Congress on Tire Aging (DOT HS 810 799)](https://www.litigationandtrial.com/files/2012/03/Tire_Aging_NHTSA.pdf): Trailer and tire safety guidance, including tire date code and aging information.

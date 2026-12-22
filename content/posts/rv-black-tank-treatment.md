@@ -100,11 +100,6 @@ Where I'd push back on conventional wisdom: the obsessive focus on tissue type m
 
 ## A few things worth knowing in year one
 
-## Sources
-
-- [Camco's basic tank sensor cleaning solution](https://amzn.to/3fake)
-- [Ana Benet](https://www.pexels.com/@ana-benet)
-
 Don't use bleach in your black tank. I know it sounds like a good cleaner. It damages the seals, degrades sensors faster, and kills the biological activity you want if you're using enzyme treatments.
 
 Also, if you're in a humid, warm climate, odor rises through the toilet itself when the tank is sitting stagnant. This isn't a treatment failure, it's a venting issue. Make sure your roof vent cap is clear and functioning. Some people add a 360 Siphon vent cap (about $30 on Amazon) and report real improvement. I have one on my current rig and it made a noticeable difference during hot Texas summers.
@@ -112,5 +107,11 @@ Also, if you're in a humid, warm climate, odor rises through the toilet itself w
 ---
 
 Black tank management is 80% water and discipline, and maybe 20% product choice. Get the basics right and you will almost never have a problem. Skip them and no product on the market will bail you out.
+
+## Sources
+
+- [Camco's basic tank sensor cleaning solution](https://amzn.to/3fake)
+
+---
 
 *Photo: [Ana Benet](https://www.pexels.com/@ana-benet) via Pexels*

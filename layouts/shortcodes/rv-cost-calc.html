@@ -232,7 +232,7 @@
     var reg       = parseFloat(document.getElementById('rvc-reg').value)       || 0;
     var maint     = parseFloat(document.getElementById('rvc-maint').value)     || 0;
     var storageMo = parseFloat(document.getElementById('rvc-storage').value)   || 0;
-    var nights    = parseFloat(document.getElementById('rvc-nights').value)    || 60;
+    var nights    = Math.max(0, parseFloat(document.getElementById('rvc-nights').value) || 0);
     var campsite  = parseFloat(document.getElementById('rvc-campsite').value)  || 0;
     var miles     = parseFloat(document.getElementById('rvc-miles').value)     || 0;
     var fuelPrice = parseFloat(document.getElementById('rvc-fuelprice').value) || 3.80;
@@ -298,9 +298,7 @@
 
     /* --- Total cost --- */
     var totalOp    = annualOp * ownYrs;
-    var totalCost  = down + interestOverOwn + totalOp + totalDeprec;
-    /* (down + remaining principal at sale is offset by resale; we count interest + op + depreciation) */
-    /* Simpler user-friendly view: cash paid out = interest + operating + depreciation loss */
+    var totalCost  = interestOverOwn + totalOp + totalDeprec;
     var costPerNight = nights > 0 ? totalCost / ownYrs / nights : 0;
 
     /* --- Render --- */
@@ -312,8 +310,7 @@
     document.getElementById('rvc-r-total-label').textContent = 'over ' + ownYrs + ' year' + (ownYrs>1?'s':'');
     document.getElementById('rvc-r-night').textContent   = nights > 0 ? fmt(costPerNight) : 'N/A';
 
-    var callout = 'At ' + fmt(costPerNight) + '/night all-in total cost, compared to renting an RV ($150–300/night) or a hotel — the math depends heavily on how often you use it.';
-    if(type === 'classA') callout += ' Class A motorhomes typically run $14,000–20,000/year in total ownership costs.';
+    var callout = nights > 0 ? 'That works out to ' + fmt(costPerNight) + ' a night, counting loan interest, running costs and lost resale value. Compare it with a rental quote for the same nights: more nights a year brings it down fast.' : 'You entered 0 nights, so there is no cost per night to show.';
     document.getElementById('rvc-callout').textContent = callout;
 
     document.getElementById('rvc-results').style.display = 'block';

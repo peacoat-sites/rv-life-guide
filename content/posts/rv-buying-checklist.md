@@ -79,15 +79,6 @@ For used RVs especially, hiring a professional RV inspector through NRVIA (Natio
 | Hidden problems | Possible factory defects | Possible deferred maintenance |
 | Customization | You choose options | You take what's there |
 
-| Factor | New RV | Used RV (3-7 years old) |
-|---|---|---|
-| Price | Full retail, often 20-30% negotiable | 30-50% below original MSRP common |
-| Warranty | Manufacturer warranty (1-2 years typically) | Usually none, or limited dealer warranty |
-| Known history | Unknown until you drive it | Ideally obtainable from seller |
-| Depreciation risk | Steep in first 2-3 years | Already absorbed by previous owner |
-| Hidden problems | Possible factory defects | Possible deferred maintenance |
-| Customization | You choose options | You take what's there |
-
 The smart default for most buyers is a used unit that's 3 to 5 years old with a documented service record, rather than a new one. The first owner eats the depreciation and discovers the factory defects. You get the rig after the worst surprises are already sorted, at a price that makes more sense. The exception is if you want to choose your own options or need a full manufacturer warranty, in which case new can justify the premium.
 
 ## The Gear That Should Be in Any RV Before You Move It
@@ -104,10 +95,6 @@ If you're adding solar or planning to, a **battery monitor** like the Victron Sm
 
 ## Negotiating the Deal and Avoiding Dealer Traps
 
-## Sources
-
-- [Kampus Production](https://www.pexels.com/@kampus)
-
 Dealers mark up RVs aggressively. MSRP is not a real number; it's a starting point for a conversation.
 
 For new units, figure out the dealer's invoice price if you can, either through NADA guides or by calling multiple dealers for competing quotes. Offer 15-20% below MSRP to start and work up slowly. If they won't budge past 10% off MSRP, walk out. There is always another dealer.
@@ -121,5 +108,7 @@ Watch for these specific finance office moves:
 - **Financing through the dealer:** Always come with pre-approval from your own bank or credit union. Dealer financing is a profit center. Your pre-approval gives you negotiating power.
 
 Go slow. The right unit for your situation is out there, and the used market is large enough that you don't have to settle or rush. Consider the hypothetical couple who rushed a purchase and then paid thousands in repairs within weeks. An extra week of homework and $500 for a professional inspection would have saved them the worst month of their RV lives. Don't skip the checklist.
+
+---
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

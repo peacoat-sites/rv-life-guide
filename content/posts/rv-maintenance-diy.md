@@ -103,9 +103,3 @@ Leveling blocks deserve a mention here too. Properly leveling your rig isn't jus
 ---
 
 *Photo: [Peter Dyllong](https://www.pexels.com/@peter-dyllong-2158803154) via Pexels*
-
----
-
-## Sources
-
-- [Peter Dyllong](https://www.pexels.com/@peter-dyllong-2158803154)

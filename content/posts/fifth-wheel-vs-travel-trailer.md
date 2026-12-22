@@ -59,18 +59,6 @@ Before you buy anything, find your tow vehicle's Tow Vehicle Buyers Guide on the
 
 ## Floor Plans, Livability, and Full-Time Living
 
-| Factor | Travel Trailer | Fifth Wheel |
-|---|---|---|
-| Tow vehicle required | SUV, half-ton, or larger | Three-quarter ton or one-ton pickup |
-| Average new cost | $20K to $55K | $45K to $100K+ |
-| Hitch complexity | Moderate | High (bed mount, short-bed adapter possibly needed) |
-| Stability while towing | Good with proper hitch setup | Excellent |
-| Floor plan variety | Very wide range | Wide range, typically better separation |
-| Ease of hitching up | 15 to 30 minutes for beginners | 5 to 15 minutes once experienced |
-| Solo hitching | Challenging without cameras/guides | Easier with practice |
-| Usable truck bed space | Full bed available | Significantly reduced |
-| Full-time livability | Good to very good | Very good to excellent |
-
 Weekend camping? This matters less. Living in the rig full-time? It matters a lot.
 
 Fifth wheels win on usable space in most floor plans. That raised bedroom creates real separation from the living area, which matters enormously if you're working from the road, have kids, or simply want privacy at 7 a.m. when your partner is still sleeping. The main living area often gets a higher ceiling, making the space feel less claustrophobic.
@@ -109,10 +97,6 @@ If you're going solar, which is worth evaluating for any serious RV use, fifth w
 
 ## How to Actually Decide
 
-## Sources
-
-- [Ellie Burgin](https://www.pexels.com/@ellie-burgin-1661546)
-
 Stop looking at floor plans online and answer these three questions honestly.
 
 What do you already own or plan to buy as a tow vehicle? If you drive a Ford Expedition or a half-ton Ram 1500, you're probably in travel trailer territory unless you're budgeting for a new truck. If you already have a diesel F-250 or Ram 2500, a fifth wheel becomes financially reasonable.
@@ -120,5 +104,7 @@ What do you already own or plan to buy as a tow vehicle? If you drive a Ford Exp
 How long will you use it at a stretch? Weekend trips and two-week vacations work beautifully in a well-chosen travel trailer. Full-timing for months or years, especially with another person, makes the space separation and stability of a fifth wheel more valuable over time.
 
 Nobody tells you before you buy that the first rig is often the learning rig. You figure out what you actually need after six months of living in something that's almost right. If there's any way to rent both a fifth wheel and a travel trailer for a few days each before committing, do it. A $400 rental can save you a $15,000 mistake. Take notes. Notice what annoys you at 6 a.m. That's the stuff that matters.
+
+---
 
 *Photo: [Ellie Burgin](https://www.pexels.com/@ellie-burgin-1661546) via Pexels*

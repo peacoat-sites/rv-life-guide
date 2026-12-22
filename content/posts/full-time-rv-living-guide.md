@@ -120,10 +120,6 @@ A [surge protector rated for RV use](https://www.amazon.com/s?k=progressive+indu
 
 ## The Emotional Reality: What They Don't Tell You in the Facebook Groups
 
-## Sources
-
-- [Kampus Production](https://www.pexels.com/@kampus)
-
 Full-time RV life can be incredibly lonely. This is the thing that catches people off guard more than any mechanical breakdown or budget overrun. When you leave your geographic community, you leave your doctor, your dentist, your friends of 15 years, your favorite coffee shop, the neighbor whose name you barely knew but who still represented continuity. You don't replace all of that quickly.
 
 The first six months are frequently the hardest. You're learning your rig, learning campsite etiquette, learning to navigate with an oversized vehicle, and processing a major life transition simultaneously. Expect a low point around the three-month mark, when the novelty fades and the loss of your old routines sinks in. That's not failure. That's recalibration.
@@ -137,5 +133,7 @@ And protect your relationship, if you have one. This lifestyle amplifies everyth
 ---
 
 Full-time life can still deliver mornings that take your breath away. Picture coffee outside your trailer at sunrise at a place like Chiricahua National Monument in Arizona, in an empty campground with absolute silence, the kind of stillness that's impossible to explain to someone who hasn't felt it. That part is real. So is the repair bill that can arrive soon after. Say an axle repair runs $2,300 (an example figure) just two weeks later. Both of those things are the full truth of this life, and you deserve to know both before you sign anything.
+
+---
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

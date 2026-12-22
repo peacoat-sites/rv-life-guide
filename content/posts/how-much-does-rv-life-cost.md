@@ -149,7 +149,3 @@ A few line items matter most when planning for retirement:
 - **Repairs:** Budget 1% to 2% of the rig's value per year, and plan toward the high end for a used rig.
 
 For a fixed income, the fixed baseline before fuel and food is $1,200 to $2,000 for one person or $1,800 to $3,000 for a couple. Leave room for months that run well above average when a repair like a slide fix lands. Tracking a full year of real spending is the best way to confirm the number.
-
-## Sources
-
-- [Viktoria B.](https://www.pexels.com/@viktoriab)

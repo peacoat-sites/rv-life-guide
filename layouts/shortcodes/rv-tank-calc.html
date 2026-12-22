@@ -59,10 +59,10 @@
 <style>@media(max-width:560px){.rv{font-size:1.4rem}}</style>
 <script>
 function rvCalc(){
-  var fresh=parseFloat(document.getElementById('rv-fresh').value)||60;
-  var gray=parseFloat(document.getElementById('rv-gray').value)||40;
-  var black=parseFloat(document.getElementById('rv-black').value)||30;
-  var people=parseInt(document.getElementById('rv-people').value)||2;
+  var fresh=Math.max(0,parseFloat(document.getElementById('rv-fresh').value)||0);
+  var gray=Math.max(0,parseFloat(document.getElementById('rv-gray').value)||0);
+  var black=Math.max(0,parseFloat(document.getElementById('rv-black').value)||0);
+  var people=Math.max(1,parseInt(document.getElementById('rv-people').value)||1);
   var showerGal=parseFloat(document.getElementById('rv-shower').value);
   var toiletPerPersonPerDay=parseFloat(document.getElementById('rv-toilet').value);
   // Water usage

@@ -116,5 +116,3 @@ Look under the trailer for anything dripping that shouldn't be. Check that your 
 ---
 
 *Photo: [Quintin Gellar](https://www.pexels.com/@quintingellar) via Pexels*
-
----

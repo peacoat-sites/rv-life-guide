@@ -42,5 +42,3 @@ Beyond navy showers, the practices that make the biggest difference: use paper p
 If you have a gray tank issue before your fresh water runs out, you can drain gray into a portable container for disposal, extending your stay without moving the rig. We carry a 15-gallon blue portable tank for exactly this situation.
 
 Water management is the skill that separates the campers from the boondockers. Once you understand your rig's actual numbers and build the habits around them, you can stay off-grid longer and with far less stress.
-
-Cody and Brenna Pierce have been full-time in their fifth wheel since 2019 and write about the real logistics of RV life at RV Life Guide.

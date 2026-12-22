@@ -119,5 +119,3 @@ For a complete picture of what full-time RV life involves, the [full-time RV liv
 ---
 
 Choosing your domicile state isn't glamorous, but it's one of the most important decisions you'll make as a full-timer. A few hours of research and one trip to the right DMV can save you thousands of dollars every year. Get this right early, document your choices carefully, and the rest of the administrative side of full-time RV life gets a lot simpler.
-
----

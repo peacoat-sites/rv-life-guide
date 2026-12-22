@@ -133,5 +133,3 @@ I'd also keep a bottle of Dicor Lap Sealant on hand for any tiny gaps that devel
 ---
 
 *Photo: [Stephen Pierce](https://www.pexels.com/@iheartmultimedia) via Pexels*
-
----

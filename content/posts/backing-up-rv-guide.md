@@ -140,10 +140,6 @@ Consider a wireless rear camera system with a dedicated monitor if your factory 
 
 ## Common Backing Mistakes and How to Stop Making Them
 
-## Sources
-
-- [Osmany Mederos](https://www.pexels.com/@osmany-mederos-211956483)
-
 **Overcorrecting the trailer.** Small steering inputs. The trailer multiplies every movement. If you're making big wheel corrections, you're already behind. Think of steering the tow vehicle's rear axle, not the trailer.
 
 **Waiting too long to pull forward and reset.** Pride is expensive. If your angle is bad at 20 feet out, it won't fix itself in the final 10. Pull forward, reset your entry angle, try again. Nobody's judging. Well, some campground neighbors are, but they've all been there.
@@ -157,5 +153,7 @@ Consider a wireless rear camera system with a dedicated monitor if your factory 
 ---
 
 Backing skill tends to determine success for new full-timers more than mechanical knowledge or route planning: the ability to put the rig where it needs to go, calmly, without an audience of concerned neighbors. It gets better with deliberate practice faster than most people expect. Set up a cone course in an empty parking lot once a month for three months and you'll be more capable than 80% of the rigs you'll share campgrounds with. The physics don't change. Your feel for them does.
+
+---
 
 *Photo: [Osmany Mederos](https://www.pexels.com/@osmany-mederos-211956483) via Pexels*

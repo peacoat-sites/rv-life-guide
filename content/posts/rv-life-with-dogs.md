@@ -94,11 +94,6 @@ One more thing: not everyone likes dogs. Even friendly, quiet dogs. Some campgro
 
 ## Keeping a Dog Safe Inside a Moving Rig
 
-## Sources
-
-- [Chewy's Connect With a Vet](https://www.chewy.com)
-- [Oliver Wagenblatt](https://www.pexels.com/@oliver-wagenblatt-238537059)
-
 This is where something slightly unpopular needs saying: most full-timers don't properly restrain their dogs while driving.
 
 A dog loose in the cab or passenger seat is a projectile in a collision. A 65-lb dog hits at roughly 2,600 lbs of force in a 40mph crash. That figure comes from the Center for Pet Safety's crash testing research. It's comfortable to have a dog next to you, and most drives go fine. But.
@@ -110,5 +105,11 @@ For cats, always a carrier. Cats loose in a moving vehicle are a different categ
 ---
 
 Most dogs adjust to life on the road better than people expect. The adjustment most people underestimate is their own: learning to build a dog's whole world around your schedule, your parking spots, your decisions about where to go and when. That's the weight of it. It's also, in a strange way, the best part.
+
+## Sources
+
+- [Chewy's Connect With a Vet](https://www.chewy.com)
+
+---
 
 *Photo: [Oliver Wagenblatt](https://www.pexels.com/@oliver-wagenblatt-238537059) via Pexels*

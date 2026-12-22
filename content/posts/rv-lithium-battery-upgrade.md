@@ -57,15 +57,6 @@ Here's what to look for specifically:
 
 ## The Real Cost Breakdown: Sticker Price vs. Lifetime Value
 
-| Factor | AGM (200Ah bank) | Lithium (200Ah bank) |
-|---|---|---|
-| Upfront cost | $300-$400 | $700-$1,400 |
-| Usable capacity | ~100Ah | ~180-190Ah |
-| Cycle life | 300-500 cycles | 2,000-5,000 cycles |
-| Weight | ~120 lbs | ~50-60 lbs |
-| Replacement frequency | Every 3-5 years | Every 10+ years |
-| 10-year total cost (est.) | $900-$1,200 | $700-$1,400 |
-
 The upfront cost of lithium batteries stops a lot of people cold, and that reaction is understandable. A quality 100Ah LiFePO4 battery runs $300 to $700 depending on brand and features. A comparable AGM might cost $150 to $200. On paper, lithium costs twice as much or more.
 
 But here's where the math shifts.

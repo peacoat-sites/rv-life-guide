@@ -53,15 +53,6 @@ If you're in an area with propane infrastructure and you already carry tanks, a 
 
 ## Sizing Your Generator: The Math You Actually Need to Do
 
-| Appliance | Running Watts | Starting Watts |
-|---|---|---|
-| 13,500 BTU AC | 1,500W | 3,200W |
-| Refrigerator (electric) | 150W | 400W |
-| Microwave (1,000W unit) | 1,000W | 1,200W |
-| Lighting/outlets | 200W | 200W |
-| Water pump | 50W | 150W |
-| **Total** | **2,900W** | **5,150W** |
-
 Most websites gloss over the part that actually bites people. Here it is uncovered.
 
 Every motor in your RV, specifically your air conditioner compressor, pulls significantly more power when it starts than when it runs. That spike is called starting watts (or surge watts), and it's what determines whether your generator handles your AC or trips a breaker at a critical moment.

@@ -118,9 +118,3 @@ Regardless of which category you buy, a few pieces of equipment make daily life 
 The RV market throws a lot of terminology at you fast, and dealerships aren't always motivated to match you with the right unit instead of the most profitable one on the lot. Take your time. Rent a few different types before you buy. Most rental platforms offer Class C motorhomes, travel trailers, and vans for a few hundred dollars a weekend. What feels exciting in a showroom feels very different after three days of living in it. The right rig for you is out there, but it's worth being honest with yourself about how you'll actually use it before you sign anything.
 
 *Photo: [Wolfgang Weiser](https://www.pexels.com/@wolfgang-weiser-467045605) via Pexels*
-
----
-
-## Sources
-
-- [Wolfgang Weiser](https://www.pexels.com/@wolfgang-weiser-467045605)

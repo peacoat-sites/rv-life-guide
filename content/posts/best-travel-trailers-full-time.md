@@ -41,7 +41,7 @@ Insulation matters way more than people expect. A 4-season trailer, meaning encl
 
 Listing 20 options doesn't help. Here are the trailers that consistently come up in [full-timer communities](/full-time-rv-living-guide/) for real reasons.
 
-**Grand Design Reflection 337RLS** sits near the top of most full-timer lists. The build quality is noticeably better than competitors in its price range, roughly $55,000 to $65,000 new. The rear living room layout gives you actual couch space facing a proper entertainment center, and the bedroom fits a king-size residential mattress. Storage underneath is generous. The insulation package handles three seasons well; four-season use requires their Cold Weather Package, which you should spec at purchase.
+**Grand Design Reflection 337RLS** is a fifth wheel, not a travel trailer, so it needs a pickup with a bed hitch. It's here because so many full-timers consider it. The build quality is noticeably better than competitors in its price range, roughly $55,000 to $65,000 new. The rear living room layout gives you actual couch space facing a proper entertainment center, and the bedroom fits a king-size residential mattress. Storage underneath is generous. The insulation package handles three seasons well; four-season use requires their Cold Weather Package, which you should spec at purchase.
 
 **Keystone Montana 3855BR** is a [fifth wheel](/fifth-wheel-vs-travel-trailer/). A travel trailer may have been the original goal, but leaving it out would be an omission. For anyone with a pickup capable of pulling a fifth wheel, the Montana's bunkhouse layout is the closest thing to a stick-built floor plan available on wheels.
 
@@ -55,19 +55,12 @@ Budget-conscious full-timers often land on the **Forest River Flagstaff Micro Li
 
 | Trailer | MSRP (approx.) | GVWR | Insulation | Fresh Tank | Gray/Black Tanks | Build Material |
 |---|---|---|---|---|---|---|
-| Grand Design Reflection 337RLS | $58,000 | 13,995 lbs | R-7+ walls | 58 gal | 78/40 gal | Laminate/composite |
+| Grand Design Reflection 337RLS (fifth wheel) | $58,000 | 13,995 lbs | R-7+ walls | 58 gal | 78/40 gal | Laminate/composite |
 | Lance 2465 | $50,000 | 7,724 lbs | R-7 walls | 52 gal | 72/38 gal | Aluminum frame |
 | Airstream Classic 33FB | $120,000 | 10,000 lbs | R-8+ | 40 gal | 74/40 gal | Riveted aluminum |
 | Keystone Cougar 22RBS | $38,000 | 7,716 lbs | R-11 ceiling | 44 gal | 60/30 gal | Wood/aluminum |
 
 Here's a direct comparison of four popular full-timer travel trailers. Prices are approximate MSRP; negotiate hard, especially at end of quarter.
-
-| Trailer | MSRP (approx.) | GVWR | Insulation | Fresh Tank | Gray/Black Tanks | Build Material |
-|---|---|---|---|---|---|---|
-| Grand Design Reflection 337RLS | $58,000 | 13,995 lbs | R-7+ walls | 58 gal | 78/40 gal | Laminate/composite |
-| Lance 2465 | $50,000 | 7,724 lbs | R-7 walls | 52 gal | 72/38 gal | Aluminum frame |
-| Airstream Classic 33FB | $120,000 | 10,000 lbs | R-8+ | 40 gal | 74/40 gal | Riveted aluminum |
-| Keystone Cougar 22RBS | $38,000 | 7,716 lbs | R-11 ceiling | 44 gal | 60/30 gal | Wood/aluminum |
 
 A few things stand out: fresh water tank size matters enormously if you dry camp frequently. The Airstream's 40-gallon tank is surprisingly small for a $120,000 unit. The Cougar's R-11 ceiling insulation number looks great until you realize the walls are thinner, so don't read that number in isolation. GVWR directly affects your tow vehicle requirements, and that's where people get blindsided.
 

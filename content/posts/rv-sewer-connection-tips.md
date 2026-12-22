@@ -115,10 +115,6 @@ Backflow is less common but worth knowing about. If a heavy rainstorm fills the 
 
 ## Comparison: Dump Station vs. Full-Hookup Sewer Connection
 
-## Sources
-
-- [Marta Wave](https://www.pexels.com/@marta-wave)
-
 | Factor | Dump Station | Full-Hookup Site |
 |---|---|---|
 | Cost | Typically $5-$20 per use, or included with stay | Included with site; sites cost $10-$30 more per night |
@@ -133,5 +129,7 @@ Neither option is strictly better. My first three years were almost entirely dum
 ---
 
 Eight years in, sewer connections are so routine they take me less than ten minutes. But that comfort came from learning the right sequence early, buying one good hose instead of three cheap ones, and respecting the closed-black-valve rule even when it felt inconvenient. The people I see struggling at campgrounds are almost always dealing with equipment that was never adequate or habits that were never corrected. Get the foundation right once, and this becomes the least interesting part of your day, which is exactly what it should be.
+
+---
 
 *Photo: [Marta Wave](https://www.pexels.com/@marta-wave) via Pexels*

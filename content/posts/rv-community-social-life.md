@@ -29,7 +29,7 @@ faqs:
 
 Most people picture RV social life as a bunch of retirees in lawn chairs waving at each other from across a campground. That image isn't wrong, exactly. But it's about 20% of the story.
 
-I'll be honest: before I moved into my rig full-time in 2018, I was terrified of the isolation. I'd read enough Reddit threads about solo travelers eating dinner alone in a Walmart [parking lot](/rv-parking-lot-tips/) to convince myself this lifestyle was a lonely one. What actually happened was the opposite. Within six months on the road, I had a tighter social circle than I'd had in years of apartment living in Columbus, Ohio. That surprised me enough that I started paying attention to *why*, and what makes the difference between RVers who plug into genuine community and those who feel like they're disappearing.
+I'll be honest: before I moved into my rig full-time in 2018, I was terrified of the isolation. I'd read enough Reddit threads about solo travelers eating dinner alone in a Walmart [parking lot](/) to convince myself this lifestyle was a lonely one. What actually happened was the opposite. Within six months on the road, I had a tighter social circle than I'd had in years of apartment living in Columbus, Ohio. That surprised me enough that I started paying attention to *why*, and what makes the difference between RVers who plug into genuine community and those who feel like they're disappearing.
 
 The social architecture of this life is genuinely unusual. It doesn't work like neighborhoods or offices. It takes some deliberate effort, a little vulnerability, and knowing where to look.
 

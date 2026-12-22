@@ -99,11 +99,6 @@ Our article on [how much RV life actually costs](/how-much-does-rv-life-cost/) p
 
 ## Common Pitfalls and How to Avoid Them
 
-## Sources
-
-- [Maria Sablina](https://www.pexels.com/@maria-sablina-2159246562)
-
-
 The process is straightforward. People still mess it up.
 
 **Using a P.O. box.** DMV won't take it. You need a real street address from a mail forwarding service. Confirm with them that the format works for South Dakota DMV before signing up.
@@ -115,5 +110,7 @@ The process is straightforward. People still mess it up.
 **Thinking one trip lasts forever.** You'll renew your license and registration periodically. South Dakota licenses are good for five years. Renewals can happen remotely most of the time, but Real ID updates eventually require a visit.
 
 **Skipping the insurance update.** Drive an RV registered in South Dakota while your insurance is still tied to your old state address, and you could have coverage problems. Update them the day your registration changes.
+
+---
 
 *Photo: [Maria Sablina](https://www.pexels.com/@maria-sablina-2159246562) via Pexels*

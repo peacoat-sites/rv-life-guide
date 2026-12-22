@@ -143,9 +143,3 @@ Getting a [used vs. new RV comparison](/new-vs-used-rv-buying/) is worth your ti
 RV maintenance isn't a mystery. It doesn't have to be a financial nightmare. It rewards preparation, consistency, and a willingness to learn. The owners who enjoy this lifestyle for years without drama are almost always the ones who treat their rig like the complex, expensive, livable machine it actually is. A Saturday morning on the roof with a tube of Dicor is more enjoyable than a week waiting at a dealership service bay. Start building those habits now and your future self will be grateful.
 
 *Photo: [AI25.Studio Studio](https://www.pexels.com/@ai25studioai) via Pexels*
-
----
-
-## Sources
-
-- [AI25.Studio Studio](https://www.pexels.com/@ai25studioai)

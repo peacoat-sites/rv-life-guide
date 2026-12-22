@@ -86,11 +86,6 @@ None of this replaces a good membership if you want hookups or amenities. But if
 
 ## Building a Stack That Actually Works
 
-## Sources
-
-- [you still need one of those](https://amzn.to/3surge)
-- [Tom Fisk](https://www.pexels.com/@tomfisk)
-
 A sensible stack looks like this: Passport America ($44), Harvest Hosts + Boondockers Welcome bundle ($119), and Escapees ($49). Total: $212/year. Thousand Trails only makes sense if your route keeps you near its parks. Good Sam is worth keeping only for occasional Camping World parts runs.
 
 That $212 stack can save $3,000-4,000 annually compared to paying full rates at comparable parks, bringing camping costs down to around $400-500 per month instead of $900+.
@@ -103,6 +98,10 @@ At $212 a year, memberships can be among the best-returning line items in an RV 
 
 *(This article contains affiliate links. RV Life & Van Living may earn a commission on qualifying purchases at no extra cost to you.)*
 
-*Photo: [Tom Fisk](https://www.pexels.com/@tomfisk) via Pexels*
+## Sources
+
+- [you still need one of those](https://amzn.to/3surge)
 
 ---
+
+*Photo: [Tom Fisk](https://www.pexels.com/@tomfisk) via Pexels*

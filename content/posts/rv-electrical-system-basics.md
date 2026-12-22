@@ -63,11 +63,6 @@ Monitoring matters more than people expect. A battery monitor (Victron's BMV-712
 
 Some people get comfortable with a plug-in setup and never think about any of this. That's fine if you stay on full hookups and never run heavy appliances at once. If you dry camp, run a fridge on 12V, or want to use the air conditioner in July, the work above is not optional.
 
-## Sources
-
-- [NFPA 1192, Standard on Recreational Vehicles](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192): National Fire Protection Association standard covering RV electrical systems and wiring.
-- [RVIA (RV Industry Association)](https://www.rvia.org): Trade association whose standards for RV construction, including electrical, are widely referenced.
-
 ### Is a 30 amp or 50 amp RV better?
 
 Neither is better in the abstract. A 50 amp rig can run air conditioning and a microwave together and handles larger loads, but it costs more and needs a 50 amp pedestal. A 30 amp rig is cheaper and works fine for most people who manage their loads.
@@ -87,3 +82,8 @@ Yes, because the risk is at the campground, not the rig. Bad pedestals affect ne
 ### Can I charge lithium batteries in cold weather?
 
 Most lithium batteries won't charge below about 32°F without built-in heating or low-temperature protection. Check the battery's specifications before buying, and keep the battery compartment warm if you camp in freezing conditions.
+
+## Sources
+
+- [NFPA 1192, Standard on Recreational Vehicles](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192): National Fire Protection Association standard covering RV electrical systems and wiring.
+- [RVIA (RV Industry Association)](https://www.rvia.org): Trade association whose standards for RV construction, including electrical, are widely referenced.

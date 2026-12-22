@@ -63,7 +63,7 @@ Before you call anyone, spend twenty minutes doing this yourself. Seriously. You
 
 **Step 5: Listen at startup.** Does it hum and then click off? That's almost always the start capacitor. Does it start but run weakly? Run capacitor or coils. Does it start normally but blow warm air? Refrigerant issue or a failed reversing valve (on heat pump models).
 
-A scenario that plays out constantly: reader in a Phoenix Walmart [parking lot](/rv-parking-lot-tips/), AC runs but won't get below 78°F, thermostat set to 68°F. Diagnostic: roof shroud pulled, condenser coil completely blocked with debris from driving through New Mexico scrubland. Action: coil cleaner, soft brush, let it drain twenty minutes. Result: unit cooling to 69°F within the hour, zero parts cost.
+A scenario that plays out constantly: reader in a Phoenix Walmart [parking lot](/), AC runs but won't get below 78°F, thermostat set to 68°F. Diagnostic: roof shroud pulled, condenser coil completely blocked with debris from driving through New Mexico scrubland. Action: coil cleaner, soft brush, let it drain twenty minutes. Result: unit cooling to 69°F within the hour, zero parts cost.
 
 ## Repair vs. Replace: The Real Numbers
 

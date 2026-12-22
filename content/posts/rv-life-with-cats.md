@@ -27,7 +27,7 @@ faqs:
     a: "If your cat will tolerate it, yes, it's worth the training investment. The Rabbitgoo Cat Harness ($19-$23) is genuinely escape-resistant in a way that standard H-style harnesses are not. I trained Miso to a harness over about three weeks using treat-based counter-conditioning. Ramen refuses categorically and I've accepted that. Not every cat gets there."
 ---
 
-Three cats. One 32-foot [fifth wheel](/how-to-back-up-a-fifth-wheel-for-beginners/). A February windstorm outside Amarillo that knocked out the shore power for six hours. That was the night I found out exactly how my cats felt about generator noise, and the answer was: not well.
+Three cats. One 32-foot [fifth wheel](/fifth-wheel-vs-travel-trailer/). A February windstorm outside Amarillo that knocked out the shore power for six hours. That was the night I found out exactly how my cats felt about generator noise, and the answer was: not well.
 
 I've been living in RVs full-time since 2018, and for almost all of that time I've shared the space with at least two cats. Right now I have three, a pair of bonded tabbies named Miso and Ramen, and a very opinionated tortoiseshell named Pickles who I picked up from a shelter in Tucson in 2021. I've done the research, made the dumb mistakes, spent the money, and talked to probably a hundred other RVers who travel with cats. What I know now is genuinely different from what I thought I knew when I started.
 

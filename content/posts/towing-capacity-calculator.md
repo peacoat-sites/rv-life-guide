@@ -112,11 +112,6 @@ People who skip the calculator, or use it carelessly, tend to make the same pred
 
 ## Gear That Makes the Process Easier
 
-## Sources
-
-- [Tom Jackson](https://www.pexels.com/@tom-jackson-1238161)
-
-
 A few specific tools can make towing capacity calculations less abstract and more actionable.
 
 A **tongue weight scale** removes the guesswork from one of the most underestimated numbers in the calculation. The Weigh Safe hitch ball mount is popular among fifth wheel and travel trailer owners because it shows tongue weight in real time as you load up.
@@ -130,5 +125,7 @@ If you're still sorting out which RV type actually fits your situation and tow v
 ---
 
 Getting the numbers right before you buy isn't obsessive. It's just smart. A towing capacity calculator won't tell you which RV to fall in love with, but it will tell you whether you can safely get it home. Run the numbers first. Then go shopping.
+
+---
 
 *Photo: [Tom Jackson](https://www.pexels.com/@tom-jackson-1238161) via Pexels*

@@ -72,14 +72,6 @@ The best van for full-time living depends heavily on your budget, your travel st
 | Coachmen Beyond 22D | Ford Transit | $100K-$120K | Budget-conscious full-timers | Less premium feel |
 | Thor Sequence | Ram ProMaster | $110K-$130K | First-time buyers wanting value | Thor quality control history |
 
-| Van | Platform | Est. MSRP | Best For | Watch Out For |
-|---|---|---|---|---|
-| Winnebago Travato 59K | Ram ProMaster | $120K-$145K | Boondockers, solar-focused users | Tighter bathroom than some |
-| Airstream Interstate 24X | Mercedes Sprinter | $175K-$220K | Quality-first buyers, campground users | Price, some Sprinter repair costs |
-| Pleasure-Way Ontour | Mercedes Sprinter | $155K-$180K | Couples who want clever design | Thin dealer network |
-| Coachmen Beyond 22D | Ford Transit | $100K-$120K | Budget-conscious full-timers | Less premium feel |
-| Thor Sequence | Ram ProMaster | $110K-$130K | First-time buyers wanting value | Thor quality control history |
-
 Sit in every van you're seriously considering for a full 24 hours if you can. Dealers hate this request. Ask anyway. What feels fine for 20 minutes feels very different at 11 PM when you're tired, it's raining, and you're trying to set up your bed.
 
 ---

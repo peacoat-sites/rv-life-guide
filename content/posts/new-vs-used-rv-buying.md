@@ -57,19 +57,6 @@ Before you buy any used RV, spend $300 to $600 on an [independent RV inspection]
 
 ## A Side-by-Side Comparison
 
-| Factor | New RV | Used RV (3-7 years old) |
-|---|---|---|
-| Purchase price | Full retail | 30-60% less than original MSRP |
-| Depreciation hit | You absorb it | Previous owner absorbed it |
-| Warranty coverage | Full factory warranty | None, or very limited |
-| Known condition | Pristine (mostly) | Requires thorough inspection |
-| Hidden problems | Less likely, but not impossible | Real risk without inspection |
-| Financing rates | Often 5.99-7.99% (dealer financing) | Can be higher (7-11%) |
-| Customization | Factory order options available | You get what's there |
-| Setup time | May need to add accessories | Often comes with extras |
-| Insuring | Standard rates | Similar, may be slightly lower |
-| Peace of mind | High (short term) | High (after inspection clears it) |
-
 Here's a practical breakdown of the major factors, honest and without spin:
 
 | Factor | New RV | Used RV (3-7 years old) |
@@ -109,10 +96,6 @@ If you're leaning used, here's how to approach it without making an expensive mi
 
 ## Financing and Total Cost of Ownership
 
-## Sources
-
-- [Anton Massalov](https://www.pexels.com/@antonhansenphotography)
-
 People focus on the monthly payment. That's the mistake.
 
 RV loans carry higher interest rates than mortgage loans and often longer terms, sometimes 15 to 20 years on expensive units. A $150,000 motorhome at 8 percent over 15 years runs you about $1,430 per month, and you'll pay roughly $107,000 in interest over the life of the loan. That's not a horror story if you're living in the thing full-time (since you're replacing rent), but it's a fact you should stare at before you sign.
@@ -120,5 +103,7 @@ RV loans carry higher interest rates than mortgage loans and often longer terms,
 Used RV financing can be trickier. Some lenders won't finance rigs older than 10 to 15 years, or they'll require a larger down payment. Credit unions often beat dealer financing. It's worth shopping around before you ever set foot on a dealership lot.
 
 Don't forget the ongoing costs: campground fees or memberships, fuel, propane, insurance (figure $1,500 to $3,000 per year for a mid-range motorhome), maintenance (budget 2 to 3 percent of the rig's value annually), and eventually, tires. A set of six tires on a Class A is $2,000 to $4,000 installed. That bill comes every five to seven years whether you want it to or not.
+
+---
 
 *Photo: [Anton Massalov](https://www.pexels.com/@antonhansenphotography) via Pexels*

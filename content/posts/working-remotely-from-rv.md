@@ -96,10 +96,6 @@ Keep a running list of campgrounds where work actually happened. A simple note i
 
 ## The Real Budget: What Nobody Publishes
 
-## Sources
-
-- [Sóc Năng Động](https://www.pexels.com/@soc-nang-d-ng-2150345854)
-
 Here are actual numbers instead of the vague "it depends" answer most articles hide behind.
 
 | Expense Category | Approximate Monthly Cost |
@@ -119,5 +115,7 @@ The number most people underestimate is maintenance. RVs are driven vehicles tha
 ---
 
 The people who make this lifestyle work long-term aren't the ones with the prettiest Instagram accounts. They're the ones who solved the unsexy problems first: power, internet, workspace ergonomics, and a realistic budget. Get those foundations right and the pine trees and mountain light are truly there to enjoy. Get them wrong and the best years go to troubleshooting instead of living.
+
+---
 
 *Photo: [Sóc Năng Động](https://www.pexels.com/@soc-nang-d-ng-2150345854) via Pexels*

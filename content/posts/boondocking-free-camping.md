@@ -47,15 +47,6 @@ Call the local BLM field office before your first trip to any new area. A five-m
 
 ## Power Management: The Real Limiting Factor
 
-| Item | Draw | Hours/Day | Daily Ah |
-|---|---|---|---|
-| 12V fridge | ~4-5A | 24 | 50-60 Ah |
-| Laptop charger | ~4-5A | 4 | 16-20 Ah |
-| Phone charging | ~1A | 4 | 4 Ah |
-| Interior LED lights | ~1-2A | 5 | 5-10 Ah |
-| Water pump | ~5A | 0.5 | 2-3 Ah |
-| **Total** | | | **~77-97 Ah/day** |
-
 Most people end their boondocking trips early for one reason: dead batteries. Not empty water tanks. Not a full gray tank. Dead batteries. If your RV has just the factory setup (usually one or two 100Ah lead-acid batteries), you're working with roughly 50 usable amp-hours before you risk damage. That's not much.
 
 ![A camper van parked alone on open flat land at dawn](/img/heroes/z2-boondocking-free-camping.jpg)
@@ -120,10 +111,6 @@ But boondocking isn't entirely free. You'll use more propane (no electric hookup
 
 ## Choosing the Right RV for Boondocking
 
-## Sources
-
-- [Motor Vehicle Use Maps (MVUM)](https://www.fs.usda.gov/maps)
-
 Not all RVs boondock equally. A 45-foot diesel pusher with residential everything requires serious solar and battery investment. Smaller rigs have a natural advantage.
 
 Class B campervans are probably the best boondocking vehicles available. Compact. Easy to fit into dispersed sites. Small enough that power and water needs stay manageable.
@@ -133,5 +120,11 @@ A well-chosen travel trailer or Class C works excellently too. Look for large fr
 ---
 
 Boondocking rewires how you travel. The places you reach. The quiet you find. The money you keep. It's all real. It does need preparation, the right gear, and willingness to move on when a spot doesn't work. But a week on a quiet mesa or parked beside a mountain stream on free National Forest land changes things. The learning curve pays for itself fast.
+
+## Sources
+
+- [Motor Vehicle Use Maps (MVUM)](https://www.fs.usda.gov/maps)
+
+---
 
 *Photo: [Magda Ehlers](https://www.pexels.com/@magda-ehlers-pexels) via Pexels*

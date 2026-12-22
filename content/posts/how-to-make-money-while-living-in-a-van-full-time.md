@@ -91,11 +91,6 @@ Service businesses are arguably even cleaner: mobile dog grooming, mobile notary
 
 ## The Money Management Part Nobody Talks About Enough
 
-## Sources
-
-- [Coolworks job board](https://www.coolworks.com)
-- [Kampus Production](https://www.pexels.com/@kampus)
-
 Irregular income is psychologically brutal if you're not prepared for it. This is probably the thing I wish someone had explained to me in year one.
 
 The system that's worked for me: keep a "baseline" savings buffer equivalent to three months of your actual expenses, not some theoretical budget. Treat that buffer as untouchable. Every month I earn above baseline, half goes to taxes, a quarter goes to the buffer if it's depleted, and the rest is genuinely free to spend or invest. I use a separate high-yield savings account (currently at Marcus by Goldman Sachs) just for the tax allocation. That way you're never surprised in April.
@@ -105,5 +100,11 @@ Health insurance is the budget line that bites van lifers hardest. If you're sel
 ---
 
 The income picture for van life is genuinely better than it was even five years ago. Remote work infrastructure is real. The tooling for running a one-person business from a parking lot has never been more accessible. The number of people who've done it, written honestly about it, and made mistakes you can learn from keeps growing. What's also true is that it requires more financial discipline than a conventional lifestyle, not less, because nobody is automatically withholding your taxes or forcing you to show up. That part's on you. Most people who make it work long-term are the ones who took the money side as seriously as the adventure side before they left.
+
+## Sources
+
+- [Coolworks job board](https://www.coolworks.com)
+
+---
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

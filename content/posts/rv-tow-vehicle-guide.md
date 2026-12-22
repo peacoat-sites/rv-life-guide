@@ -98,10 +98,6 @@ You'll also want a quality surge protector for your electrical connections at ca
 
 ## Step-by-Step: How to Verify Your Tow Setup Before Every Trip
 
-## Sources
-
-- [Airam Dato-on](https://www.pexels.com/@airamdphoto)
-
 Follow this before you pull out of the driveway, especially if you're new to towing or have changed anything about your load.
 
 1. **Find your truck's actual payload.** Look at the yellow sticker inside the driver's door jamb. This number is specific to your truck's exact build, not the class maximum.
@@ -123,5 +119,7 @@ Twenty minutes. Could save your life.
 ---
 
 Getting the tow vehicle right is one of the most consequential decisions you'll make in your RV journey. The math isn't complicated once you know which numbers to use. Take the time to weigh things properly, understand your limits, and choose a vehicle with a real margin of safety. The campground neighbors you want admiring your setup, not quietly worrying about it.
+
+---
 
 *Photo: [Airam Dato-on](https://www.pexels.com/@airamdphoto) via Pexels*

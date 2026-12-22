@@ -118,10 +118,6 @@ If a site is frustrating you, try these fixes:
 
 ## Leveling Tools Worth Having (And What You Don't Need)
 
-## Sources
-
-- [Clément Proust](https://www.pexels.com/@clement-proust-363898785)
-
 | Tool | Useful? | Cost Range | My Take |
 |---|---|---|---|
 | Basic bubble level | Yes | $5-15 | Start here, it's all most people need |
@@ -136,5 +132,7 @@ What you don't need: an expensive app subscription for leveling, a laser level, 
 ---
 
 Leveling feels like a puzzle at first, especially on a bad site with no hookups and a rainstorm coming in. With repetition it becomes part of arriving. Give yourself a few trips to build the habit, and don't skip the five-minute check just because you're tired and it's dark. Your fridge, your back, and your morning coffee will all thank you.
+
+---
 
 *Photo: [Clément Proust](https://www.pexels.com/@clement-proust-363898785) via Pexels*

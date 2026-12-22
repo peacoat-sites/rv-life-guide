@@ -96,10 +96,6 @@ A sensible floor for comfortable full-timing with a modest safety net is $5,000/
 
 ## Building Income Before You Leave
 
-## Sources
-
-- [www.kaboompics.com](https://www.pexels.com/@karola-g)
-
 For someone starting from scratch today, here is the sequence to follow.
 
 Start 12-18 months before your planned departure date. Use that time to pick up freelance work on the side while you still have stable housing and reliable internet. Get two or three clients paying you consistently before you leave. Don't leave with one client. Don't leave with the promise of a client. Leave with 90 days of invoices sent and paid.
@@ -111,5 +107,7 @@ The first six months on the road, don't try to grow your income. Just protect wh
 ---
 
 Even well-built remote income has months where it dips, and that means making uncomfortable calls. That's the reality. But there can also be great months, when you earn real money from a quiet campsite while others sit in office park traffic. The life is good. You just can't stumble into the financial side of it. You have to build it with intention, a little ahead of when you need it.
+
+---
 
 *Photo: [www.kaboompics.com](https://www.pexels.com/@karola-g) via Pexels*

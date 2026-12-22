@@ -99,10 +99,6 @@ If true off-grid capability matters to you, both setups require real investment.
 
 ## The Social and Relationship Angle
 
-## Sources
-
-- [Charlie Seidowsky](https://www.pexels.com/@charlie-seidowsky-2154710744)
-
 Nobody in the comparison articles talks about this, and it matters.
 
 Van life can be isolating in a specific way. When you pull into a campground in a van, you're often invisible. Other RVers set up camp chairs, neighbors wander over, there's social gravity to the bigger setups. Van lifers I know who've been at it for years are almost universally strong introverts or they've built a travel partner situation that works. Solo van life long-term is hard psychologically in ways that have nothing to do with the vehicle.
@@ -116,5 +112,7 @@ That's not a dealbreaker for van life. Just something to factor in if you're the
 Van life works beautifully for specific people. The worst outcomes happen when people pick based on the lifestyle they want to project rather than the day-to-day reality of living in their vehicle. Pick based on the Tuesday your neighbor described. The ordinary days are the whole point.
 
 *This post contains affiliate links. If you purchase through them, this site may earn a small commission at no extra cost to you.*
+
+---
 
 *Photo: [Charlie Seidowsky](https://www.pexels.com/@charlie-seidowsky-2154710744) via Pexels*

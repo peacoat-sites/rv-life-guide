@@ -62,13 +62,6 @@ Not every fifth wheel is built for full-time living. Some are weekend rigs dress
 | Luxe Elite 44MB | $130,000-$160,000 | 100 gal | Yes | Full aluminum | Long-term full-timers, retirees |
 | DRV Mobile Suites 44Memphis | $150,000-$175,000 | 100 gal | Yes | Steel/aluminum hybrid | Stationary or slow-travel full-timers |
 
-| Model | Approx. New Price | Fresh Tank | Four-Season Rated | Frame Type | Best For |
-|---|---|---|---|---|---|
-| Grand Design Solitude 380FL | $85,000-$105,000 | 100 gal | Yes | Wood/aluminum composite | Couples, small families |
-| Keystone Montana 3855BR | $65,000-$80,000 | 60 gal | Partial (Climate Package) | Wood | Budget-conscious full-timers |
-| Luxe Elite 44MB | $130,000-$160,000 | 100 gal | Yes | Full aluminum | Long-term full-timers, retirees |
-| DRV Mobile Suites 44Memphis | $150,000-$175,000 | 100 gal | Yes | Steel/aluminum hybrid | Stationary or slow-travel full-timers |
-
 These prices shift constantly. A two-year-old Grand Design Solitude in good condition can be found for $55,000 to $65,000 if you're patient and willing to travel to pick it up.
 
 ## The Truck Question Nobody Wants to Talk About
@@ -83,14 +76,6 @@ Diesel vs. gas is a real debate. Diesel trucks generally get better mileage whil
 
 ## Making a Fifth Wheel Actually Livable Full-Time: Practical Upgrades
 
-## Sources
-
-- [battery monitor like the Victron BMV-712](https://amzn.to/3example)
-- [Progressive Industries EMS-HW50C hardwired surge protector](https://amzn.to/3example)
-- [Camco TastePURE water filter](https://amzn.to/3example)
-- [Lynx Leveling blocks](https://amzn.to/3example)
-- [Mo Eid](https://www.pexels.com/@mo-eid-1268975)
-
 The rig that comes off the dealer lot is a starting point, not a finished home. Most serious full-timers make significant modifications in the first year. Here are the ones that matter most.
 
 **Power management.** Shore power isn't always available, and generators are loud and expensive to run constantly. A solar and lithium battery system is the single most impactful upgrade for full-time living flexibility. A 400-watt to 800-watt solar array paired with 200 to 400 amp-hours of lithium (LiFePO4) batteries gives you several days of independent living. A [battery monitor like the Victron BMV-712](https://amzn.to/3example) (affiliate link, we may earn a commission) tells you exactly what's going in and coming out so you're never guessing.
@@ -104,5 +89,14 @@ The rig that comes off the dealer lot is a starting point, not a finished home. 
 **Cellular connectivity.** This is your internet, your work connection, and your entertainment. A dedicated cellular router with an external antenna, like the Pepwave MAX BR1 or the Starlink RV option, is worth more than almost any other upgrade if you work remotely.
 
 The rig is only part of the equation. The rest is how you handle the inevitable breakdowns, the campsite that floods at midnight, the propane that runs out in January, and the 200-mile detour you didn't plan. Build a cushion for them: keep an emergency fund, carry a basic tool and spare-parts kit, and know your roadside assistance coverage before you need it. A well-built fifth wheel gives you the foundation. It won't make the hard days disappear, but waking up in a space that feels like home, wherever you parked it the night before, makes a real difference on the long haul.
+
+## Sources
+
+- [battery monitor like the Victron BMV-712](https://amzn.to/3example)
+- [Progressive Industries EMS-HW50C hardwired surge protector](https://amzn.to/3example)
+- [Camco TastePURE water filter](https://amzn.to/3example)
+- [Lynx Leveling blocks](https://amzn.to/3example)
+
+---
 
 *Photo: [Mo Eid](https://www.pexels.com/@mo-eid-1268975) via Pexels*

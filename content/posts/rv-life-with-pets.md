@@ -79,10 +79,6 @@ Pet insurance deserves a real conversation before you go full-time. The research
 
 ## The Daily Rhythm That Actually Works
 
-## Sources
-
-- [Helena Lopes](https://www.pexels.com/@helenalopes)
-
 The thing that took me longest to figure out wasn't a gear problem or a logistics problem. It was understanding that my pets needed a routine even when geography was completely fluid.
 
 Dogs especially. They don't care that you're parked in a new state. They care whether they went on a walk this morning and whether someone is acting weird (you), and whether that thing outside the window smells threatening. Keeping feeding times, walk times, and bedtime rituals consistent across wildly different environments dramatically reduces anxious behavior. It sounds obvious but I still see people wondering why their dog is barking all night in a new campground when they've completely abandoned the cues the dog has always used to understand what day it is.
@@ -96,5 +92,7 @@ The other thing: exercise. If your dog is getting real exercise every day, proba
 Eight years in, Cleo knows the sound of the slideout retracting means we're moving. She goes and finds her spot on the bench seat. Jasper starts yelling. The other dog, Finn, who joined us three years ago and has never known anything but this life, just looks confused about what everyone's upset about.
 
 That's probably the most honest endorsement I can give you. The animals who grow up in this life don't think it's hard. They think it's just life. The adjustment is yours to make, not theirs.
+
+---
 
 *Photo: [Helena Lopes](https://www.pexels.com/@helenalopes) via Pexels*

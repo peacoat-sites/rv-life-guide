@@ -122,5 +122,3 @@ Skipping steps in the sequence can cause wear and bad habits. The sequence exist
 ---
 
 *Photo: [Lisha Dunlap](https://www.pexels.com/@lishadunlap) via Pexels*
-
----

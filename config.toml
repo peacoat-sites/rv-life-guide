@@ -48,9 +48,6 @@ logo_text_1 = "RV"
   hero_color_2 = "#1a1a2e"
   hero_color_3 = "#c9a84c"
   hero_color_4 = "#a07c30"
-  monthly_readers = 82000
-  research_hours  = 610
-  satisfaction    = 95
   trust_extra     = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id  = "" 
@@ -58,7 +55,6 @@ logo_text_1 = "RV"
   persona_name       = "Cody & Brenna Pierce"
   persona_title      = "Full-Time RV Writers"
   persona_bio        = "Cody and Brenna Pierce sold their house in 2019, bought a 34-foot fifth wheel, and have been living full-time on the road ever since. They write honestly about the real costs, logistics, and lifestyle of full-time RV living,  the good and the challenging."
-  persona_initials   = "CP"
   disclaimer         = "This site shares general research drafted with AI tools from published sources. Campground availability, road restrictions, vehicle requirements, and costs vary significantly. Always verify specifics for your route, rig, and situation."
 
 [taxonomies]

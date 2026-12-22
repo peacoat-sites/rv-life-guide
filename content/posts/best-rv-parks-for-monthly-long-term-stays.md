@@ -90,10 +90,6 @@ Two useful pieces of gear: a [surge protector](https://www.amazon.com/s?k=rv+sur
 
 ## The Parks Nobody Mentions: Corps of Engineers and State Park Loops
 
-## Sources
-
-- [Matheus Bertelli](https://www.pexels.com/@bertellifotografia)
-
 Corps of Engineers parks are the most underrated long-term option in the country and almost never appear on "best RV park" lists because they don't have Instagram-friendly pool complexes. What they do have: beautiful settings (most are lakefront or riverside), low rates ($15-25/night, which works out to $450-750/month at the higher end), and genuine quiet. Most cap stays at 14 days per site, but many have multiple loops, and rangers at some locations are flexible about extended stays if you're not monopolizing a high-demand site. Call the specific site manager, not a central number.
 
 State parks have the same ceiling issue. Most cap at 14-30 days consecutively. The workaround is annoying but real: book day 1 through the maximum, check out, move to another state park nearby for a night, check back in. Some full-timers run this circuit successfully for months. Before you plan around it, read the park system's reservation rules, since some states limit total nights per year or require a gap of several days before you can return. It requires planning and flexibility, but the cost savings are significant.
@@ -101,5 +97,7 @@ State parks have the same ceiling issue. Most cap at 14-30 days consecutively. T
 ---
 
 The best long-term RV park isn't the one with the nicest pool. It's the one where the utilities work, the neighbors aren't a problem, you can get packages delivered, and the monthly rate doesn't have twelve asterisks. Those parks exist in every region of the country. You just have to ask the right questions before you hand over a deposit.
+
+---
 
 *Photo: [Matheus Bertelli](https://www.pexels.com/@bertellifotografia) via Pexels*

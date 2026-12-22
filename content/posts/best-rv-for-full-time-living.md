@@ -88,15 +88,6 @@ These are worth mentioning because they're real options for solo travelers willi
 | Travel Trailer | $20,000-$95,000 | Truck dependent | Good to Excellent | Flexibility seekers |
 | Van Conversion | $15,000-$100,000 | 18-25 | Minimal | Solo adventurers |
 
-| Type | Avg. Used Price | MPG | Full-Time Comfort | Best For |
-|---|---|---|---|---|
-| Class A Diesel Pusher | $80,000-$150,000 | 7-10 | Excellent | Couples, luxury seekers |
-| Class A Gas | $40,000-$90,000 | 8-12 | Very Good | Budget-conscious couples |
-| Fifth Wheel | $30,000-$70,000 | Truck dependent | Excellent | Families, remote workers |
-| Class C | $35,000-$75,000 | 10-14 | Good | Solo/couples, ease of driving |
-| Travel Trailer | $20,000-$95,000 | Truck dependent | Good to Excellent | Flexibility seekers |
-| Van Conversion | $15,000-$100,000 | 18-25 | Minimal | Solo adventurers |
-
 These are ballpark figures for used rigs in reasonable condition. The market shifts constantly, and 2023-2024 saw post-pandemic depreciation bring prices down meaningfully from the 2021 peak.
 
 ---
@@ -127,10 +118,6 @@ If you're not level, you're not sleeping well. Your refrigerator may not functio
 
 ## What to Look for When Inspecting a Used RV
 
-## Sources
-
-- [Viktoria B.](https://www.pexels.com/@viktoriab)
-
 Never buy a used full-timer without doing these steps, in this order:
 
 1. **Get a professional RV inspection.** NRVIA-certified inspectors charge $300 to $500 and will find things you can't. This is non-negotiable.
@@ -143,5 +130,7 @@ Never buy a used full-timer without doing these steps, in this order:
 ---
 
 There is no perfect RV to recommend, because the right answer depends on your life. Full-timers who stay happy on the road for years tend to share one habit: they choose based on how they actually live, not the fantasy version they see in an Instagram feed. Take your time, ask hard questions, hire an inspector, and budget for the unexpected. The sunsets really are that good. Just go in with your eyes open.
+
+---
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

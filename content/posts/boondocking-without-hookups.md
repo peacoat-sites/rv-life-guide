@@ -121,14 +121,6 @@ A [quality surge protector](https://amzn.to/3example4) is more relevant when you
 
 ## Managing Budget and Expectations Long-Term
 
-## Sources
-
-- [battery monitor like the Victron BMV-712](https://amzn.to/3example)
-- [iOverlander](https://www.ioverlander.com)
-- [quality inline water filter](https://amzn.to/3example2)
-- [Garmin inReach Mini](https://amzn.to/3example3)
-- [quality surge protector](https://amzn.to/3example4)
-
 Full-time boondocking has real costs that the "free camping" narrative often overlooks.
 
 **The real costs:**
@@ -146,5 +138,15 @@ Build your system in stages. Start with a battery monitor and a decent solar set
 ---
 
 Your first night on a forest road with no hookups will probably be an anxious one, with plenty of time spent watching the battery monitor and second-guessing every decision. Give it time, and those nights can become the ones you look forward to most. The learning curve is real, the upfront investment stings, and there will absolutely be a cloudy week that tests your setup and your patience. But the payoff, waking up with no neighbors, no generator hum from a campground, no hookup fees, and a view that changes every two weeks, is worth every hour you put into understanding your systems. Build it right. Start smaller than you think you need. And get out there.
+
+## Sources
+
+- [battery monitor like the Victron BMV-712](https://amzn.to/3example)
+- [iOverlander](https://www.ioverlander.com)
+- [quality inline water filter](https://amzn.to/3example2)
+- [Garmin inReach Mini](https://amzn.to/3example3)
+- [quality surge protector](https://amzn.to/3example4)
+
+---
 
 *Photo: [Sachith Ravishka Kodikara](https://www.pexels.com/@srkportraits) via Pexels*

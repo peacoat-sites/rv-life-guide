@@ -16,7 +16,7 @@ slug: "best-composting-toilet-for-full-time-van-life"
 affiliate_disclosure: false
 ---
 
-Nobody warns you about the smell. That's the thing. You spend weeks researching vans, researching solar setups, researching mattress foam density, and then you're six months into full-time [van life](/how-much-does-van-life-cost-per-month/) and you're dealing with a situation under your bed that you were not emotionally prepared for.
+Nobody warns you about the smell. That's the thing. You spend weeks researching vans, researching solar setups, researching mattress foam density, and then you're six months into full-time [van life](/how-much-does-rv-life-cost/) and you're dealing with a situation under your bed that you were not emotionally prepared for.
 
 I've been living and sleeping in rigs for eight years now. I've used cassette toilets, a bucket with a trash bag (once, in desperation, never again), and four different composting toilets across two vans and one stint in a converted school bus. I don't have a sponsored opinion here. I have an opinion formed by cleaning out a urine diverter in a Walmart parking lot in Flagstaff in January.
 
@@ -76,16 +76,6 @@ Scenario with outcome: a couple I met at a Desert Southwest [dispersed camping](
 
 If space is the binding constraint, the OGO or the Air Head are the two I'd look at hardest. The Cuddy's smaller footprint is appealing on paper but I'd want more long-term data before recommending it for full-time use.
 
-## Sources
-
-- [Nature's Head official specifications and installation manual](https://natureshead.net): Manufacturer documentation for sizing, venting, and maintenance intervals.
-- [Separett Villa 9215 product documentation](https://separett.com): Technical specs including power requirements and waste management options.
-- [OGO Composting Toilet product documentation and community reviews](https://ogo-toilet.com): Current specs and user-submitted field reports.
-- [Composting Toilet World community forum](https://composting-toilet-world.com): Long-running user community with multi-year field reports from full-time users.
-- Van Life Forum composting toilet megathread (active through 2026): Aggregated user experience data from full-time van dwellers across multiple toilet models.
-
----
-
 ### FAQ
 
 #### Which composting toilet is best for one person living full-time in a van?
@@ -107,5 +97,15 @@ Yes, but liquid management becomes a daily task rather than every-other-day. Som
 #### Is it legal to dump composting toilet waste in regular trash?
 
 Solid waste in bags is generally legal to trash in most U.S. states when it's been processed with a composting medium, but regulations vary by county and state. Liquid can typically be poured down any standard drain or toilet. Always check local ordinances; this is one area where I genuinely can't give you a universal answer.
+
+## Sources
+
+- [Nature's Head official specifications and installation manual](https://natureshead.net): Manufacturer documentation for sizing, venting, and maintenance intervals.
+- [Separett Villa 9215 product documentation](https://separett.com): Technical specs including power requirements and waste management options.
+- [OGO Composting Toilet product documentation and community reviews](https://ogo-toilet.com): Current specs and user-submitted field reports.
+- [Composting Toilet World community forum](https://composting-toilet-world.com): Long-running user community with multi-year field reports from full-time users.
+- Van Life Forum composting toilet megathread (active through 2026): Aggregated user experience data from full-time van dwellers across multiple toilet models.
+
+---
 
 *Photo: [Mateusz Pielech](https://www.pexels.com/@mateusz-pielech-1032276948) via Pexels*

@@ -101,5 +101,3 @@ One more thing I got badly wrong at first: expecting my productivity to go up be
 ---
 
 *Photo: [Jeff Stapleton](https://www.pexels.com/@jeffstapleton) via Pexels*
-
----

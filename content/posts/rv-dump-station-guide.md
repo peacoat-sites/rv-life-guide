@@ -126,10 +126,6 @@ Your gray tank can be dumped more frequently since it's less problematic, but do
 
 ## Dump Station Etiquette and the Rules Nobody Posts
 
-## Sources
-
-- [Valeria Dominguez](https://www.pexels.com/@valeds79)
-
 The social rules around dump stations are real, and violating them will earn you dirty looks from people who've been RVing a lot longer than you.
 
 **Don't leave your rig unattended.** Move the RV to get close enough, then immediately start your process. People are waiting.
@@ -145,5 +141,7 @@ The social rules around dump stations are real, and violating them will earn you
 ---
 
 The dump station stops being intimidating after the second or third time. It becomes routine, like filling up with diesel or checking tire pressure. A little preparation, the right gear, and knowing the sequence makes it all take less than 20 minutes start to finish. Full-time RV life has plenty of hard things in it. This one, once you know it, stops being one of them.
+
+---
 
 *Photo: [Valeria Dominguez](https://www.pexels.com/@valeds79) via Pexels*

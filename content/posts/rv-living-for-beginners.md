@@ -44,14 +44,6 @@ The single biggest mistake new full-timers make is buying too much rig. A rig th
 
 You're choosing between [Class A motorhomes](/class-a-vs-class-b-vs-class-c-rv/) (the big bus-style rigs), Class C motorhomes (the cab-over box style), travel trailers, and fifth wheels. Each has real tradeoffs.
 
-| Rig Type | Avg. Cost New | Avg. MPG | Tow/Drive Skill Needed | Best For |
-|---|---|---|---|---|
-| Class A | $100k-$300k+ | 7-10 mpg | High | Long-term full-timers with budget |
-| Class C | $75k-$150k | 10-14 mpg | Moderate | Families, part-timers |
-| Travel Trailer | $20k-$80k | Depends on tow vehicle | Moderate | First-timers with existing truck |
-| Fifth Wheel | $40k-$120k | Depends on tow vehicle | High | Stable living space, full-timers |
-| Van Conversion | $30k-$90k | 18-25 mpg | Low | Solo travelers, minimalists |
-
 For most beginners, go smaller, a 24-28 foot travel trailer or a Class C under 30 feet. You want something you can actually maneuver into a state park site that was designed in 1974. Length matters more than you think when you're trying to fit into a 35-foot back-in spot with trees on both sides.
 
 Buy used if you can stomach it. A 3-5 year old rig has already taken its depreciation hit and someone else has already discovered the warranty items. My fifth wheel was two years old when we bought it. Still, budget for repairs, RVs are built to a price point, not to last. The joke in the community is that RV stands for "Repairs and Violations."
@@ -126,10 +118,6 @@ The America the Beautiful Pass ($80/year as of 2024) is one of the best deals in
 
 ## Daily Life Logistics Nobody Talks About
 
-## Sources
-
-- [Kampus Production](https://www.pexels.com/@kampus)
-
 The Instagram version skips the part where you're sitting in a Cracker Barrel parking lot at 8 a.m. trying to do a work call while the cats have knocked over a water glass onto your laptop. Real full-time RV living has texture.
 
 **Mail and legal domicile:** You need a legal home state. Most full-timers choose South Dakota, Texas, or Florida because they have no state income tax and are friendly to RVers. Services like America's Mailbox (South Dakota) or Escapees mail forwarding (Texas) give you a real street address, receive your mail, and scan or forward it. Cost runs $100-$200/year.
@@ -143,5 +131,7 @@ The Instagram version skips the part where you're sitting in a Cracker Barrel pa
 ---
 
 The truth is, the first six months are hard for almost everyone. You'll make expensive mistakes, hate the smell of the holding tank chemicals, and fantasize about having a bathtub. You'll also watch the sun set over something so beautiful it stops your breath, eat breakfast in a place most people only see in magazines, and understand, maybe for the first time, what you actually need to be comfortable. Get the fundamentals right before you leave, keep your expectations honest, and give yourself permission to figure out the rest on the road.
+
+---
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

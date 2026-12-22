@@ -37,7 +37,7 @@ Some van dwellers abandon laundromats entirely, either from bad experiences or b
 
 ## The Laundromat Reality (and How to Stop Wasting Money at Them)
 
-Let me give you the real picture on cost, because most [van life](/full-time-rv-living-vs-van-life-pros-and-cons/) content skims over the actual numbers.
+Let me give you the real picture on cost, because most [van life](/can-you-live-in-an-rv-year-round/) content skims over the actual numbers.
 
 | Method | Cost per load | Time investment | Works for bulky items? | Notes |
 |---|---|---|---|---|

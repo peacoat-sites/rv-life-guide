@@ -102,9 +102,3 @@ Most people don't realize until they're living it: your first six months will al
 The number that will actually matter is yours. Not mine. Not some YouTuber's highlight reel. Pull up a spreadsheet, be brutal about what you're actually spending right now, then figure out what you'd replace it with. People who struggle financially in van life are usually the ones who planned for the best-case month and got blindsided by the average one.
 
 *Photo: [ArtHouse Studio](https://www.pexels.com/@arthousestudio) via Pexels*
-
----
-
-## Sources
-
-- [ArtHouse Studio](https://www.pexels.com/@arthousestudio)

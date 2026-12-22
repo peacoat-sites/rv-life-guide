@@ -107,6 +107,7 @@ function twCalc(){
   var cargoTrailer=+document.getElementById('tw-cargo-trailer').value||0;
   var passengers=+document.getElementById('tw-passengers').value||0;
 
+  if(!maxPayload&&gvwr>curb&&curb>0){maxPayload=gvwr-curb;}
   var hasInput=towRating>0||dry>0||maxPayload>0;
   if(!hasInput){
     document.getElementById('tw-results').style.display='none';
@@ -131,6 +132,8 @@ function twCalc(){
 
   var dangers=[];
   var warnings=[];
+  if(gvwr>0&&curb>0&&curb>=gvwr){dangers.push('curb weight is at or above GVWR, so check both numbers');}
+  if(gvwr>0&&curb>0&&curb<gvwr&&curb+payloadUsed>gvwr&&payloadUsed<=maxPayload){dangers.push('loaded vehicle weight exceeds GVWR');}
 
   // Check 1: Trailer weight vs tow rating
   var c1=document.getElementById('twc-tow');
@@ -200,13 +203,16 @@ function twCalc(){
   var verdict=document.getElementById('tw-verdict');
   if(dangers.length>0){
     verdict.className='twcalc-verdict stop';
-    verdict.innerHTML='⛔ DO NOT TOW &mdash; '+dangers.map(function(d){return d.charAt(0).toUpperCase()+d.slice(1)}).join('; ')+'. Address safety issues before departure.';
+    verdict.innerHTML='⛔ DO NOT TOW: '+dangers.map(function(d){return d.charAt(0).toUpperCase()+d.slice(1)}).join('; ')+'. Address safety issues before departure.';
   } else if(warnings.length>0){
     verdict.className='twcalc-verdict warn';
-    verdict.innerHTML='⚠️ PROCEED WITH CAUTION &mdash; Review warnings above before towing.';
-  } else if(towRating>0&&actualTrailer>0){
+    verdict.innerHTML='⚠️ PROCEED WITH CAUTION: review warnings above before towing.';
+  } else if(towRating>0&&actualTrailer>0&&(!maxPayload||!tongue)){
+    verdict.className='twcalc-verdict warn';
+    verdict.textContent='Not finished: enter '+[!maxPayload?'payload capacity (or GVWR and curb weight)':'',!tongue?'tongue weight':''].filter(Boolean).join(' and ')+' to get a verdict. Payload is the limit that most often runs out first.';
+  } else if(towRating>0&&actualTrailer>0&&maxPayload&&tongue){
     verdict.className='twcalc-verdict go';
-    verdict.innerHTML='✅ GO &mdash; All checks passed. Safe to tow with these weights.';
+    verdict.innerHTML='✅ All four checks passed with the weights you entered. Confirm them on a certified scale before you leave.';
   } else {
     verdict.className='twcalc-verdict warn';
     verdict.textContent='Fill in all fields above to get a complete safety verdict.';
