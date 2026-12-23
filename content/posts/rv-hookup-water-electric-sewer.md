@@ -105,4 +105,8 @@ Full hookups are the most convenient, but they're also the most expensive and in
 
 The full-hookup routine becomes automatic after a few months. You stop thinking about the order and just do it. But getting to that point means building the habit correctly from the start, with the right gear and the right sequence. Get those pieces in place and you'll spend a lot less time troubleshooting and a lot more time actually enjoying wherever you've landed.
 
+## Further reading
+
+- [NFPA 1192, Standard on Recreational Vehicles (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192)
+
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

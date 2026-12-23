@@ -124,6 +124,12 @@ Finally: check your connections every six months. Vibration loosens terminals. A
 
 A quality solar setup is one of the most worthwhile upgrades for full-time RV life. The real benefit: shore power anxiety disappears. You can stay somewhere beautiful for a week without running a generator and without constantly checking your battery percentage. That's what the system is really for. The wiring is just how you get there.
 
+## Further reading
+
+- [Solar Photovoltaic System Design Basics (U.S. Department of Energy)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics)
+- [NFPA 1192, Standard on Recreational Vehicles (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192)
+- [National Electrical Code, NFPA 70 (National Fire Protection Association)](https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code)
+
 ---
 
 *Photo: [Florida Solar Fix](https://www.pexels.com/@florida-solar-fix-2154752009) via Pexels*

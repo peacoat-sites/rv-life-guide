@@ -114,3 +114,9 @@ Chasing "Top 10 Most Beautiful" lists will burn you out and your fuel budget. Be
 Also worth saying plainly: the campground community is generally generous and honest. Post in a region-specific Facebook group or on the Escapees RV Club forum asking about a specific park, and you'll get real answers within hours. Use those resources. They're more current than any published guide, including this one.
 
 The campgrounds on this list aren't the most Instagrammable in the country. They're the ones that hold up when you're living in your rig and need reliable power, decent connectivity, and neighbors who aren't just passing through. Plan around those priorities and you'll spend a lot less time problem-solving and more time actually enjoying the life you built.
+
+## Further reading
+
+- [Find Federal Campgrounds (Recreation.gov)](https://www.recreation.gov/camping)
+- [Rules and Reservation Policies (Recreation.gov)](https://www.recreation.gov/rules-reservation-policies)
+- [Finding and Setting Up a Campsite (National Park Service)](https://www.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm)

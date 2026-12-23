@@ -109,3 +109,8 @@ You might get frustrated when your generator runs for only 45 minutes instead of
 Your neighbors will occasionally ask why your generator isn't running. That question never gets old.
 
 The lithium upgrade isn't a magic fix for everything, but for full-timers it can change daily life more than almost any other single upgrade. Less generator noise, more freedom to park off-grid, and a battery monitor that actually tells you something useful. If you're serious about boondocking or long-term living in your rig, this is one of those upgrades you'll likely be glad you made.
+
+## Further reading
+
+- [NFPA 1192, Standard on Recreational Vehicles (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192)
+- [National Electrical Code, NFPA 70 (National Fire Protection Association)](https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code)

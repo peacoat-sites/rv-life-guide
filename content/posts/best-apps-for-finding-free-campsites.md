@@ -118,4 +118,8 @@ The honest truth is that no single app does everything, and experienced full-tim
 
 The rest you learn by showing up, reading the road, and occasionally pulling into a spot you're not sure about and finding out it's perfect.
 
+## Further reading
+
+- [National Forest Maps, including Motor Vehicle Use Maps (USDA Forest Service)](https://www.fs.usda.gov/maps)
+
 *Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*

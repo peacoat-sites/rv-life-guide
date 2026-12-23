@@ -117,6 +117,10 @@ Solar panels can offset daytime consumption significantly, but if you're running
 
 The honest version is that neither 30 amp nor 50 amp service is inherently better. It's about matching your rig's requirements to what's available and knowing what to do when they don't match. The takeaway: the campground electrical system is not your friend by default. It's an unknown you have to verify every single time. Check the pedestal, watch your voltage, know your loads, and manage adapters carefully. Build the habit, use the protection, and you'll sidestep most of the ugly surprises.
 
+## Further reading
+
+- [NFPA 1192, Standard on Recreational Vehicles (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192)
+
 ---
 
 *Photo: [zvika shmaya](https://www.pexels.com/@zvika-shmaya-1391475) via Pexels*

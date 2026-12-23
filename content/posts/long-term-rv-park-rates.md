@@ -97,3 +97,8 @@ Many people sign seasonal leases only to regret the decision within a month beca
 **Quiet hours and pet policies.** If you have dogs, confirm size and breed limits upfront. Many parks have breed restrictions and some cap pets at two. Find this out before you're in a lease.
 
 **Cell signal and WiFi.** Park-provided WiFi is usually terrible for working remotely. Check signal strength from the actual site for your carrier before you commit.
+
+## Further reading
+
+- [Camping on Public Lands (Bureau of Land Management)](https://www.blm.gov/programs/recreation/camping)
+- [Rules and Reservation Policies (Recreation.gov)](https://www.recreation.gov/rules-reservation-policies)

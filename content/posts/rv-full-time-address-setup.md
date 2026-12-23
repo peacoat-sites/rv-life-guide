@@ -137,3 +137,8 @@ People make these errors constantly. Avoid them.
 ---
 
 The address setup piece of full-time RV life looks like paperwork. It kind of is. But it's paperwork that saves you money, protects you legally, and lets you move freely without a bureaucratic anchor dragging you back. Spend a weekend on this before you leave, do it once, do it right, and you'll rarely have to think about it again.
+
+## Further reading
+
+- [Mail Forwarding and Change of Address (USPS)](https://www.usps.com/manage/forward.htm)
+- [State Motor Vehicle Services (USA.gov)](https://www.usa.gov/state-motor-vehicle-services)

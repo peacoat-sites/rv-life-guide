@@ -112,3 +112,8 @@ Temperature control is harder. If you're camping somewhere hot and you rely on a
 ---
 
 Once you understand how the system works and what your rig can actually handle, you can reach some of the country's most remarkable places. Go in prepared, go in realistic, and go as often as you can. These places are worth the effort.
+
+## Further reading
+
+- [Rules and Reservation Policies (Recreation.gov)](https://www.recreation.gov/rules-reservation-policies)
+- [Finding and Setting Up a Campsite (National Park Service)](https://www.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm)

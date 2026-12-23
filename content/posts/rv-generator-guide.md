@@ -133,3 +133,8 @@ If you're using a generator to charge a battery bank, a battery monitor like the
 ---
 
 A generator isn't glamorous. Nobody brags about their generator setup the way they brag about solar panels or lithium batteries. But when you're 40 miles from the nearest town in August heat, or parked through a three-day rainstorm on a cloudy stretch in the Pacific Northwest where your solar is useless, a reliable generator that you understand and maintain is what keeps your trip from becoming a survival story. Take the time to size it right, maintain it consistently, and know its limits before you need it.
+
+## Further reading
+
+- [NFPA 1192, Standard on Recreational Vehicles (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192)
+- [Carbon Monoxide Poisoning Prevention (U.S. Fire Administration)](https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/)

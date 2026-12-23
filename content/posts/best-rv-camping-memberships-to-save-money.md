@@ -102,6 +102,10 @@ At $212 a year, memberships can be among the best-returning line items in an RV 
 
 - [you still need one of those](https://amzn.to/3surge)
 
+## Further reading
+
+- [Camping on Public Lands (Bureau of Land Management)](https://www.blm.gov/programs/recreation/camping)
+
 ---
 
 *Photo: [Tom Fisk](https://www.pexels.com/@tomfisk) via Pexels*

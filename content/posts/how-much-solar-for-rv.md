@@ -122,6 +122,11 @@ A standard RV roof yields somewhere between 15 and 30 square feet of workable pa
 
 **A generator as part of the system** is not a failure. A small inverter generator such as a Honda EU2200i, run for 2-3 hours on heavy cloudy days, can top off the batteries faster than a full day of weak sun. Purists will disagree. Purists also run out of power. A generator is a tool, not a crutch, when it's part of a planned system.
 
+## Further reading
+
+- [PVWatts Solar Production Calculator (National Laboratory of the Rockies)](https://pvwatts.nlr.gov/)
+- [Solar Photovoltaic System Design Basics (U.S. Department of Energy)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics)
+
 ---
 
 *Photo: [Los Muertos Crew](https://www.pexels.com/@cristian-rojas) via Pexels*

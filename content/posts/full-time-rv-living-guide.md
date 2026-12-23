@@ -134,6 +134,10 @@ And protect your relationship, if you have one. This lifestyle amplifies everyth
 
 Full-time life can still deliver mornings that take your breath away. Picture coffee outside your trailer at sunrise at a place like Chiricahua National Monument in Arizona, in an empty campground with absolute silence, the kind of stillness that's impossible to explain to someone who hasn't felt it. That part is real. So is the repair bill that can arrive soon after. Say an axle repair runs $2,300 (an example figure) just two weeks later. Both of those things are the full truth of this life, and you deserve to know both before you sign anything.
 
+## Further reading
+
+- [Mail Forwarding and Change of Address (USPS)](https://www.usps.com/manage/forward.htm)
+
 ---
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

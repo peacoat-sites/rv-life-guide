@@ -121,6 +121,10 @@ Also worth mentioning: when shopping for your rig, reliability matters as much a
 
 The mail problem is solvable in a weekend if you tackle it systematically. Pick a domicile state, pick a mail service that matches how you travel, and spend a few focused hours updating your accounts. After that initial sprint, most full-timers check their digital mail dashboard a couple times a week and request a physical forward maybe once a month. It becomes background noise. The RV life logistics that seemed overwhelming before you started almost always shrink down to size once you're actually living it.
 
+## Further reading
+
+- [Mail Forwarding and Change of Address (USPS)](https://www.usps.com/manage/forward.htm)
+
 ---
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

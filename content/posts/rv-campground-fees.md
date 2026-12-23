@@ -126,6 +126,11 @@ Protecting your rig when you do arrive matters too. A quality [surge protector](
 
 Campground costs are the single line item in full-time RV budgets that catches people most off guard, and they keep climbing. The good news is that with some planning, the right memberships for your travel style, and honest self-assessment about what amenities you actually need, you can control this cost more than almost any other part of the lifestyle. A month of mostly free and dispersed camping can come in under $300, while a month in premium parks can top $1,800. Knowing what drives those numbers is what keeps you on the right side of the budget.
 
+## Further reading
+
+- [Camping on Public Lands (Bureau of Land Management)](https://www.blm.gov/programs/recreation/camping)
+- [Rules and Reservation Policies (Recreation.gov)](https://www.recreation.gov/rules-reservation-policies)
+
 ---
 
 *Photo: [Yakup Polat](https://www.pexels.com/@yakup-polat-420882786) via Pexels*

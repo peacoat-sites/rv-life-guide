@@ -120,3 +120,7 @@ Internet is a genuine challenge. If you work remotely, budget for a Starlink sub
 ---
 
 There's a real appeal in pulling off a paved road onto a two-track, knowing there's no reservation, no check-in window, and no neighbor 15 feet away. BLM land does that. But the people who have the best experience are the ones who treat "free" as an invitation to prepare harder, not an excuse to show up without thinking. Know your rig's limits, know the rules for your specific area, and you'll find campsites that most RVers never see.
+
+## Further reading
+
+- [National Forest Maps, including Motor Vehicle Use Maps (USDA Forest Service)](https://www.fs.usda.gov/maps)

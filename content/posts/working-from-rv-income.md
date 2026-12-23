@@ -108,6 +108,11 @@ The first six months on the road, don't try to grow your income. Just protect wh
 
 Even well-built remote income has months where it dips, and that means making uncomfortable calls. That's the reality. But there can also be great months, when you earn real money from a quiet campsite while others sit in office park traffic. The life is good. You just can't stumble into the financial side of it. You have to build it with intention, a little ahead of when you need it.
 
+## Further reading
+
+- [Health Coverage for Self-Employed People (HealthCare.gov)](https://www.healthcare.gov/self-employed/)
+- [Self-Employed Individuals Tax Center (IRS)](https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center)
+
 ---
 
 *Photo: [www.kaboompics.com](https://www.pexels.com/@karola-g) via Pexels*

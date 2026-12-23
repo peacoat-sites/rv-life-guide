@@ -98,6 +98,11 @@ State parks have the same ceiling issue. Most cap at 14-30 days consecutively. T
 
 The best long-term RV park isn't the one with the nicest pool. It's the one where the utilities work, the neighbors aren't a problem, you can get packages delivered, and the monthly rate doesn't have twelve asterisks. Those parks exist in every region of the country. You just have to ask the right questions before you hand over a deposit.
 
+## Further reading
+
+- [Corps Lakes Gateway: Army Corps of Engineers Campgrounds](https://corpslakes.erdc.dren.mil/visitors/visitors.cfm)
+- [Rules and Reservation Policies (Recreation.gov)](https://www.recreation.gov/rules-reservation-policies)
+
 ---
 
 *Photo: [Matheus Bertelli](https://www.pexels.com/@bertellifotografia) via Pexels*

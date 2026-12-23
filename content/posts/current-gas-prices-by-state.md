@@ -49,3 +49,8 @@ Run this math before every long trip. Take your rig's honest miles per gallon, n
 ## A few habits that quietly save money
 
 Slowing down helps more than anything else. Aerodynamics punish a boxy RV hard above 62 to 65 miles per hour, and dropping from 70 to 62 can noticeably improve your mileage. Keep your tires at the pressure printed on your rig's placard, because underinflated tires waste fuel and run dangerously hot under RV weight. And use a fuel-price app in tandem with this page: this table tells you the regional trend to plan around, and the app finds the cheapest individual station once you are in town.
+
+## Further reading
+
+- [Fuel Prices (U.S. Department of Energy)](https://afdc.energy.gov/fuels/prices.html)
+- [Efficient Driving to Conserve Fuel (U.S. Department of Energy)](https://afdc.energy.gov/conserve/behavior_techniques.html)

@@ -109,6 +109,12 @@ Watch for these specific finance office moves:
 
 Go slow. The right unit for your situation is out there, and the used market is large enough that you don't have to settle or rush. Consider the hypothetical couple who rushed a purchase and then paid thousands in repairs within weeks. An extra week of homework and $500 for a professional inspection would have saved them the worst month of their RV lives. Don't skip the checklist.
 
+## Further reading
+
+- [NFPA 1192, Standard on Recreational Vehicles (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192)
+- [Carbon Monoxide's Impact on Indoor Air Quality (EPA)](https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality)
+- [A Brief Guide to Mold, Moisture, and Your Home (EPA)](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)
+
 ---
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

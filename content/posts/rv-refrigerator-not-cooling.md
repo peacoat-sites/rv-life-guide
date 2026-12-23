@@ -90,6 +90,11 @@ This factor comes up repeatedly because it's the most consistently overlooked on
 
 Parking with the refrigerator side of the rig in shade matters too. On an east-west parked rig, that can mean the difference between adequate cooling and a warm fridge by afternoon. Little things, but they add up.
 
+## Further reading
+
+- [NFPA 1192, Standard on Recreational Vehicles (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192)
+- [Liquefied Petroleum Gas Code, NFPA 58 (National Fire Protection Association)](https://www.nfpa.org/product/nfpa-58-liquefied-petroleum-gas-code/p0058code)
+
 ---
 
 *Photo: [Caio](https://www.pexels.com/@caio) via Pexels*

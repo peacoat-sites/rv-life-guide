@@ -122,3 +122,8 @@ For prescriptions, GoodRx often beats your insurance copay, especially at big-bo
 | Short-Term Plan | $100-$300 | Generally yes | Excluded | Healthy, gap coverage |
 
 Health insurance for full-time RVers isn't one-size-fits-all, but it's absolutely solvable with the right preparation. The people who struggle are usually the ones who treat it as an afterthought. Spend the time before you launch, pick a plan that actually matches your travel patterns, and revisit your coverage every open enrollment period as your situation changes. The road is more enjoyable when you're not quietly worrying about what happens if something goes wrong.
+
+## Further reading
+
+- [Getting Health Coverage Outside Open Enrollment (HealthCare.gov)](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)
+- [Reporting Income, Household and Other Changes (HealthCare.gov)](https://www.healthcare.gov/reporting-changes/)

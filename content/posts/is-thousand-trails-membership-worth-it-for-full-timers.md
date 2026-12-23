@@ -103,6 +103,10 @@ There are no formal blackout dates on TT-owned properties for Elite members, but
 
 Whether a Thousand Trails membership pencils out depends on the traveler's route, rig size, and camping style, and no answer is possible without knowing those details. But for anyone who has read this far and is doing math on 50 or more nights a year at mid-range campgrounds with hookups, it's probably worth at least pricing out a resale membership and laying the planned route over the park map. The answer will become obvious pretty fast. And if the parks on that map look thin, save the money.
 
+## Further reading
+
+- [America the Beautiful Passes (Recreation.gov)](https://www.recreation.gov/pass/)
+
 ---
 
 *Photo: [Viktoria B.](https://www.pexels.com/@viktoriab) via Pexels*

@@ -95,4 +95,9 @@ Scenario: Say your slideout motor won't retract and you assume the motor has fai
 
 The electrical stuff will keep coming up. That's just RV life. But once you understand the logic of it, most problems stop being mysterious and start being just another thing you can handle yourself on a Tuesday afternoon at a campground in the middle of nowhere. Which, honestly, is a pretty good feeling.
 
+## Further reading
+
+- [NFPA 1192, Standard on Recreational Vehicles (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-1192-standard-development/1192)
+- [National Electrical Code, NFPA 70 (National Fire Protection Association)](https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code)
+
 *Photo: [ranjeet .](https://www.pexels.com/@ranjeet-860714737) via Pexels*

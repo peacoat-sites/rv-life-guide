@@ -106,4 +106,8 @@ Once you factor in fuel, maintenance, tires, and insurance, a large gas Class A 
 
 The point isn't to discourage full-timing. Rather, many people run out of money by month three because they budgeted based on optimistic mpg estimates and underestimated how many fill-ups 25,000 miles requires. Know your number before you go. Recalculate it after your first month on the road. Adjust accordingly. The road is worth it when you've done the math honestly.
 
+## Further reading
+
+- [Efficient Driving to Conserve Fuel (U.S. Department of Energy)](https://afdc.energy.gov/conserve/behavior_techniques.html)
+
 *Photo: [cottonbro studio](https://www.pexels.com/@cottonbro) via Pexels*
