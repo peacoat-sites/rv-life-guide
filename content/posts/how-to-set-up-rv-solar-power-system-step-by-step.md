@@ -116,7 +116,7 @@ Roof weight adds up faster than you think. Four 200-watt panels at roughly 25 lb
 
 Shade management is the biggest ongoing performance issue after installation. One big tree shadow across two panels at noon can drop your production 60-70%. It changes where you camp and how you position. Get used to thinking about it.
 
-Heat kills solar production. Panels at 77°F are rated at their spec sheet numbers. At 130°F, which is realistic on a black roof in July in Arizona, you lose roughly 15-25% of rated output. Mounting panels with an air gap underneath (Z-brackets do this automatically) helps more than people realize.
+Heat kills solar production. Panels at 77°F are rated at their spec sheet numbers. Panels on a dark roof in summer run much hotter than that, and output drops as temperature rises. Mounting panels with an air gap underneath (Z-brackets do this automatically) helps more than people realize.
 
 Finally: check your connections every six months. Vibration loosens terminals. A loose battery terminal gets warm, and warm terminals eventually become a fire. The Victron BMV will catch a lot of problems early because you'll notice your resting voltage drifting or your charging behavior changing before anything goes seriously wrong.
 

@@ -96,11 +96,11 @@ Boondocking is harder logistically but not impossible. The boxy rear profile of 
 
 **Three worked examples, because theory is cheap:**
 
-Scenario: Solo remote worker, 2023 Keystone Carbon 357, converted garage to office + gear storage → Parked at a $650/month annual site in Moab, Utah, eliminated a $320/month storage unit and a $180/month coworking space → Net monthly cost reduction of $500 vs. previous apartment + storage + coworking setup, with better workspace than any of the three.
+For example, suppose a solo remote worker converts the garage into an office and gear storage. That setup could replace a separate storage unit and a coworking space, which may lower monthly costs compared with keeping an apartment, storage and coworking space.
 
-Scenario: Family of four (two adults, two kids ages 8 and 11), 2024 Grand Design Momentum 381MS, converted garage to kids' bunk room with Murphy bed fold-down → Kids have a separate space, parents have the front bedroom; school-age kids do remote school in the garage → Three years in, still full-timing. This isn't common. Most families with kids in this setup cite the separate-room dynamic as the reason it works.
+For example, suppose a family with school-age children converts the garage into a bunk room with a fold-down Murphy bed. The kids get a separate space while the parents keep the front bedroom, and school work can happen in the garage. Many families find that a separate room makes this kind of arrangement easier.
 
-Example: A 2022 Lance 2465 travel trailer toy hauler with one motorcycle and a converted workshop space in the garage allows for in-house maintenance and eliminates the need for a storage unit. Monthly costs for this setup run around $2,640 all-in (site, fuel, food, insurance), about $180/month under the national full-timer average from the 2025 RV Lifestyle Survey.
+For example, suppose a travel trailer toy hauler carries one motorcycle and uses a converted workshop in the garage for in-house maintenance. That setup can reduce or eliminate the need for a separate storage unit.
 
 ## Sources
 

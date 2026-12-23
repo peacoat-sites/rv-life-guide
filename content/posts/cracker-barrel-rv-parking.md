@@ -85,7 +85,7 @@ Apps like iOverlander and Campendium have user-reported Cracker Barrel reviews. 
 
 ## The Bigger Context
 
-Cracker Barrel is part of a broader category of free overnight stops that includes Walmart, Cabela's, Flying J, and casino lots. A good casino lot is often the best of the group, since casino lots tend to be quieter than you'd expect and often have better surfaces. Walmart has become significantly more restrictive in recent years, with maybe 40-50% of locations posting no-overnight signs as of 2026. Cracker Barrel has held steadier, but the trend isn't moving in a great direction for any of these. Always call ahead or ask a manager, because local rules decide the answer, not the company name.
+Cracker Barrel is part of a broader category of free overnight stops that includes Walmart, Cabela's, Flying J, and casino lots. A good casino lot is often the best of the group, since casino lots tend to be quieter than you'd expect and often have better surfaces. Walmart has become more restrictive in recent years, and many locations now post no-overnight signs. Cracker Barrel has held steadier, but the trend isn't moving in a great direction for any of these. Always call ahead or ask a manager, because local rules decide the answer, not the company name.
 
 Use it while it works. Be the kind of guest that keeps it working.
 

@@ -104,7 +104,7 @@ A [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentpor
 
 Your panels are only as useful as the charge controller managing them.
 
-**MPPT vs. PWM:** Get an MPPT controller. PWM controllers waste 20-30% of available solar production. On a tiny 200-watt system it's marginal. On a 1,500-watt system it's the difference between full batteries and watching your voltage drop. Victron, Renogy, and EPever make reliable MPPT units.
+**MPPT vs. PWM:** Get an MPPT controller. PWM controllers waste a meaningful share of available solar production. On a tiny 200-watt system it's marginal. On a 1,500-watt system it's the difference between full batteries and watching your voltage drop. Victron, Renogy, and EPever make reliable MPPT units.
 
 Size your charge controller to handle your total panel wattage with 25% headroom. A 1,200-watt array at 24V draws about 50 amps, so grab a 60-amp controller at minimum.
 

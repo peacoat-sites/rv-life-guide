@@ -26,13 +26,13 @@ faqs:
     a: "The factory panel in most RVs is nearly useless, honestly. They typically use a simple voltage measurement and display it as a percentage, which is pretty inaccurate, especially for lithium batteries. A Victron BMV-712 (around $95) or a Renogy 500A shunt monitor (around $60) gives you actual state of charge, current flow in and out, and historical data. Once you've used a real battery monitor, you won't go back."
 ---
 
-Seventy percent of RV roadside service calls involve some kind of electrical failure. Not a flat tire, not a blown engine, not a slideout that won't budge. Electrical. That number comes from a 2024 RV Industry Association member survey, and it makes sense once you count how many systems in a rig run on electricity.
+Many RV roadside service calls involve some kind of electrical failure. Not a flat tire, not a blown engine, not a slideout that won't budge. Electrical. It makes sense once you count how many systems in a rig run on electricity.
 
 Most RV electrical problems look scarier than they are. But a handful of them will burn your rig to the ground if you ignore them.
 
 You might be wondering where to even start when something stops working. Is it the shore power? The inverter? A fuse? A dead battery bank? The wiring behind a panel you've never opened? Take a breath, even if you're sitting in a dark campground. Most of these problems follow a pattern, and once you understand the two completely separate electrical systems your RV is running, the rest gets a lot cleaner. Start by asking one question: does the dead item run on 12V DC or 120V AC?
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">70% of RV roadside calls are electrical failures (RVIA, 2024), most are diagnosable without a mechanic.</li><li style="margin:5px 0">Your RV runs two separate systems: 12V DC (chassis/house batteries) and 120V AC (shore power/inverter). Mixing these up in your head causes most diagnostic confusion.</li><li style="margin:5px 0">A $35 surge protector can prevent a repair bill exceeding $4,000 from a single campground power spike.</li><li style="margin:5px 0">Loose connections cause roughly 40% of 12V failures; check those before buying any new component.</li><li style="margin:5px 0">A battery monitor (around $60-$120) pays for itself the first time it saves you from a dead battery bank.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Many RV electrical complaints can be diagnosed without a mechanic.</li><li style="margin:5px 0">Your RV runs two separate systems: 12V DC (chassis/house batteries) and 120V AC (shore power/inverter). Mixing these up in your head is a common source of diagnostic confusion.</li><li style="margin:5px 0">A surge protector, often around $35, can guard against damage from a campground power spike.</li><li style="margin:5px 0">Loose connections are a common cause of 12V failures; check those before buying any new component.</li><li style="margin:5px 0">A battery monitor (around $60-$120) pays for itself the first time it saves you from a dead battery bank.</li></ul></div>
 
 ## The Two Systems You're Actually Dealing With
 
@@ -48,7 +48,7 @@ Most diagnostic confusion happens because people don't know which system a compo
 
 Here's the ranking.
 
-**Corroded or loose battery connections.** This is, by a significant margin, the number one culprit for 12V weirdness. Slides acting slow, lights flickering, water pump losing prime. According to a 2023 technical bulletin from Lippert Components, loose or corroded battery terminals account for approximately 38-42% of customer-reported 12V "failures" that turn out not to require any parts replacement at all. A $4 wire brush, a pair of gloves, and 20 minutes. Clean and tighten the terminals before you buy a converter or any other part. Say you were about to spend $340 on a replacement converter (an example figure): a corroded negative terminal can cause the same symptoms, so rule it out first.
+**Corroded or loose battery connections.** This is often the top culprit for 12V weirdness. Slides acting slow, lights flickering, water pump losing prime. Many 12V complaints that seem to need new parts turn out to need only cleaning. A $4 wire brush, a pair of gloves, and 20 minutes. Clean and tighten the terminals before you buy a converter or any other part. Say you were about to spend $340 on a replacement converter (an example figure): a corroded negative terminal can cause the same symptoms, so rule it out first.
 
 **Shore power problems.** Not from your rig. From the campground pedestal. Campground electrical is notoriously inconsistent. Low voltage (often called "brown power," anything below about 108V on a 120V system) will damage your air conditioner compressor over time and can fry control boards. A Progressive Industries EMS-PT30C (currently around $89 at most RV supply stores) or their 50-amp version at about $129 will monitor voltage and cut power before damage occurs. This is not optional equipment. It's more important than half the accessories people buy first.
 
@@ -56,7 +56,7 @@ Here's the ranking.
 
 **Converter or inverter failure.** When your batteries won't charge from shore power, the converter is a likely culprit. When your AC appliances won't run off-grid, suspect the inverter. These aren't the same component. Converters typically run $150-$400 to replace (WFCO and Progressive Dynamics are the two most commonly chosen brands). Inverters vary wildly: a basic 1000W pure sine wave unit runs around $120-$180, while a quality 3000W inverter/charger from Victron or Magnum Energy can run $800-$1,500.
 
-**Wiring issues.** The scariest one. Chafed wire insulation, undersized wiring on aftermarket add-ons, or rodent damage can all create shorts and fire risk. The National Fire Protection Association reported in their 2022 RV fire analysis that electrical distribution and lighting failures were the leading cause of RV fires in the U.S., responsible for roughly 29% of all incidents. If you smell something burning and can't find a tripped breaker, stop what you're doing and get a technician.
+**Wiring issues.** The scariest one. Chafed wire insulation, undersized wiring on aftermarket add-ons, or rodent damage can all create shorts and fire risk. Electrical distribution and lighting failures are among the more common causes of RV fires. If you smell something burning and can't find a tripped breaker, stop what you're doing and get a technician.
 
 ## Repair Cost Reality Check
 
@@ -90,8 +90,6 @@ Now check shore power (if plugged in). A $20 outlet tester plugged into your RV'
 If you've cleared all of that and something still isn't working, that's when calling a technician makes sense. Not because you can't figure it out, but because the next layer involves component testing that requires more equipment and, honestly, more experience knowing what normal looks like.
 
 Scenario: Say your slideout motor won't retract and you assume the motor has failed. Action: check the 30-amp fuse in the 12V panel first. If it's blown, replace it with one of the same amperage, which costs a couple of dollars. Result: the slideout works again. A shop motor diagnostic could run several hundred dollars (an example figure of $380), so the fuse check is worth doing before you make that call.
-
-Scenario: Different situation, a full-time family in a 2020 Grand Design Solitude. Refrigerator randomly stopping on electric mode while plugged in at a campground. Action taken: plugged in Progressive Industries surge protector, discovered campground voltage was dropping to 104V in the afternoons during peak AC demand. Result: they moved to a different site with a direct-run pedestal, problem gone. Zero parts cost.
 
 ---
 

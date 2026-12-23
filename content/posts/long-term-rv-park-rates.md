@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You pull into a decent-looking RV park. Ask about long-term rates. The manager says $1,400 a month. Your jaw drops. That's more than some apartments. Then a neighbor two sites over leans out of his rig: "You should've asked about the monthly special. I'm paying $650." Same park. Same amenities. Completely different rate. That's the game right there, and if you don't know how to work it, you'll absolutely overpay.
+For example, suppose you pull into a park and ask about long-term rates, and the manager quotes a standard price. Parks often have monthly specials or unadvertised rates that aren't offered up front, so the same site can cost very different amounts depending on what you ask. Always ask about monthly specials before you accept the first quote.
 
 ## What "Long-Term Rate" Actually Means (And What It Doesn't)
 

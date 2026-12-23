@@ -27,7 +27,7 @@ author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-21T16:00:00Z
 ---
-**Full time RV living is workable on about $1,500 to $2,500 a month, but the real cost depends on camping style and how often the rig breaks.** The low end only holds with mostly free dispersed camping, home cooking and no repairs. The six-year average tracked here was about $2,540 a month, and health insurance alone can run $400 to $800 a month for a couple.
+**Full time RV living is workable on about $1,500 to $2,500 a month, but the real cost depends on camping style and how often the rig breaks.** The low end only holds with mostly free dispersed camping, home cooking and no repairs. Health insurance alone can run $400 to $800 a month for a couple.
 
 The rest of the article covers the monthly cost breakdown, choosing between motorhomes and towables, setting up a legal domicile and mail forwarding, and the power, water and internet setup that decides where you can stay. It closes with the emotional side of the lifestyle, including loneliness.
 
@@ -37,7 +37,7 @@ The rest of the article covers the monthly cost breakdown, choosing between moto
 
 Full time RV living means making a rig your only home, and it takes four things in place before leaving: a realistic budget, a suitable rig, a legal domicile, and reliable power and internet.
 
-- **Budget:** Plan on about $1,500 to $2,500 a month. The low end only works with mostly free dispersed camping, home cooking and no repairs. The six-year average tracked here was about $2,540 a month, with $200 to $300 a month set aside for maintenance and health insurance running $400 to $800 a month for a couple.
+- **Budget:** Plan on about $1,500 to $2,500 a month. The low end only works with mostly free dispersed camping, home cooking and no repairs. Set aside $200 to $300 a month for maintenance, and expect health insurance to run $400 to $800 a month for a couple.
 - **Rig:** Class A, B and C motorhomes and fifth wheels each trade space against fuel economy and repair cost. Going smaller than expected helps with maneuvering, campsite choice and fuel. An independent pre-delivery inspection costs around $150 to $300.
 - **Domicile and mail:** Pick a state for residency, vehicle registration and your driver's license. South Dakota, Florida and Texas are the common choices. Mail forwarding typically costs $150 to $350 a year.
 - **Power and water:** Shore power covers RV parks. For flexibility, a functional off-grid setup starts around 400 watts of solar and 200 amp-hours of lithium storage, at roughly $1,500 to $3,000 installed. A surge protector and water filter are basic equipment.
@@ -51,7 +51,7 @@ Let's start with money, because it will make or break your experience faster tha
 
 The number thrown around most often is $1,500 to $2,500 per month as a "reasonable" full-time RV budget. Here's the honest read: $1,500 a month is survivable if you stay at free dispersed camping almost exclusively, cook every single meal from scratch, and have zero unexpected repairs. That last condition is the killer. RVs break. Constantly.
 
-Budgeting for repairs means setting aside a minimum of $200 to $300 per month into a dedicated maintenance fund, and even that won't always cover you. Our actual average monthly spending over six years breaks down roughly like this:
+Budgeting for repairs means setting aside a minimum of $200 to $300 per month into a dedicated maintenance fund, and even that won't always cover you. Spending varies widely by camping style, but the main categories usually look like this:
 
 | Category | Monthly Average |
 |---|---|
@@ -64,7 +64,7 @@ Budgeting for repairs means setting aside a minimum of $200 to $300 per month in
 | Miscellaneous | $220 |
 | **Total** | **~$2,540** |
 
-We're not fancy people. We cook at home constantly. We boondock several nights per week. That $310 monthly maintenance average includes the $4,200 slide-out motor replacement we had in New Mexico and the $1,800 water pump disaster in a Walmart parking lot in February. Spread across months, it adds up.
+Maintenance costs often include large one-off failures, such as a slide-out motor or a water pump, and spreading those costs across months keeps the budget honest.
 
 Health insurance deserves its own mention because it surprises people. When you leave employer-sponsored coverage, you're looking at marketplace plans that, depending on your income and state of domicile, can run $400 to $800 per month for a couple. This is non-negotiable. One ER visit without coverage will end your full-time RV dream faster than anything else.
 

@@ -64,7 +64,7 @@ These figures assume you're loaded and driving real highway miles, not empty on 
 
 ## How to Calculate Your Own Number Accurately
 
-Don't trust your rig's onboard computer. Mine reads optimistically by about 0.8 mpg compared to tank-to-tank math. Here's the right way:
+Don't trust your rig's onboard computer. Many onboard displays read optimistically compared to tank-to-tank math. Here's the right way:
 
 Fill your tank completely at your starting point. Note the odometer. Drive your normal route for at least 200 miles, ideally 400-500 for a reliable sample, short hops will skew things. At your next stop, fill up completely again and note the gallons pumped and odometer reading.
 
@@ -102,7 +102,7 @@ You can't change the weight of your rig much. You can influence almost everythin
 
 Fuel is significant, but it's not your only per-mile cost. Tires on a Class A can run $2,500 to $4,000 for a full set replacement, and most full-timers replace them every 30,000 to 50,000 miles. That's roughly 5 to 13 cents per mile just in tire amortization. Add oil changes (a diesel pusher oil change can cost $200-$400), brake wear, transmission service, and the inevitable repair that will find you at the worst possible moment (a failed slide motor, for example, can easily run $1,000 or more), and your true cost per mile is considerably higher than fuel alone.
 
-A realistic all-in operating cost for a large gas Class A driven 20,000 miles per year often runs between 65 cents and $1.10 per mile when you factor in fuel, maintenance, tires, and insurance. That doesn't include campsite costs, groceries, or the clutch cable that snapped in rural Nevada. That's just keeping the wheels turning.
+Once you factor in fuel, maintenance, tires, and insurance, a large gas Class A driven 20,000 miles per year can cost far more per mile than fuel alone suggests. Campsite costs and groceries come on top of that. That's just keeping the wheels turning.
 
 The point isn't to discourage full-timing. Rather, many people run out of money by month three because they budgeted based on optimistic mpg estimates and underestimated how many fill-ups 25,000 miles requires. Know your number before you go. Recalculate it after your first month on the road. Adjust accordingly. The road is worth it when you've done the math honestly.
 

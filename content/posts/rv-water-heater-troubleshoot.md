@@ -39,7 +39,7 @@ Most people assume water heater issues are complicated. They're usually not. Mos
 | Heating Element | $20-40 | 30-45 minutes | Every 3-5 years |
 | Thermostat/High-Limit Switch | $15-30 | 15-25 minutes | As needed |
 
-Before you start poking around, you need to know which heater you have. There are two main brands that cover probably 90% of the RV market: Atwood (now Dometic) and Suburban. They work differently enough that advice for one doesn't always apply to the other.
+Before you start poking around, you need to know which heater you have. Atwood (now Dometic) and Suburban are among the most common brands, and they work differently enough that advice for one doesn't always apply to the other.
 
 Atwood/Dometic units have an aluminum tank. Suburban units have a steel tank with a glass lining, and they use an anode rod that needs annual replacement. If you've got a Suburban and you've never replaced the anode rod, do that first before anything else. A corroded or depleted rod is behind a lot of the funky smell and heating complaints people chase for weeks. A replacement rod costs about $8 at any Camping World or on Amazon, and swapping it takes ten minutes with a 1-1/16" socket.
 

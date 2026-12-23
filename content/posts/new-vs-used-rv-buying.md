@@ -25,7 +25,6 @@ author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-A brand-new Class A motorhome rolled out of a dealership in Phoenix last spring. Sticker price: $187,000. By the time the buyer drove it 400 miles to their first campsite in Sedona, three things had already stopped working: the slide-out motor was grinding, the bathroom exhaust fan was dead, and a cabinet door had popped off its track. The dealer fixed it all under warranty, sure. But that buyer spent their first week of "freedom" on the phone with a service department instead of hiking red rocks. Stories like this are common among first-time RV buyers.
 
 This isn't an argument against buying new. Sometimes new is the right call. But the new-versus-used decision deserves a lot more honesty than the average RV sales floor is going to give you.
 
@@ -33,7 +32,7 @@ This isn't an argument against buying new. Sometimes new is the right call. But 
 
 Let's talk depreciation first. It's the financial lynchpin here.
 
-A new RV loses roughly 20 to 25 percent of its value the moment you sign the papers. By the end of year one, you're typically looking at a 30 percent drop. That means a $100,000 motorhome is worth somewhere around $70,000 after twelve months, assuming you haven't put a scratch on it. RVs depreciate faster than almost any other major purchase, including most boats and certainly most cars.
+A new RV often loses a significant share of its value soon after you sign the papers, and the drop in the first year is usually steep. RVs tend to depreciate faster than many other major purchases, including most boats and cars.
 
 So when you buy new, you're paying a significant premium for factory warranty coverage, the knowledge that no one has abused it before you, and the psychological comfort of being the first one to sleep in it. Those things have real value. But you need to know what they cost.
 

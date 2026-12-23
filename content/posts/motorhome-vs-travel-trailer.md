@@ -120,7 +120,7 @@ Well-equipped trailers and van conversions tend to work well for boondocking. Mo
 
 Neither RVs nor travel trailers are investments. Let's be honest about that upfront.
 
-RVs depreciate hard. A new motorhome can lose 20 to 30 percent of its value in the first two years. Travel trailers aren't much better, though their lower starting price means the raw dollar loss is smaller.
+RVs depreciate hard. A new motorhome can lose a large share of its value in the first few years. Travel trailers aren't much better, though their lower starting price means the raw dollar loss is smaller.
 
 What holds value better is brand reputation and mechanical simplicity. A used Airstream Bambi from 2015 holds its value remarkably well because of brand demand and build quality. A diesel pusher from a manufacturer that went bankrupt (several have in the last decade) can be nearly worthless because parts and service become nearly impossible to source.
 

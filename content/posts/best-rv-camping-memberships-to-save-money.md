@@ -82,7 +82,7 @@ BLM and National Forest land in the western U.S. is free camping, no membership 
 
 FreeCampsites.net is free and surprisingly comprehensive, though comments sometimes get stale.
 
-None of this replaces a good membership if you want hookups or amenities. But if your rig can handle boondocking, BLM knowledge plus a $35 app subscription will outperform a $500 membership nine times out of ten.
+None of this replaces a good membership if you want hookups or amenities. But if your rig can handle boondocking, BLM knowledge plus a $35 app subscription can often cost far less than a full membership.
 
 ## Building a Stack That Actually Works
 

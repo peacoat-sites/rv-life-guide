@@ -40,7 +40,7 @@ New RVs depreciate approximately 20-30% the moment you drive off the lot, and so
 
 The reason is partly structural. RVs are discretionary purchases. Nobody "needs" one the way they need a reliable car for work. So the resale market is highly sensitive to economic wobbles, fuel prices, and even interest rates, all of which have been making life interesting as of 2026. When buyers get squeamish, dealers drop offers fast.
 
-For example, a Class A purchased new in 2017 for $89,000 might fetch only around $54,000 at trade-in by 2021 in good condition.  That is $35,000 gone in four years, even with good upkeep. 
+For example, suppose a Class A bought new for $89,000 is worth about $54,000 at trade-in four years later. That is a $35,000 drop even with good upkeep.
 
 ## Depreciation by RV Type
 
@@ -56,7 +56,7 @@ Not all RVs fall off the cliff at the same rate. Here's a realistic picture base
 | Travel Trailer | $15,000-$65,000 | 15-22% | 62-68% | 52-60% |
 | Toy Hauler | $30,000-$90,000 | 18-25% | 58-65% | 48-55% |
 
-The Class B (camper van) category has done something interesting over the past several years: resale values have stayed stronger than almost any other RV type. Partly that's the van life cultural moment, partly it's that they're easier to use as daily drivers, and partly it's that quality builders like Airstream and Winnebago have limited production on the most popular models. A used Airstream Interstate from 2021 is still pulling close to 70% of original MSRP in many markets right now. That's unusual.
+The Class B (camper van) category has done something interesting over the past several years: resale values have stayed stronger than almost any other RV type. Partly that's the van life cultural moment, partly it's that they're easier to use as daily drivers, and partly it's that quality builders like Airstream and Winnebago have limited production on the most popular models. That's unusual.
 
 ## What Actually Accelerates Depreciation
 
@@ -74,9 +74,9 @@ Two to four years old is generally the sweet spot for buyers. The original owner
 
 For example, consider a buyer looking at a 2022 Tiffin Allegro Red 33AA (originally $112,000 new) in 2026 with 28,000 miles. Current asking price in private party market: approximately $74,000-$78,000. That buyer captured roughly $34,000-$38,000 of depreciation they didn't have to pay. Bought new, that buyer would be at $78,000 or so by now anyway. The used buyer comes out about $34,000 ahead on day one.
 
-Compare that to: Buyer who bought the same rig new in 2022 for $112,000, now selling in 2026 at $76,000. That's $36,000 in depreciation absorbed over four years, roughly $9,000 per year, not counting financing interest.
+For example, suppose the buyer above had bought the same rig new for $112,000 in 2022 and sold it in 2026 for $76,000. That would be $36,000 in depreciation over four years, roughly $9,000 per year, not counting financing interest.
 
-That said, buying a used rig does not mean buying blind. A pre-purchase inspection from a certified RV technician (budget $250-$450 depending on rig size and region) is non-negotiable. Skipping the inspection to save $300 can easily result in discovering roof delamination that costs $4,700 to $6,200 to repair. The inspection pays for itself in almost every transaction.
+That said, buying a used rig does not mean buying blind. A pre-purchase inspection from a certified RV technician (budget $250-$450 depending on rig size and region) is non-negotiable. Skipping the inspection to save $300 can easily result in discovering roof delamination that costs $4,700 to $6,200 to repair. The inspection often pays for itself.
 
 ## Slowing Your Own Depreciation
 

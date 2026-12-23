@@ -12,7 +12,7 @@ faqs:
  - q: "Why does my Class A get worse MPG than advertised?"
    a: "Advertised specs assume highway cruising at optimal RPM. In real use, loaded tanks, air conditioning, headwinds, and hills all reduce economy 20-40%. Say a brochure claims 8 MPG on a Class A. A 20-40% drop puts you at roughly 4.8 to 6.4 MPG, so budget with the lower figure and confirm it by logging your own fill-ups and miles."
  - q: "Is diesel really cheaper than gas when you factor in the premium?"
-   a: "Barely. My diesel pusher averages 10 MPG at $4.83/gal = $0.48/mile. A gas Class A gets 8 MPG at $3.91/gal = $0.49/mile. The cost per mile is nearly identical. Diesel wins on range (larger tanks, longer between fill-ups)."
+   a: "Often, barely. Diesel costs more per gallon, but many diesel rigs get better mileage, so the cost per mile can end up close to gas. Diesel usually wins on range because of larger tanks and longer stretches between fill-ups."
  - q: "Should I tow or motorhome?"
    a: "Class B van: $0.24/mile (most efficient). Towing trailer: $0.43/mile. Class A: $0.48/mile. If fuel cost matters, go small. If comfort and living space matter, motorhome costs the extra $0.20-0.24/mile."
  - q: "How much does speed affect towing MPG?"
@@ -62,7 +62,7 @@ This isn't theoretical. Routing winter trips through the South and Southwest to 
 
 Here's how the numbers compare across three common setups:
 
-**Class A Motorhome (Diesel, 10 years old):**
+**Class A Motorhome (Diesel):**
 - Real-world MPG: 7-9 (not the 10-12 brochure promised)
 - Average: 8 MPG
 - 5,000-mile trip fuel cost: $2,415
@@ -92,7 +92,7 @@ Here's how the numbers compare across three common setups:
 
 Speed is the easiest fuel cost to control, and it's easy to ignore when you're running behind schedule. Picture [towing a trailer](/what-truck-to-tow-fifth-wheel/) at 70 mph most of the day and seeing 7 MPG on the fuel log. The same trailer, truck, and route at 60 mph can return around 11 MPG. Track your MPG at different speeds and you'll see the gap yourself.
 
-**The math:** Speed creates exponential aerodynamic drag. The difference between 60 and 70 mph is only 17% faster, but you lose 35-40% of your fuel economy.
+**The math:** Speed creates exponential aerodynamic drag. The difference between 60 and 70 mph is only 17% faster, but fuel economy can drop noticeably at the higher speed.
 
 **Worked example:**
 - 3,000 miles at 60 mph average = 231 gallons at 13 MPG = $903 fuel cost

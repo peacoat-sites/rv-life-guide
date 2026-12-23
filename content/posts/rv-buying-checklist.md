@@ -41,7 +41,7 @@ Start by answering four concrete questions before you look at a single unit:
 
 **Where are you going?** Boondocking in Utah's canyon country requires solar, large holding tanks, and ideally a four-season package. Full hookup RV parks near the interstate require almost nothing special. These are different rigs.
 
-**What's your real budget, all-in?** The purchase price is maybe 60-70% of the first-year cost for most buyers. Add insurance (plan $1,200 to $3,000 annually depending on rig size and coverage), registration (which can be shocking in states like California or Colorado), campground costs, fuel if it's a motorhome, and an emergency repair fund. Set aside a minimum of $5,000 for repairs and keep it untouched. Slide seals, inverters, and roof repairs can show up without warning, and a cushion keeps a surprise bill from becoming a crisis.
+**What's your real budget, all-in?** The purchase price is often only part of the first-year cost for most buyers. Add insurance (plan $1,200 to $3,000 annually depending on rig size and coverage), registration (which can be shocking in states like California or Colorado), campground costs, fuel if it's a motorhome, and an emergency repair fund. Set aside a minimum of $5,000 for repairs and keep it untouched. Slide seals, inverters, and roof repairs can show up without warning, and a cushion keeps a surprise bill from becoming a crisis.
 
 ## The Pre-Purchase Inspection: What to Check, Room by Room
 

@@ -69,8 +69,6 @@ Connect your pressure regulator directly to the campground spigot, before your h
 
 Here is a hypothetical example. Say you're parked in Quartzsite in peak season, where municipal supply can run high. You've been getting micro-leaks at three different connection points and can't figure out why. You test the campground pressure with a simple [water pressure gauge](https://www.amazon.com/s?k=water+pressure+gauge+garden+hose&tag=contentportfo-20) and it reads 94 PSI. That's far above what RV fittings are built for. Adding a Watts LF263A set to 50 PSI brings it back into range, and slow leaks at push-in fittings often stop once they're no longer under constant overpressure. That's not magic, that's just physics. If leaks continue after you drop the pressure, tighten or replace the specific fitting.
 
-Another scenario: My neighbor at a state park in Missouri had a flow-through Camco that was two seasons old. He was getting about 28 PSI at his shower. He assumed the park had low pressure. The park measured 72 PSI at his pedestal. His regulator diaphragm had worn and was restricting flow even in the "open" position. Replaced it with a new $13 unit. Pressure jumped to 48 PSI immediately.
-
 ## What About Winterizing and Storage?
 
 A lot of people store their regulator inside the RV during the off-season and forget about it until next spring. Fine in principle, but two things to know: first, always blow the regulator dry before storing it. Trapped water freezes and can crack the body even on brass units. Second, those glycerin-filled gauges on adjustable regulators can fog or develop bubbles if stored in extreme heat (think a Texas summer in a storage unit). A fogged gauge still works mechanically but you can't read it, which defeats the point.

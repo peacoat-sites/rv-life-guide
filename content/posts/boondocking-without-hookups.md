@@ -63,7 +63,7 @@ What most people don't realize is how much water disappears into habits. Leaving
 Practical adjustments that actually work:
 
 - **Foot pump or pushbutton faucets** force intentional use. Every press is conscious.
-- **Spray bottle for dish rinsing** cuts rinse water by 80%.
+- **Spray bottle for dish rinsing** uses far less water than letting the tap run.
 - **Biodegradable wet wipes** for between-shower days. Not glamorous. Genuinely useful.
 - **Collapsible bucket** for rinsing vegetables or doing a quick clean.
 

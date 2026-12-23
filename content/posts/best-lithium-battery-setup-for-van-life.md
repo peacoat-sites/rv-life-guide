@@ -79,14 +79,6 @@ Here's the part that doesn't get explained well in most "van build" content. The
 
 Prices current as of July 2026 and sourced from Amazon and manufacturer sites. They fluctuate, especially the panel prices.
 
-Three example builds that illustrate different approaches:
-
-Weekend warrior, 100Ah Ampere Time + 200W Renogy + Victron 75/15 + no inverter → total spend $847, runs fridge and lighting through 2-day trips with no issues, struggles on longer cloudy stretches → upgraded to 200Ah six months later.
-
-Full-time couple, 300Ah SOK bank + 400W solar + Victron SmartSolar 100/30 + Renogy DC-DC 40A + Renogy 2000W inverter → total build cost approximately $2,247, powers two laptops, full fridge, CPAP machine, and occasional blender use without anxiety → reported zero power stress after 11 months on the road.
-
-Off-grid heavy user, 400Ah Battle Born + 600W solar + Victron SmartSolar 150/35 + Victron Orion isolated + Victron Multiplus → total spend approximately $6,300 installed, runs a full workstation setup and a small espresso machine daily → zero grid time for 8 months straight in the Southwest.
-
 ## Cold Weather and One Thing Most Guides Miss
 
 LiFePO4 has a real weakness and not enough articles take it seriously. These batteries cannot be charged below 32°F without risking permanent damage to the cells. Discharging in cold is mostly fine; charging is not. Some premium batteries (Battle Born's heated models, for example) have internal heaters that run off the battery itself to warm the cells before allowing charge. They cost more. In a cold-climate build, think the Pacific Northwest winters or the Rockies in November, they're worth it.

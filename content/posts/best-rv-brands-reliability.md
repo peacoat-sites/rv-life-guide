@@ -29,7 +29,7 @@ You spend $85,000 on a brand-new Class A motorhome, pull out of the dealership l
 
 ## Why RV Quality Is So Hard to Pin Down
 
-Let's get something uncomfortable out of the way first. No RV brand is consistently excellent across all product lines. Not one. Thor, Forest River, Winnebago, Airstream, they all have lemons rolling off the same assembly lines in Elkhart, Indiana, where an estimated 80% of North American RVs are manufactured. The problem is structural: RVs are built fast, with a workforce facing serious turnover, combining dozens of subcontracted components (appliances, chassis, slides, plumbing) that no single company fully controls.
+Let's get something uncomfortable out of the way first. No RV brand is consistently excellent across all product lines. Not one. Thor, Forest River, Winnebago, Airstream, they all have lemons rolling off the same assembly lines in Elkhart, Indiana, where many North American RVs are manufactured. The problem is structural: RVs are built fast, with a workforce facing serious turnover, combining dozens of subcontracted components (appliances, chassis, slides, plumbing) that no single company fully controls.
 
 That said, some brands do meaningfully better than others. Within brands, some product lines are dramatically more reliable than others. The difference between a Forest River Berkshire and a Forest River Cherokee is enormous, even though they share a parent company. So you have to go a level deeper than brand names alone.
 

@@ -70,14 +70,14 @@ The base monthly fee is not your real cost. Forwarding is where the math shifts.
 
 If you get mail forwarded once a month (a common pattern for full-timers), and you've got a mix of letters and a package or two, you're realistically looking at $15-25 per forwarding plus postage. Most services charge for the weight and the service fee separately. Say, as an example, a 3.2 lb Priority Mail box costs $17.40 in postage plus a $4 service fee, for $21.40 total. That's not unreasonable, but if you're forwarding twice a month, you're adding $400-500 a year in forwarding costs alone on top of the subscription.
 
-Scenario 1: Light mail user, one forward per month, Escapees base plan.
+For example, suppose a light mail user gets one forward per month on the Escapees base plan.
 Cost breakdown: $144/year subscription + ~$240 forwarding = roughly $384/year total.
 
-Scenario 2: Active mail user, two forwards per month, some packages, Traveling Mailbox.
+For example, suppose an active mail user forwards twice a month, including some packages, through Traveling Mailbox.
 Cost breakdown: $180/year subscription + ~$540 forwarding = roughly $720/year.
 
-Scenario 3: Business owner, frequent forwarding, Earth Class Mail upper tier.
-Could easily hit $1,200+ per year, which is real money but potentially tax-deductible depending on your situation (an accountant can confirm).
+For example, suppose a business owner forwards mail often and picks a higher-tier plan.
+Costs in that case could run well above the lighter scenarios, which is real money but may be tax-deductible depending on your situation (an accountant can confirm).
 
 ## The Scan Quality Problem Nobody Talks About
 

@@ -77,7 +77,7 @@ Summer-only territory for most rigs unless yours is built for real cold. Glacier
 
 ## Best Specific Campgrounds Worth Planning Around
 
-These aren't all in the same category, but each one has held up across multiple visits or comes highly recommended from the full-timer community for specific reasons.
+These aren't all in the same category, but each one is often recommended in full-timer circles for specific reasons.
 
 | Campground | Location | Best For | Hookups | Approx. Cost |
 |---|---|---|---|---|

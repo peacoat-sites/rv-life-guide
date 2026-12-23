@@ -96,7 +96,7 @@ One more thing: not everyone likes dogs. Even friendly, quiet dogs. Some campgro
 
 This is where something slightly unpopular needs saying: most full-timers don't properly restrain their dogs while driving.
 
-A dog loose in the cab or passenger seat is a projectile in a collision. A 65-lb dog hits at roughly 2,600 lbs of force in a 40mph crash. That figure comes from the Center for Pet Safety's crash testing research. It's comfortable to have a dog next to you, and most drives go fine. But.
+A dog loose in the cab or passenger seat can become a projectile in a collision. It's comfortable to have a dog next to you, and most drives go fine. But.
 
 The options that actually work: a crate bolted or strapped down in the truck bed cap or cargo area, or a crash-tested harness tethered to a seatbelt. The Sleepypod Clickit Sport ($80-90) is one of the few harnesses that has passed third-party crash testing. Most harnesses on the market have not. The Center for Pet Safety has a testing database that's worth checking before you buy.
 

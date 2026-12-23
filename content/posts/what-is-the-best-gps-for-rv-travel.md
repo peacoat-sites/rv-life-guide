@@ -27,7 +27,7 @@ faqs:
 
 The GPS market is flooded with options, but only a handful are actually built for the specific demands of RV travel. The right answer depends on your rig size and how you travel, but for most full-timers and serious RV travelers, a dedicated RV GPS unit (Garmin's RV-specific lineup being the most widely recommended) beats a phone app or a standard car GPS by a significant margin. If you're in a Class A pushing 40 feet and 26,000 pounds, that distinction isn't academic.
 
-The core problem with generic GPS units is that they don't know you're driving a truck with a 13.5-foot trailer through a tunnel rated for 11 feet. Phone apps are useful for a lot of things, but most still lack the routing profiles that account for your rig's height, weight, length, and propane restrictions. That gap has caused real damage to real Rigs. Bridges, low overhangs, steep grades, and weight-restricted roads are the hazards that make RV-specific routing worth paying for.
+The core problem with generic GPS units is that they don't know you're driving a truck with a 13.5-foot trailer through a tunnel rated for 11 feet. Phone apps are useful for a lot of things, but most still lack the routing profiles that account for your rig's height, weight, length, and propane restrictions. Bridges, low overhangs, steep grades, and weight-restricted roads are the hazards that make RV-specific routing worth paying for.
 
 One more thing before getting into specifics: no GPS is a substitute for pre-trip route research. Use your GPS as a decision-support tool, not an autopilot. Cross-check unusual routes on Google Maps satellite view or state DOT sites, especially in mountainous terrain.
 

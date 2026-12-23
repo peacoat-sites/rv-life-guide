@@ -63,7 +63,7 @@ Actual numbers are more useful than vague ranges, so here are the specifics.
 
 **Destination resorts and premium parks:** $90 to $200+ a night. Places like Jellystone Park in the Poconos, Westgate River Ranch in Florida, or any coastal California park in summer. These are vacation destinations first, campgrounds second.
 
-The average full-hookup site at a private campground in the U.S. ran about $50 to $65 a night in 2023, based on RV Industry Association data. That's $1,500 to $2,000 a month if you're staying put. Full-time RVers who don't plan for this reality get into serious financial trouble fast.
+Full-hookup sites at private campgrounds often cost a good deal per night, and staying put for a month adds up quickly. Full-time RVers who don't plan for this can run into serious money trouble.
 
 ## Monthly and Annual Rates: The Math That Makes Full-Time Viable
 

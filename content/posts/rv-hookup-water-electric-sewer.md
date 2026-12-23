@@ -58,7 +58,7 @@ If you're new to this, the amp service question trips people up first. Most olde
 
 The actual pedestal connection is straightforward: flip the breaker off before you plug in. This matters especially on 50-amp hookups because those connectors are large and you want to avoid any arcing. Plug in, then flip the breaker on. When you disconnect, reverse it: breaker off first, then unplug.
 
-What most people don't realize is that campground power quality varies wildly. State parks tend to be better maintained than some private campgrounds built in the 1970s and never seriously upgraded. Voltage can dip as low as 103 volts at a busy campground during peak usage times when everyone is running their AC. That low voltage actually damages your appliances over time more than a spike does. A good surge protector with an EMS (Electrical Management System) monitors voltage and cuts power if it drops dangerously low.
+Campground power quality varies a lot. Some private campgrounds, especially older ones that have not been upgraded, can have low voltage during peak times when many RVs run their air conditioners at once. Low voltage can wear on appliances over time. A good surge protector with an EMS (Electrical Management System) monitors voltage and cuts power if it drops dangerously low.
 
 One more thing: extension cords. Don't use them. If your cord doesn't reach the pedestal, buy a longer 30-amp or 50-amp shore power cord, not a home extension cord run in series. The amperage you're pulling will overheat a household extension cord.
 
