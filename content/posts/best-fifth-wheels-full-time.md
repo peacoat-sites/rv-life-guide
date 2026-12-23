@@ -78,24 +78,17 @@ Diesel vs. gas is a real debate. Diesel trucks generally get better mileage whil
 
 The rig that comes off the dealer lot is a starting point, not a finished home. Most serious full-timers make significant modifications in the first year. Here are the ones that matter most.
 
-**Power management.** Shore power isn't always available, and generators are loud and expensive to run constantly. A solar and lithium battery system is the single most impactful upgrade for full-time living flexibility. A 400-watt to 800-watt solar array paired with 200 to 400 amp-hours of lithium (LiFePO4) batteries gives you several days of independent living. A [battery monitor like the Victron BMV-712](https://amzn.to/3example) (affiliate link, we may earn a commission) tells you exactly what's going in and coming out so you're never guessing.
+**Power management.** Shore power isn't always available, and generators are loud and expensive to run constantly. A solar and lithium battery system is the single most impactful upgrade for full-time living flexibility. A 400-watt to 800-watt solar array paired with 200 to 400 amp-hours of lithium (LiFePO4) batteries gives you several days of independent living. A battery monitor like the Victron BMV-712 tells you exactly what's going in and coming out so you're never guessing.
 
-**Surge protection.** Campground power is dirty. Voltage spikes and low-voltage conditions destroy inverters, refrigerators, and air conditioner compressors. A [Progressive Industries EMS-HW50C hardwired surge protector](https://amzn.to/3example) (affiliate link) is a $300 investment that can prevent repair bills in the thousands. Say a power surge fries an air conditioner and a converter: a $3,000 repair would cost ten times what the protector did.
+**Surge protection.** Campground power is dirty. Voltage spikes and low-voltage conditions destroy inverters, refrigerators, and air conditioner compressors. A Progressive Industries EMS-HW50C hardwired surge protector is a $300 investment that can prevent repair bills in the thousands. Say a power surge fries an air conditioner and a converter: a $3,000 repair would cost ten times what the protector did.
 
-**Water filtration.** City water hookups vary wildly in quality. A good inline filter removes sediment, chlorine, and other contaminants before they hit your fresh tank or plumbing. The [Camco TastePURE water filter](https://amzn.to/3example) (affiliate link) is inexpensive and widely trusted. For longer stays, a countertop reverse osmosis system makes a real difference in water quality.
+**Water filtration.** City water hookups vary wildly in quality. A good inline filter removes sediment, chlorine, and other contaminants before they hit your fresh tank or plumbing. The Camco TastePURE water filter is inexpensive and widely trusted. For longer stays, a countertop reverse osmosis system makes a real difference in water quality.
 
-**Leveling.** Even with an auto-leveling system, having a set of [Lynx Leveling blocks](https://amzn.to/3example) (affiliate link) on hand gets you through situations where the auto-levelers don't have enough range. Uneven sites are everywhere outside of premium resorts.
+**Leveling.** Even with an auto-leveling system, having a set of Lynx Leveling blocks on hand gets you through situations where the auto-levelers don't have enough range. Uneven sites are everywhere outside of premium resorts.
 
 **Cellular connectivity.** This is your internet, your work connection, and your entertainment. A dedicated cellular router with an external antenna, like the Pepwave MAX BR1 or the Starlink RV option, is worth more than almost any other upgrade if you work remotely.
 
 The rig is only part of the equation. The rest is how you handle the inevitable breakdowns, the campsite that floods at midnight, the propane that runs out in January, and the 200-mile detour you didn't plan. Build a cushion for them: keep an emergency fund, carry a basic tool and spare-parts kit, and know your roadside assistance coverage before you need it. A well-built fifth wheel gives you the foundation. It won't make the hard days disappear, but waking up in a space that feels like home, wherever you parked it the night before, makes a real difference on the long haul.
-
-## Sources
-
-- [battery monitor like the Victron BMV-712](https://amzn.to/3example)
-- [Progressive Industries EMS-HW50C hardwired surge protector](https://amzn.to/3example)
-- [Camco TastePURE water filter](https://amzn.to/3example)
-- [Lynx Leveling blocks](https://amzn.to/3example)
 
 ---
 

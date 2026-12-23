@@ -48,7 +48,7 @@ Most factory RVs come with a single Group 24 or Group 27 lead-acid battery. That
 
 The first real upgrade worth making is moving to lithium. Two 100Ah lithium iron phosphate (LiFePO4) batteries give you 200 usable amp-hours, nearly four times what a single factory lead-acid battery offers. The upfront cost stings, around $400-800 per 100Ah battery depending on brand, but the math over three to five years of boondocking makes it obvious.
 
-If you're not ready to replace your batteries, at minimum you need to understand what you're actually drawing. A [battery monitor like the Victron BMV-712](https://amzn.to/3example) gives you real-time state of charge, current draw in amps, and time remaining. Without one, you're guessing. With one, you're making decisions. *(Disclosure: this site may earn a commission on qualifying purchases.)*
+If you're not ready to replace your batteries, at minimum you need to understand what you're actually drawing. A battery monitor like the Victron BMV-712 gives you real-time state of charge, current draw in amps, and time remaining. Without one, you're guessing. With one, you're making decisions.
 
 **Solar** is the other half. A 200-watt panel in full Arizona sun produces roughly 60 to 80 amp-hours per day. In Oregon in November? That same panel might give you 15. Understand your geography and season before you trust the math. For full-time boondocking in most of the American West, 400 watts of solar paired with a good MPPT charge controller is a starting point, not a ceiling.
 
@@ -67,7 +67,7 @@ Practical adjustments that actually work:
 - **Biodegradable wet wipes** for between-shower days. Not glamorous. Genuinely useful.
 - **Collapsible bucket** for rinsing vegetables or doing a quick clean.
 
-For sourcing water on the road, [iOverlander](https://www.ioverlander.com) and Campendium list water fill stations near popular dispersed camping areas. Many BLM offices, ranger stations, and small-town parks have spigots. Carry a [quality inline water filter](https://amzn.to/3example2) and know what you're connecting to. Potable isn't always potable.
+For sourcing water on the road, [iOverlander](https://www.ioverlander.com) and Campendium list water fill stations near popular dispersed camping areas. Many BLM offices, ranger stations, and small-town parks have spigots. Carry a quality inline water filter and know what you're connecting to. Potable isn't always potable.
 
 ## Waste Management: The Part Nobody Romanticizes
 
@@ -115,9 +115,9 @@ Before leaving for any off-grid stretch longer than two nights, run through this
 | **Safety** | Weather checked for next 5 days | Reviewed |
 | **Safety** | Someone knows your location | Confirmed |
 
-The "someone knows your location" line isn't dramatic. For remote areas, consider a [Garmin inReach Mini](https://amzn.to/3example3). It's a two-way satellite communicator that works where there's zero cell signal. A flat tire or other breakdown on a remote forest road with no signal turns into an emergency fast, so treat a satellite communicator as non-negotiable gear.
+The "someone knows your location" line isn't dramatic. For remote areas, consider a Garmin inReach Mini. It's a two-way satellite communicator that works where there's zero cell signal. A flat tire or other breakdown on a remote forest road with no signal turns into an emergency fast, so treat a satellite communicator as non-negotiable gear.
 
-A [quality surge protector](https://amzn.to/3example4) is more relevant when you're back at hookups, but bringing it matters because you'll likely bounce between free camping and paid sites. Protect your investment.
+A quality surge protector is more relevant when you're back at hookups, but bringing it matters because you'll likely bounce between free camping and paid sites. Protect your investment.
 
 ## Managing Budget and Expectations Long-Term
 
@@ -141,11 +141,7 @@ Your first night on a forest road with no hookups will probably be an anxious on
 
 ## Sources
 
-- [battery monitor like the Victron BMV-712](https://amzn.to/3example)
 - [iOverlander](https://www.ioverlander.com)
-- [quality inline water filter](https://amzn.to/3example2)
-- [Garmin inReach Mini](https://amzn.to/3example3)
-- [quality surge protector](https://amzn.to/3example4)
 
 ---
 

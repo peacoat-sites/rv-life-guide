@@ -94,13 +94,7 @@ The key is matching memberships to your actual travel pattern, not the imaginary
 
 ---
 
-At $212 a year, memberships can be among the best-returning line items in an RV budget, ahead of solar upgrades or a fancy surge protector (though [you still need one of those](https://amzn.to/3surge), an unprotected rig is a bad day waiting to happen). Get the basics dialed in, map them to your real route, and you'll stop paying rack rates for the rest of your time on the road.
-
-*(This article contains affiliate links. RV Life & Van Living may earn a commission on qualifying purchases at no extra cost to you.)*
-
-## Sources
-
-- [you still need one of those](https://amzn.to/3surge)
+At $212 a year, memberships can be among the best-returning line items in an RV budget, ahead of solar upgrades or a fancy surge protector (though you still need one of those, an unprotected rig is a bad day waiting to happen). Get the basics dialed in, map them to your real route, and you'll stop paying rack rates for the rest of your time on the road.
 
 ## Further reading
 

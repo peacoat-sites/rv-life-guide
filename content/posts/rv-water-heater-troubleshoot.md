@@ -87,7 +87,7 @@ This one freaks people out more than it should, and it also gets ignored more th
 
 If your T&P (temperature and pressure) relief valve is dripping steadily, there are two possibilities. Either the valve itself has failed and needs replacement (they're $15-25 and should be replaced every few years anyway), or your water pressure is too high and the valve is doing exactly what it's supposed to do. If you're hooked up to city water without a pressure regulator, you could easily be seeing 80-100 PSI coming in, and that'll cause the T&P to weep.
 
-Get a [water pressure regulator](https://amzn.to/3example) if you don't already have one. A Watts 263A adjustable regulator set to about 55 PSI is a popular choice. It is a non-negotiable piece of gear. Saves your water heater, your fittings, your hoses, all of it. (Note: that's an affiliate link and this site may earn a commission on purchases.)
+Get a water pressure regulator if you don't already have one. A Watts 263A adjustable regulator set to about 55 PSI is a popular choice. It is a non-negotiable piece of gear. Saves your water heater, your fittings, your hoses, all of it.
 
 If pressure is fine and the valve still drips, replace the valve. Don't try to clean or reset a dripping T&P valve. They're not designed to reseat reliably once they've opened, and a failed T&P valve is a safety issue, not a minor inconvenience.
 
@@ -98,10 +98,6 @@ The bypass valve. When you winterize an RV, you (or someone) engages the water h
 Also: if your water heater is taking forever to produce hot water or you're constantly running out, the problem might not be the heater at all. Check for a cross-connection between your hot and cold lines. This happens sometimes after plumbing work or fitting failures, and cold water bleeds back into the hot side. A quick test is simple. Turn off cold water supply and open a hot tap. If water keeps flowing, you've got a cross-connection somewhere.
 
 Carrying a spare anode rod, a spare electrode, and a small jar of pipe cleaning brushes costs roughly $40 in parts and can prevent cold showers in the field.  The water heater is one of those systems that's really not that intimidating once you understand what each piece does. Open the panel, take a look, and trust yourself to figure it out.
-
-## Sources
-
-- [water pressure regulator](https://amzn.to/3example)
 
 ---
 
