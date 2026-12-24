@@ -2,7 +2,7 @@
 title: "Free Camping on BLM Land: Your RV Guide"
 date: 2026-05-23T07:19:45.162629+00:00
 draft: false
-description: "Discover the ultimate guide to BLM land camping with your RV. Learn rules, find free dispersed sites, and enjoy unlimited adventure on public lands across the U"
+description: "Discover the ultimate guide to RV camping on BLM land, with rules and free dispersed sites for public land adventures."
 image: "/img/heroes/34613381.jpg"
 categories: ["boondocking"]
 tags: ["boondocking", "free camping", "rv laws"]

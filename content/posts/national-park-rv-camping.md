@@ -2,7 +2,7 @@
 title: "National Park Camping: Your Complete RV Guide"
 date: 2026-05-27T03:50:31.360097+00:00
 draft: false
-description: "Discover the best national park RV camping tips, top destinations, and essential planning advice to make your next outdoor adventure unforgettable and stress-fr"
+description: "Discover the best national park RV camping tips, top destinations, and essential planning advice for your next outdoor adventure."
 image: "/img/heroes/35554034.jpg"
 categories: ["campgrounds"]
 tags: ["national parks", "campgrounds"]

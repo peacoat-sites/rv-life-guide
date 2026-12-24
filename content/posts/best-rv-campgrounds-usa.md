@@ -2,7 +2,7 @@
 title: "Best RV Campgrounds in the USA for Full-Timers"
 date: 2026-05-28T12:19:46.882485+00:00
 draft: false
-description: "Discover the best RV campgrounds in the USA with our top picks for scenic routes, full hookups, and family-friendly sites perfect for your next road trip advent"
+description: "Discover the best RV campgrounds in the USA with top picks for scenic routes, full hookups, and family-friendly sites."
 image: "/img/heroes/17816414.jpg"
 categories: ["campgrounds"]
 tags: ["campgrounds", "full-time living"]

@@ -2,7 +2,7 @@
 title: "Tiffin's 84-Coach Limited Edition Phaeton Is Already Turning Heads"
 date: 2026-11-22T21:54:22.001413+00:00
 draft: false
-description: "Discover Tiffin's exclusive 84-Coach Limited Edition Phaeton luxury motorhome. Premium craftsmanship, innovative features, and stunning design turning heads in"
+description: "Discover Tiffin's exclusive 84-Coach Limited Edition Phaeton luxury motorhome."
 image: "/img/heroes/9137675.jpg"
 categories: ["trending"]
 tags: ["rv brands", "rv buying"]

@@ -2,7 +2,7 @@
 title: "How to Negotiate Monthly RV Park Rates"
 date: 2026-05-21T23:59:16.409969+00:00
 draft: false
-description: "Discover affordable long term RV park rates, what to expect monthly, and tips to find the best deals on extended stays at campgrounds and RV communities near yo"
+description: "Discover affordable long-term RV park rates and tips for negotiating better monthly deals at campgrounds and RV communities."
 image: "/img/heroes/30209137.jpg"
 categories: ["campgrounds"]
 tags: ["campgrounds", "rv budget"]

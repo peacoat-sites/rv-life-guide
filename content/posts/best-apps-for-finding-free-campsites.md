@@ -2,7 +2,7 @@
 title: "Best Apps for Finding Free Campsites RVers Trust"
 date: 2026-06-05T20:48:00.914998+00:00
 draft: false
-description: "Discover the best apps for finding free campsites across the US. Save money on your next adventure with top-rated tools that locate dispersed and primitive site"
+description: "Discover the best apps for finding free campsites across the US. Save money on your next adventure with top-rated tools for locating dispersed sites."
 image: "/img/heroes/7009483.jpg"
 categories: ["apps"]
 tags: ["camping apps", "free camping"]
