@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Find the right park",
+  "intro": "Answer a few questions to narrow down your choice.",
+  "start": "purpose",
+  "nodes": {
+   "purpose": {
+    "q": "What is the main purpose of your trip?",
+    "hint": "",
+    "options": [
+     {
+      "label": "A base for the beach",
+      "next": "beach_base"
+     },
+     {
+      "label": "Nature and quiet",
+      "next": "q_power"
+     },
+     {
+      "label": "I am bringing a big rig",
+      "next": "big_rig"
+     }
+    ]
+   },
+   "q_power": {
+    "q": "Can your rig run its systems on limited power or water?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "remote_ok"
+     },
+     {
+      "label": "No",
+      "next": "skip_remote"
+     }
+    ]
+   },
+   "beach_base": {
+    "tone": "ok",
+    "tag": "Beach base",
+    "title": "Choose a county park near the water",
+    "text": "A county park near the water is hard to beat for a base on the beach. Expect a crowd and book early.",
+    "cost": ""
+   },
+   "remote_ok": {
+    "tone": "ok",
+    "tag": "Nature and quiet",
+    "title": "Pick an inland or remote park",
+    "text": "For nature and quiet, a state park inland or a remote national site will serve you better.",
+    "cost": ""
+   },
+   "big_rig": {
+    "tone": "warn",
+    "tag": "Big rig check",
+    "title": "Check fit before you commit",
+    "text": "Check length limits, turn radius, and tree clearance before you commit. Some older state park loops were built for smaller trailers.",
+    "cost": ""
+   },
+   "skip_remote": {
+    "tone": "warn",
+    "tag": "Skip in winter",
+    "title": "Skip the Everglades and Keys in winter",
+    "text": "Skip them if your rig can't run its systems on limited power or water. Those places reward preparation and punish improvisation.",
+    "cost": ""
+   }
+  }
+ }
+}
