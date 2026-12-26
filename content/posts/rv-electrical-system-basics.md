@@ -63,25 +63,6 @@ Monitoring matters more than people expect. A battery monitor (Victron's BMV-712
 
 Some people get comfortable with a plug-in setup and never think about any of this. That's fine if you stay on full hookups and never run heavy appliances at once. If you dry camp, run a fridge on 12V, or want to use the air conditioner in July, the work above is not optional.
 
-### Is a 30 amp or 50 amp RV better?
-
-Neither is better in the abstract. A 50 amp rig can run air conditioning and a microwave together and handles larger loads, but it costs more and needs a 50 amp pedestal. A 30 amp rig is cheaper and works fine for most people who manage their loads.
-
-### How long do RV house batteries last?
-
-Flooded and AGM lead-acid batteries often last a few years with regular use, while LiFePO4 lithium batteries commonly last 8 to 10 years or more. Deep discharges and poor charging shorten all of them.
-
-### Can I run an air conditioner on a 30 amp plug?
-
-Usually not at the same time as other big loads. Many 30 amp rigs can run one rooftop AC unit alone, but adding a microwave or electric heater will trip the breaker. Check your AC's running amps in the owner's manual.
-
-### Do I need a surge protector if my RV is new?
-
-Yes, because the risk is at the campground, not the rig. Bad pedestals affect new and old RVs alike, and a surge protector or EMS costs much less than replacing a damaged air conditioner or converter.
-
-### Can I charge lithium batteries in cold weather?
-
-Most lithium batteries won't charge below about 32°F without built-in heating or low-temperature protection. Check the battery's specifications before buying, and keep the battery compartment warm if you camp in freezing conditions.
 
 ## Sources
 

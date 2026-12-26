@@ -128,25 +128,6 @@ Roof work at height, electrical changes beyond replacing a fuse, and gas applian
 
 If you can't keep up with the schedule because of time or money, prioritize tires, brakes, roof seals, and the water heater. Those four cover most of the costly failures.
 
-### How often should I replace travel trailer tires?
-
-Most manufacturers and tire makers recommend replacing trailer tires about every 5 to 6 years from their date of manufacture, even if the tread looks good. Check the four-digit DOT code on the sidewall to find the production date.
-
-### Do I need to repack trailer bearings every year?
-
-Repacking once a year or every 12,000 miles, whichever comes first, is the common guideline, but check your trailer's manual for the exact interval. Inspect the seals every time you service the hubs.
-
-### How often should I sanitize the freshwater system?
-
-Once a year is a common schedule, and always after a long storage period or if the water tastes or smells off. Follow the bleach ratio and contact time given in your owner's manual.
-
-### Can I skip the roof inspection if the trailer doesn't leave the driveway?
-
-No. Roofs can leak while parked, especially after storms, hail, or heavy snow. A twice-yearly visual check catches most problems early.
-
-### What does a basic travel trailer maintenance budget look like?
-
-A common planning figure is $800 to $2,000 per year for routine upkeep and small repairs, though older trailers, heavy use, or full-time living can push it higher. Tires and brakes are usually the largest single items.
 
 ## Sources
 
