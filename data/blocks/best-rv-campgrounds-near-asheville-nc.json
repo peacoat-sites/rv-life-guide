@@ -1,0 +1,107 @@
+{
+ "steps": {
+  "title": "Prepare before you book",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Note your rig's size and power",
+   "",
+   "Confirm details on official pages",
+   "Check reservations and book officially",
+   "Confirm your route and towing"
+  ],
+  "watch": {
+   "3": "Things go wrong most often at step three. People book a site based on a review that's a few years old, then find the loop has changed or a length limit is shorter than their rig."
+  }
+ },
+ "decide": {
+  "title": "Choose your campground type",
+  "intro": "Answer a few questions about your rig and needs to see which kind of campground fits.",
+  "start": "power",
+  "nodes": {
+   "power": {
+    "q": "Do you need electricity at your campsite?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, I need it",
+      "next": "hookups"
+     },
+     {
+      "label": "No, I can do without",
+      "next": "budget"
+     }
+    ]
+   },
+   "hookups": {
+    "q": "Do you need full hookups every night?",
+    "hint": "Full hookups are usually found at private parks.",
+    "options": [
+     {
+      "label": "Yes, every night",
+      "next": "out_private"
+     },
+     {
+      "label": "No, not every night",
+      "next": "rig"
+     }
+    ]
+   },
+   "budget": {
+    "q": "Is a tight budget your main concern?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "out_pisgah"
+     },
+     {
+      "label": "No, views matter more",
+      "next": "out_parkway"
+     }
+    ]
+   },
+   "rig": {
+    "q": "Is your rig a long fifth wheel?",
+    "hint": "Parkway sites often take a modest trailer but not a long fifth wheel.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "out_smoky"
+     },
+     {
+      "label": "No, a modest trailer",
+      "next": "out_parkway"
+     }
+    ]
+   },
+   "out_private": {
+    "tone": "ok",
+    "tag": "Full hookups",
+    "title": "Choose a private park",
+    "text": "Private parks usually give you full hookups. They cost more per night, so ask about weekly and monthly rates.",
+    "cost": ""
+   },
+   "out_pisgah": {
+    "tone": "warn",
+    "tag": "Budget pick",
+    "title": "Try Pisgah National Forest",
+    "text": "Pisgah is the best fit for tent-and-RV trips with a tight budget. Many sites have limited hookups, so confirm before you book.",
+    "cost": ""
+   },
+   "out_parkway": {
+    "tone": "warn",
+    "tag": "Views, smaller rigs",
+    "title": "Try the Blue Ridge Parkway",
+    "text": "The Parkway is the most scenic but the least forgiving about rig size and hookups. Confirm length limits first.",
+    "cost": ""
+   },
+   "out_smoky": {
+    "tone": "ok",
+    "tag": "Bigger sites",
+    "title": "Compare Great Smoky Mountains",
+    "text": "Smoky sites are bigger, but the drive is longer. Check each park campground's length limit and hookup status.",
+    "cost": ""
+   }
+  }
+ }
+}
