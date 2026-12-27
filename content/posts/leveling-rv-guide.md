@@ -118,7 +118,7 @@ If a site is frustrating you, try these fixes:
 
 ## Leveling Tools Worth Having (And What You Don't Need)
 
-| Tool | Useful? | Cost Range | My Take |
+| Tool | Useful? | Cost Range | Verdict |
 |---|---|---|---|
 | Basic bubble level | Yes | $5-15 | Start here, it's all most people need |
 | Digital/app level | Yes | Free-$20 | Great for precision, phone apps work surprisingly well |

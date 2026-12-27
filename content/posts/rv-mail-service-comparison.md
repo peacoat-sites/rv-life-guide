@@ -83,7 +83,7 @@ Costs in that case could run well above the lighter scenarios, which is real mon
 
 Scan quality varies between services. Check whether a service can produce clear scans of 8.5x11 documents at 300 DPI or better, especially if you need to read tax documents, insurance notices, or other important mail carefully. Borderline unreadable margins can make critical documents unusable.
 
-My recommendation: before you commit, ask the service to send you a sample scan. Every reputable service will do this. If they won't, move on.
+Before you commit, ask the service to send you a sample scan. Every reputable service will do this. If they won't, move on.
 
 ## Common First-Time Mistakes
 

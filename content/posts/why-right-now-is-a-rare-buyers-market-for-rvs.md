@@ -64,7 +64,7 @@ Here's the part most buying guides won't say: this window has an expiration date
 
 Once 2027 inventory fills lots and the 2026 units are actually gone, the pressure flips. Manufacturers have already cut production, which means 2027 supply will be tighter than 2026. Less supply with even moderately recovering demand is a classic price recovery setup. The Camp Addict 2026 industry guide from May noted that production cuts were already underway months before these May shipment numbers confirmed how deep the pullback actually went. The market was signaling contraction before the data confirmed it.
 
-My honest read: the sweet spot is right now through late summer 2026. Dealers want to clear 2026 inventory before Q4. Manufacturers aren't flooding the market. Diesel is cheaper than it was 30 days ago. Interest rates haven't moved dramatically enough to change the picture. All of those things could shift by fall.
+The sweet spot is right now through late summer 2026. Dealers want to clear 2026 inventory before Q4. Manufacturers aren't flooding the market. Diesel is cheaper than it was 30 days ago. Interest rates haven't moved dramatically enough to change the picture. All of those things could shift by fall.
 
 If you're a serious buyer who's been watching, the conditions you were waiting for are here. The mistake would be assuming they'll last indefinitely.
 

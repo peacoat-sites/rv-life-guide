@@ -54,7 +54,7 @@ Every RV manufacturer promises reliability. Pebble is doing something structural
 
 A conventional trailer's feature set is fixed at purchase. If the [water heater](/rv-water-heater-troubleshoot/) logic is buggy, you wait for a service appointment. If owners want a new display mode or a different charging threshold behavior, they write a forum post and hope. Pebble can push a fix overnight. The Inside EVs review from May 2026 noted that the ownership experience already felt more like a software product than a traditional RV, with the app and systems integration as central to the experience as the physical hardware.
 
-That model creates genuine stickiness and genuine risk. Stickiness because owners who've shaped the product's software feel invested. Risk because Pebble is a young company, and the thing that scares me about any early-adopter tech product is what happens if the company hits a rough patch. OTA-dependent systems need OTA support to stay functional. That's a conversation worth having before signing a six-figure check.
+That model creates genuine stickiness and genuine risk. Stickiness because owners who've shaped the product's software feel invested. Risk because Pebble is a young company, and the main worry with any early-adopter tech product is what happens if the company hits a rough patch. OTA-dependent systems need OTA support to stay functional. That's a conversation worth having before signing a six-figure check.
 
 ## What the First 250,000 Miles Actually Prove
 
