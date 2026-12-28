@@ -100,7 +100,7 @@ rv water tank management,boondocking,medium
 composting toilet rv,boondocking,medium
 rv grey water disposal,boondocking,medium
 BLM land camping rv,boondocking,high
-casino rv parking free,boondocking,medium
+casino rv parking free,boondocking,demand
 Walmart overnight rv parking,boondocking,medium
 Cracker Barrel rv parking,boondocking,medium
 national forest rv camping,boondocking,medium
@@ -207,3 +207,4 @@ rv black tank sensor not working,RV Troubleshooting,medium
 first time rv trip checklist,RV Beginners,high
 how to back up a travel trailer,RV Beginners,medium
 can you live in an rv year round,RV Living Costs,medium
+truck stop overnight rv parking,boondocking,demand

@@ -5,19 +5,19 @@
   "start": "area",
   "nodes": {
    "area": {
-    "q": "Where is the store?",
-    "hint": "Think about the state and whether it is urban.",
+    "q": "What do the signs and recent reviews say?",
+    "hint": "Look for posted signs, towing reports and city overnight parking rules.",
     "options": [
      {
-      "label": "Urban area, or California, Oregon, or parts of Colorado",
+      "label": "No overnight parking, or a city ban",
       "next": "avoid"
      },
      {
-      "label": "Rural or suburban South or Midwest",
+      "label": "Overnight stays were allowed recently",
       "next": "called"
      },
      {
-      "label": "Somewhere else",
+      "label": "I can't find anything",
       "next": "called"
      }
     ]
@@ -44,7 +44,7 @@
     "tone": "stop",
     "tag": "Move on",
     "title": "Pick another place",
-    "text": "Local rules often leave managers no choice but to say no. Thank them and move on to a campground, Cracker Barrel, or a rest area.",
+    "text": "A manager can't waive a local law or a property rule. Move on to a campground, Cracker Barrel, or a rest area that allows overnight stays.",
     "cost": ""
    },
    "call": {
