@@ -26,16 +26,20 @@
     "cost": ""
    },
    "need_hookups": {
-    "q": "Do you need full hookups or a quiet night after a long drive?",
+    "q": "What do you need for the night?",
     "hint": "",
     "options": [
      {
-      "label": "Yes",
-      "next": "campground"
+      "label": "Just a place to sleep",
+      "next": "stop_length"
      },
      {
-      "label": "No",
-      "next": "stop_length"
+      "label": "Power and water",
+      "next": "loves"
+     },
+     {
+      "label": "A quiet night",
+      "next": "campground"
      }
     ]
    },
@@ -43,7 +47,7 @@
     "tone": "warn",
     "tag": "Choose a campground",
     "title": "A campground is better",
-    "text": "If you need full hookups or a quiet night after a long drive, a campground or a dedicated overnight RV lot is the better choice.",
+    "text": "Trucks come and go all night at a truck stop. If you need a quiet night after a long drive, a campground is the better choice.",
     "cost": ""
    },
    "stop_length": {
@@ -71,7 +75,14 @@
     "tone": "warn",
     "tag": "Not a week base",
     "title": "Pick another base",
-    "text": "Truck stops are a poor base for a week. Plan a campground or another overnight RV lot for longer stays.",
+    "text": "Truck stops are a poor base for a week. Plan on a campground for longer stays.",
+    "cost": ""
+   },
+   "loves": {
+    "tone": "ok",
+    "tag": "Book a hookup site",
+    "title": "Look for a Love's RV site",
+    "text": "Some Love's stops rent RV sites with power and water. Campers reported paying about $50 to $74 a night in 2026, so compare it with nearby campgrounds.",
     "cost": ""
    }
   }
