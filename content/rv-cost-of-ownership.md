@@ -24,7 +24,7 @@ Buying an RV feels like buying freedom. But before you sign the papers, there is
 
 The sticker price is just the beginning. Add insurance, registration, storage, maintenance, fuel, campsite fees, propane, memberships, and loan interest, and the real number is often two to three times what you paid at the dealership. A $40,000 travel trailer can easily cost $8,000–12,000 per year to own and operate, even if it sits in storage most of the time.
 
-This calculator is the tool Cody and Brenna Pierce wish they had before buying their first rig. Plug in your numbers and see the full picture before you commit.
+Plug in your numbers and see the full picture before you commit.
 
 ## How to Use This Calculator
 
