@@ -1,0 +1,79 @@
+{
+ "decide": {
+  "title": "Is a truck stop right for your night?",
+  "intro": "Answer a few questions about your rig and plans to see whether a truck stop fits.",
+  "start": "rig_size",
+  "nodes": {
+   "rig_size": {
+    "q": "Is your rig over a posted length or height limit?",
+    "hint": "Check the location's posted limits before you go.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "skip_limits"
+     },
+     {
+      "label": "No",
+      "next": "need_hookups"
+     }
+    ]
+   },
+   "skip_limits": {
+    "tone": "stop",
+    "tag": "Find another spot",
+    "title": "Do not try to fit",
+    "text": "If your rig is over the length or height limits a location posts, don't try to fit it. Keep a second location in mind in case the first one says no.",
+    "cost": ""
+   },
+   "need_hookups": {
+    "q": "Do you need full hookups or a quiet night after a long drive?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "campground"
+     },
+     {
+      "label": "No",
+      "next": "stop_length"
+     }
+    ]
+   },
+   "campground": {
+    "tone": "warn",
+    "tag": "Choose a campground",
+    "title": "A campground is better",
+    "text": "If you need full hookups or a quiet night after a long drive, a campground or a dedicated overnight RV lot is the better choice.",
+    "cost": ""
+   },
+   "stop_length": {
+    "q": "Is this a single night between destinations?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, one night",
+      "next": "good_fit"
+     },
+     {
+      "label": "No, a longer stay",
+      "next": "poor_base"
+     }
+    ]
+   },
+   "good_fit": {
+    "tone": "ok",
+    "tag": "Good for one night",
+    "title": "Fine for a single night",
+    "text": "Truck stops are a good tool for a single night between destinations, especially for people who can handle diesel noise and bright lights.",
+    "cost": ""
+   },
+   "poor_base": {
+    "tone": "warn",
+    "tag": "Not a week base",
+    "title": "Pick another base",
+    "text": "Truck stops are a poor base for a week. Plan a campground or another overnight RV lot for longer stays.",
+    "cost": ""
+   }
+  }
+ }
+}
