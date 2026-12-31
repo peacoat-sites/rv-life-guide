@@ -53,7 +53,7 @@ Skip a store if:
 - the lot is small or shared with other businesses and there's no clear place for a long rig
 - nobody at the store can give you a clear yes
 
-If the answer is no, thank them and move on to a campground, Cracker Barrel, or a rest area that allows overnight stays.
+If the answer is no, thank them and move on to a campground, Cracker Barrel, or a [rest area that allows overnight stays](/rest-area-overnight-rv-parking/).
 
 {{< ib "decide" />}}
 

@@ -56,7 +56,7 @@ That price is close to what some campgrounds charge. It makes sense when you nee
 | Truck stop | Wide lanes, food and showers, engine noise all night | Bigger rigs that also need fuel or a dump station |
 | [Walmart lot](/walmart-overnight-rv-parking/) | Flat asphalt, no hookups, and rules that vary by store | A quieter night without a dump station |
 | [Cracker Barrel](/cracker-barrel-rv-parking/) | A few long spaces and a meal next door | A short stay in a smaller rig |
-| Public rest area | Restrooms, with time limits or overnight bans in some states | A nap or a short rest |
+| [Public rest area](/rest-area-overnight-rv-parking/) | Restrooms, with time limits or overnight bans in some states | A nap or a short rest |
 
 ## Before you pull in
 
