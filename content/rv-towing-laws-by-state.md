@@ -2,50 +2,99 @@
 title: "RV Towing Laws by State (2026): Max Length, Width, and Where Triple Towing Is Legal"
 slug: "rv-towing-laws-by-state"
 date: 2026-07-19
+lastmod: 2026-12-31T23:30:00Z
 author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
-description: "Maximum trailer length, maximum combined length, maximum width, and triple-towing legality for all 50 states plus DC, so you can plan a route without running afoul of a state size limit."
+description: "Motorhome and trailer length limits in 38 states, with a link to each law, plus where you can tow two trailers behind one vehicle."
 categories: ["towing"]
 featured_depth: true
 faqs:
-  - q: "What's the difference between max trailer length and max combined length?"
-    a: "Max trailer length is the limit on the trailer or fifth-wheel by itself. Max combined length is the limit on your whole rig measured bumper to bumper: tow vehicle plus trailer, or motorhome plus toad. Many states cap only the combined length and leave the trailer alone, which is why the trailer column shows 'Not set' for several states. The combined number is the one that actually governs most RV setups."
-  - q: "Is triple towing legal, and what counts as triple towing?"
-    a: "Triple towing means pulling two trailers behind one vehicle, most commonly a fifth-wheel with a boat or utility trailer behind it. It is legal in roughly half the states, banned in the other half, and a few allow it only with a fifth-wheel as the first trailer or require a special permit. Even where legal, the combined-length limit still applies, and some states set a higher combined cap specifically for triple tows."
-  - q: "How wide can my RV be?"
-    a: "Almost every state caps width at 8 feet 6 inches (102 inches), not counting safety appliances like mirrors and awnings. A handful allow slightly less or more. Because the standard is nearly uniform, width is rarely the constraint; length and triple-towing rules are where states actually differ."
+  - q: "What is the maximum length for an RV and tow vehicle together?"
+    a: "It's 65 feet in most of the states we checked. North Carolina's limit is 60 feet, while Colorado and Nevada allow 70 and some other states allow 75 or more."
+  - q: "How long can a motorhome be?"
+    a: "Most states we checked allow up to 45 feet. Nebraska, Vermont and Washington allow 46, and a few allow more. California limits motorhomes over 40 feet to certain routes."
+  - q: "Is triple towing legal?"
+    a: "It depends on the state. Arizona, Minnesota, New Mexico and several others allow two trailers within limits. Florida, North Carolina, Virginia and Washington are among the states that limit you to one."
+  - q: "How wide can an RV be?"
+    a: "The federal standard is 102 inches, or 8 feet 6 inches, on the national highway network for trucks. Many states allow a little extra for awnings. Local roads can have lower limits."
+  - q: "Which state's rules apply when I travel?"
+    a: "You have to follow the rules of the state you're driving in, even if your RV is legal at home. Plan around the strictest state on your route."
   - q: "Do I need a special license to drive a large RV?"
-    a: "In most states a standard Class C driver's license covers any RV you drive for personal use, regardless of size. A minority of states require a non-commercial Class A or B license above certain weights (often 26,000 pounds) or lengths. Check your own state's DMV rules if your rig is heavy, since the license is tied to where you are licensed, not where you travel."
-  - q: "What if my rig is legal at home but not in a state I'm driving through?"
-    a: "The law of the state you are physically in governs while you are there. A 65-foot combination that is legal at home can be over the limit in a state that caps combined length at 60 feet. Plan the route to the strictest state on it, or confirm whether that state issues a trip permit for oversize combinations."
-  - q: "Are trailer brakes required?"
-    a: "Most states require independent brakes on trailers above a weight threshold, commonly 3,000 pounds, and a breakaway system that stops the trailer if it separates. Any RV trailer heavy enough to matter is almost certainly over the threshold, so a functioning brake controller and breakaway cable are effectively mandatory. Check the specific weight trigger for states on your route."
+    a: "Some states ask for one above a certain weight or length. Check with the motor vehicle department in the state that issued your license."
 ---
+Most states we checked let a motorhome be up to 45 feet long and a tow vehicle and trailer up to 65 feet together. North Carolina's limit is lower, at 60 feet. Some states allow 70 feet or more.
 
-Most RV size rules never come up until the one trip where they do: a combined-length cap on a mountain route, a triple-towing ban at a state line with a boat trailer behind the fifth-wheel, a campground that cannot legally accept a rig over 40 feet. The limits are not hard to follow once you know them, but they are not uniform, and the number that matters, combined length, is exactly the one most owners cannot recite for the states they are about to drive through.
-
-This table gives the four figures that actually govern a route: maximum single-trailer length, maximum combined length, maximum width, and whether triple towing is legal. Plan to the strictest state on your itinerary.
+Look up every state on your route, because the limits change when you cross the line. The table covers 38 states, and each row links to the law it came from.
 
 {{< datatable "rv_towing_laws" >}}
 
-## The number that actually governs your rig
+**Not in the table:** Arkansas, Georgia, Idaho, Illinois, Indiana, Louisiana, Maryland, Oklahoma, Rhode Island, Utah, Wisconsin, Wyoming and Washington, DC. We couldn't confirm a clear RV limit in their laws, so ask the state's transportation department before you go.
 
-For most travelers the **maximum combined length** is the controlling limit, because it measures the whole setup, tow vehicle and trailer together, or motorhome and towed car. It ranges from a tight 50 feet in New Jersey and 53 feet in Mississippi up to 75 feet or more across much of the West, with Wyoming's 85 feet the most generous in the country. A 40-foot fifth-wheel behind a full-size truck runs close to 60 feet combined, which clears most states but bumps against the low-cap states, so a coast-to-coast route needs planning around them.
+## How to measure your RV
 
-The **trailer-length** column matters mainly for very long fifth-wheels and toy haulers. Where a state shows "Not set," it regulates the combination rather than the trailer alone, so the combined column is your real limit. **Width** is nearly universal at 8 feet 6 inches, so it rarely constrains anyone; mirrors and awnings do not count against it. Run the numbers for your specific setup with our [towing capacity calculator](/rv-towing-capacity-calculator/), ensuring that weight, not just length, stays legal and safe.
+Measure the whole setup, hitched and ready to drive:
 
-## Triple towing: legal in about half the country
+1. Park in a straight line on level ground.
+2. Measure from the front bumper of the tow vehicle to the rearmost point of the trailer.
+3. Include bike racks, cargo carriers and anything else that sticks out.
+4. Compare that number with the "vehicle plus trailer" column.
 
-Triple towing, pulling a second trailer behind your fifth-wheel or travel trailer, is where states genuinely split. Roughly half permit it, the rest ban it outright, and a few sit in between: Arizona and Illinois allow it only with a fifth-wheel as the lead trailer, and Wisconsin requires a permit. Where triple towing is legal, the combined-length limit still applies, and several states publish a higher combined cap that applies specifically to triple tows (Indiana, Iowa, Kansas, and Utah among them). If you tow a boat or utility trailer behind the RV, map the triple-towing column before you commit to a route, because a single banned state can force a long detour.
+Don't add up brochure lengths. The hitch, the trailer tongue and the truck bed all change the total. If you drive a motorhome and tow a car, measure both together.
 
-## Route planning around the strictest state
+Some states leave bumpers or safety devices out of the measurement. Counting everything keeps you on the safe side.
 
-The rule that trips people up is jurisdiction: while you are in a state, that state's limits apply, no matter what is legal back home. So the practical method is simple. List the states your route crosses, find the lowest combined-length cap and the triple-towing status among them, and build to that. If one state on the line is stricter than your rig allows, either reroute or check whether it offers an oversize trip permit. Our RV towing safety tips and weight-distribution hitch guide cover the handling side once the legal side checks out.
+## States where the limit has a catch
 
-State DOTs adjust these codes periodically, and special permits can raise several of the limits shown. The note above the table explains its limits. When in doubt for a specific trip, the state DOT's oversize-permit page is the definitive source.
+- **California:** Motorhomes over 40 feet, up to 45, can only use interstates and other approved routes. They can go up to one road mile off those routes for fuel, food or lodging.
+- **Michigan:** A motorhome with a trailer can be 65 feet. A truck with a trailer can be 59 feet, or 65 on designated highways.
+- **Missouri:** The 65-foot limit covers main highways and roads within 10 miles of them. On other roads it's 55 feet.
+- **New York:** A motorhome over 40 feet needs a turning diameter of 90 feet 3 inches or less, shown on a plate inside the passenger door. The 65-foot limit for combinations doesn't apply on certain designated highways.
+- **Oregon:** The 65-foot limit for RV combinations applies on highways the state has approved for that length. Other roads can have a lower limit.
+- **South Carolina:** A motorhome can be 45 feet if its turning radius is 48 feet or less.
+- **Massachusetts:** The trailer itself can't be longer than 40 feet.
+
+## Can you tow two trailers?
+
+Towing a second trailer, such as a boat behind a fifth wheel, is often called triple towing. Of the states in the table, nine allow it within limits and seven don't allow it for a normal RV trip. The rest need a call to the state.
+
+**Allowed, with limits:**
+
+- **Arizona:** The total can't be over 65 feet. The middle trailer must be a fifth wheel with brakes, and the rear one needs brakes if it weighs 3,000 pounds or more.
+- **Minnesota:** Up to 70 feet, with a full-size pickup or an RV truck-tractor rated for the full weight. The driver must be at least 18. The rear trailer can only carry things like boats, motorcycles, snowmobiles or horse gear. You can't do it in the Twin Cities metro area during weekday rush hours.
+- **Montana:** Up to 75 feet, and the rear units need breakaway brakes. Small trucks and passenger vehicles can tow only one trailer.
+- **New Mexico:** Up to 65 feet. The middle trailer needs brakes and must weigh at least as much as the last one. Both trailers together must be within your tow rating.
+- **West Virginia:** Up to 65 feet when one of the units is a travel trailer or folding camper.
+- **Iowa:** Up to 70 feet for three vehicles.
+- **Colorado:** Up to 70 feet, and no more than four units.
+- **Alaska and North Dakota:** Up to 75 feet.
+
+**Not allowed:** Florida, Hawaii, Massachusetts, North Carolina, South Carolina, Virginia and Washington limit you to one trailer. Massachusetts and Virginia can make exceptions by permit.
+
+**California** bans it for passenger vehicles, and for any vehicle that weighs less than 4,000 pounds empty. Ask the state before you try it with a heavier truck.
+
+## How wide can an RV be?
+
+The federal standard is [102 inches, or 8 feet 6 inches](https://www.law.cornell.edu/cfr/text/23/658.15), on the national highway network for trucks. Several states use the same number for RVs, including Delaware, Nevada, New Jersey and Ohio.
+
+Awnings often get a little extra room. Oregon allows a passenger-side awning to stick out up to 6 inches, and New York has a similar rule. Small local roads can have tighter limits, so watch for signs.
+
+## Before you cross a state line
+
+1. List every state on your route.
+2. Find the lowest length limit among them.
+3. Check the two-trailer rule if you're towing a boat or a car behind your trailer.
+4. Call the state if you're close to a limit. Ask whether you need a permit and which roads you can use.
+5. Check your weight too. Our [towing capacity calculator](/rv-towing-capacity-calculator/) shows whether your truck can handle the load.
+
+Following your home state's rules isn't enough. You have to meet the limits of the state you're driving in.
 
 ## Sources
 
-- [Federal Highway Administration: vehicle size and weight regulations](https://ops.fhwa.dot.gov/freight/sw/) (current)
-- [RV Industry Association: maximum RV length by state reference](https://www.rvia.org/) (2026)
+Each row in the table links to that state's law, checked on December 31, 2026. We also used:
+
+- [23 CFR 658.15, federal width standard](https://www.law.cornell.edu/cfr/text/23/658.15)
+- [Oregon Revised Statutes 818.100, exceptions to size limits](https://oregon.public.law/statutes/ors_818.100)
+- [California Vehicle Code 21715, towing more than one vehicle](https://california.public.law/codes/vehicle_code_section_21715)
+- [Virginia Code 46.2-1116, more than one trailer](https://law.lis.virginia.gov/vacode/title46.2/chapter10/section46.2-1116/)
+- [Washington RCW 46.44.036, combinations of units](https://app.leg.wa.gov/RCW/default.aspx?cite=46.44.036)

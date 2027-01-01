@@ -1,11 +1,11 @@
 {
- "title": "RV and Trailer Towing Limits by State (2026)",
- "note": "Maximum single-trailer length, maximum combined (tow vehicle + trailer) length, maximum width, and whether triple towing (pulling two trailers, e.g. a fifth-wheel plus a boat) is legal. Compiled from state DOT size-and-weight codes. 'Not set' means the state caps the combination length rather than the trailer alone. Height limit is 13'6\" in most states (14' in the West). Special permits can raise several of these; verify with the state DOT before a trip.",
+ "title": "RV length limits by state",
+ "note": "* Conditions apply; see the list of states below. Limits read from each state's law on December 31, 2026. \"Ask the state\" means the law we read doesn't give a clear answer for RVs. Longer setups may need a permit, and local roads can have lower limits.",
  "search_placeholder": "Search your state…",
  "filters": [
   {
-   "key": "triple",
-   "label": "Triple towing"
+   "key": "two",
+   "label": "Two trailers"
   }
  ],
  "columns": [
@@ -15,379 +15,288 @@
    "primary": true
   },
   {
-   "key": "trailer",
-   "label": "Max trailer"
+   "key": "mh",
+   "label": "Motorhome"
   },
   {
-   "key": "combined",
-   "label": "Max combined"
+   "key": "combo",
+   "label": "Vehicle plus trailer"
   },
   {
-   "key": "width",
-   "label": "Max width"
+   "key": "two",
+   "label": "Two trailers"
   },
   {
-   "key": "triple",
-   "label": "Triple tow"
+   "key": "law",
+   "label": "Law"
   }
  ],
  "rows": [
   {
    "state": "Alabama",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "Ask the state",
+   "two": "Ask the state",
+   "law": "<a href=\"https://codes.findlaw.com/al/title-32-motor-vehicles-and-traffic/al-code-sect-32-9-20/\" rel=\"noopener\" title=\"Alabama Code 32-9-20\" aria-label=\"Alabama Code 32-9-20\">Read</a>"
   },
   {
    "state": "Alaska",
-   "trailer": "40 ft",
-   "combined": "75 ft",
-   "width": "8'5\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "75 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://www.law.cornell.edu/regulations/alaska/17-AAC-25.012\" rel=\"noopener\" title=\"Alaska 17 AAC 25.012\" aria-label=\"Alaska 17 AAC 25.012\">Read</a>"
   },
   {
    "state": "Arizona",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "5th-wheel only"
-  },
-  {
-   "state": "Arkansas",
-   "trailer": "43'6\"",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://www.azleg.gov/ars/28/01095.htm\" rel=\"noopener\" title=\"Arizona ARS 28-1095\" aria-label=\"Arizona ARS 28-1095\">Read</a>"
   },
   {
    "state": "California",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "40 ft*",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://california.public.law/codes/vehicle_code_section_35400\" rel=\"noopener\" title=\"California Vehicle Code 35400\" aria-label=\"California Vehicle Code 35400\">Read</a>"
   },
   {
    "state": "Colorado",
-   "trailer": "Not set",
-   "combined": "60 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "70 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://colorado.public.law/statutes/crs_42-4-504\" rel=\"noopener\" title=\"Colorado CRS 42-4-504\" aria-label=\"Colorado CRS 42-4-504\">Read</a>"
   },
   {
    "state": "Connecticut",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://www.cga.ct.gov/current/pub/chap_248.htm\" rel=\"noopener\" title=\"Connecticut Sec. 14-262\" aria-label=\"Connecticut Sec. 14-262\">Read</a>"
   },
   {
    "state": "Delaware",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Varies"
-  },
-  {
-   "state": "District of Columbia",
-   "trailer": "Not set",
-   "combined": "55 ft",
-   "width": "8'0\"",
-   "triple": "Varies"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://delcode.delaware.gov/title21/c045/index.html\" rel=\"noopener\" title=\"Delaware Title 21, ch. 45\" aria-label=\"Delaware Title 21, ch. 45\">Read</a>"
   },
   {
    "state": "Florida",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
-  },
-  {
-   "state": "Georgia",
-   "trailer": "Not set",
-   "combined": "60 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Not allowed",
+   "law": "<a href=\"https://www.flsenate.gov/Laws/Statutes/2025/316.515\" rel=\"noopener\" title=\"Florida 316.515\" aria-label=\"Florida 316.515\">Read</a>"
   },
   {
    "state": "Hawaii",
-   "trailer": "Not set",
-   "combined": "65 ft",
-   "width": "9'0\"",
-   "triple": "No"
-  },
-  {
-   "state": "Idaho",
-   "trailer": "48 ft",
-   "combined": "75 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
-  },
-  {
-   "state": "Illinois",
-   "trailer": "45 ft",
-   "combined": "60 ft",
-   "width": "8'6\"",
-   "triple": "5th-wheel only"
-  },
-  {
-   "state": "Indiana",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Not allowed",
+   "law": "<a href=\"https://codes.findlaw.com/hi/division-1-government/hi-rev-st-sect-291-34/\" rel=\"noopener\" title=\"Hawaii HRS 291-34\" aria-label=\"Hawaii HRS 291-34\">Read</a>"
   },
   {
    "state": "Iowa",
-   "trailer": "53 ft",
-   "combined": "70 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://www.legis.iowa.gov/docs/code/321.457.pdf\" rel=\"noopener\" title=\"Iowa 321.457\" aria-label=\"Iowa 321.457\">Read</a>"
   },
   {
    "state": "Kansas",
-   "trailer": "Not set",
-   "combined": "70 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://www.ksrevisor.org/statutes/chapters/ch08/008_019_0004.html\" rel=\"noopener\" title=\"Kansas KSA 8-1904\" aria-label=\"Kansas KSA 8-1904\">Read</a>"
   },
   {
    "state": "Kentucky",
-   "trailer": "Not set",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
-  },
-  {
-   "state": "Louisiana",
-   "trailer": "40 ft",
-   "combined": "70 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://apps.legislature.ky.gov/law/kar/titles/603/005/070/\" rel=\"noopener\" title=\"Kentucky 603 KAR 5:070\" aria-label=\"Kentucky 603 KAR 5:070\">Read</a>"
   },
   {
    "state": "Maine",
-   "trailer": "48 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
-  },
-  {
-   "state": "Maryland",
-   "trailer": "40 ft",
-   "combined": "55 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://legislature.maine.gov/statutes/29-A/title29-Asec2390.html\" rel=\"noopener\" title=\"Maine 29-A MRS 2390\" aria-label=\"Maine 29-A MRS 2390\">Read</a>"
   },
   {
    "state": "Massachusetts",
-   "trailer": "40 ft",
-   "combined": "60 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Not allowed",
+   "law": "<a href=\"https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section19\" rel=\"noopener\" title=\"Massachusetts Ch. 90, sec. 19\" aria-label=\"Massachusetts Ch. 90, sec. 19\">Read</a>"
   },
   {
    "state": "Michigan",
-   "trailer": "45 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft*",
+   "two": "Ask the state",
+   "law": "<a href=\"https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-719\" rel=\"noopener\" title=\"Michigan MCL 257.719\" aria-label=\"Michigan MCL 257.719\">Read</a>"
   },
   {
    "state": "Minnesota",
-   "trailer": "45 ft",
-   "combined": "75 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "75 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://www.revisor.mn.gov/statutes/cite/169.81\" rel=\"noopener\" title=\"Minnesota 169.81\" aria-label=\"Minnesota 169.81\">Read</a>"
   },
   {
    "state": "Mississippi",
-   "trailer": "40 ft",
-   "combined": "53 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "Ask the state",
+   "two": "Ask the state",
+   "law": "<a href=\"https://codes.findlaw.com/ms/title-63-motor-vehicles-and-traffic-regulations/ms-code-sect-63-5-19/\" rel=\"noopener\" title=\"Mississippi Code 63-5-19\" aria-label=\"Mississippi Code 63-5-19\">Read</a>"
   },
   {
    "state": "Missouri",
-   "trailer": "Not set",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft*",
+   "two": "Ask the state",
+   "law": "<a href=\"https://revisor.mo.gov/main/OneSection.aspx?section=304.170\" rel=\"noopener\" title=\"Missouri 304.170\" aria-label=\"Missouri 304.170\">Read</a>"
   },
   {
    "state": "Montana",
-   "trailer": "Not set",
-   "combined": "75 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "55 ft",
+   "combo": "75 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://archive.legmt.gov/bills/mca/title_0610/chapter_0100/part_0010/section_0040/0610-0100-0010-0040.html\" rel=\"noopener\" title=\"Montana MCA 61-10-104\" aria-label=\"Montana MCA 61-10-104\">Read</a>"
   },
   {
    "state": "Nebraska",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "46 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://nebraskalegislature.gov/laws/statutes.php?statute=60-6,290\" rel=\"noopener\" title=\"Nebraska 60-6,290\" aria-label=\"Nebraska 60-6,290\">Read</a>"
   },
   {
    "state": "Nevada",
-   "trailer": "Not set",
-   "combined": "70 ft",
-   "width": "8'6\"",
-   "triple": "Varies"
+   "mh": "Ask the state",
+   "combo": "70 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://www.leg.state.nv.us/nrs/nrs-484d.html\" rel=\"noopener\" title=\"Nevada NRS 484D\" aria-label=\"Nevada NRS 484D\">Read</a>"
   },
   {
    "state": "New Hampshire",
-   "trailer": "48 ft",
-   "combined": "Not set",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "Ask the state",
+   "two": "Ask the state",
+   "law": "<a href=\"https://gc.nh.gov/rsa/html/XXI/266/266-11.htm\" rel=\"noopener\" title=\"New Hampshire RSA 266:11\" aria-label=\"New Hampshire RSA 266:11\">Read</a>"
   },
   {
    "state": "New Jersey",
-   "trailer": "40 ft",
-   "combined": "50 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://codes.findlaw.com/nj/title-39-motor-vehicles-and-traffic-regulation/nj-st-sect-39-3-84/\" rel=\"noopener\" title=\"New Jersey 39:3-84\" aria-label=\"New Jersey 39:3-84\">Read</a>"
   },
   {
    "state": "New Mexico",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://codes.findlaw.com/nm/chapter-66-motor-vehicles/nm-st-sect-66-7-404/\" rel=\"noopener\" title=\"New Mexico 66-7-404\" aria-label=\"New Mexico 66-7-404\">Read</a>"
   },
   {
    "state": "New York",
-   "trailer": "48 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft*",
+   "combo": "65 ft*",
+   "two": "Ask the state",
+   "law": "<a href=\"https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_385\" rel=\"noopener\" title=\"New York VTL 385\" aria-label=\"New York VTL 385\">Read</a>"
   },
   {
    "state": "North Carolina",
-   "trailer": "35 ft",
-   "combined": "60 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "60 ft",
+   "two": "Not allowed",
+   "law": "<a href=\"https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-116.html\" rel=\"noopener\" title=\"North Carolina GS 20-116\" aria-label=\"North Carolina GS 20-116\">Read</a>"
   },
   {
    "state": "North Dakota",
-   "trailer": "53 ft",
-   "combined": "75 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "50 ft",
+   "combo": "75 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://ndlegis.gov/cencode/t39c12.pdf\" rel=\"noopener\" title=\"North Dakota Ch. 39-12\" aria-label=\"North Dakota Ch. 39-12\">Read</a>"
   },
   {
    "state": "Ohio",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
-  },
-  {
-   "state": "Oklahoma",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://codes.ohio.gov/ohio-revised-code/section-5577.05\" rel=\"noopener\" title=\"Ohio ORC 5577.05\" aria-label=\"Ohio ORC 5577.05\">Read</a>"
   },
   {
    "state": "Oregon",
-   "trailer": "45 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "65 ft*",
+   "two": "Ask the state",
+   "law": "<a href=\"https://oregon.public.law/statutes/ors_818.100\" rel=\"noopener\" title=\"Oregon ORS 818.100\" aria-label=\"Oregon ORS 818.100\">Read</a>"
   },
   {
    "state": "Pennsylvania",
-   "trailer": "Not set",
-   "combined": "60 ft",
-   "width": "8'6\"",
-   "triple": "No"
-  },
-  {
-   "state": "Rhode Island",
-   "trailer": "Not set",
-   "combined": "60 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "Ask the state",
+   "two": "Ask the state",
+   "law": "<a href=\"https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/75/00.049.023.000..HTM\" rel=\"noopener\" title=\"Pennsylvania 75 Pa.C.S. 4923\" aria-label=\"Pennsylvania 75 Pa.C.S. 4923\">Read</a>"
   },
   {
    "state": "South Carolina",
-   "trailer": "48 ft",
-   "combined": "Not set",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft*",
+   "combo": "Ask the state",
+   "two": "Not allowed",
+   "law": "<a href=\"https://www.scstatehouse.gov/code/t56c005.php\" rel=\"noopener\" title=\"South Carolina 56-5-4070\" aria-label=\"South Carolina 56-5-4070\">Read</a>"
   },
   {
    "state": "South Dakota",
-   "trailer": "53 ft",
-   "combined": "80 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "Ask the state",
+   "combo": "80 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://sdlegislature.gov/api/Statutes/32-22-8.1.html\" rel=\"noopener\" title=\"South Dakota 32-22-8.1\" aria-label=\"South Dakota 32-22-8.1\">Read</a>"
   },
   {
    "state": "Tennessee",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "Ask the state",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://codes.findlaw.com/tn/title-55-motor-and-other-vehicles/tn-code-sect-55-7-201/\" rel=\"noopener\" title=\"Tennessee 55-7-201\" aria-label=\"Tennessee 55-7-201\">Read</a>"
   },
   {
    "state": "Texas",
-   "trailer": "Not set",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
-  },
-  {
-   "state": "Utah",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://texas.public.law/statutes/tex._transp._code_section_621.203\" rel=\"noopener\" title=\"Texas Transp. Code 621.203\" aria-label=\"Texas Transp. Code 621.203\">Read</a>"
   },
   {
    "state": "Vermont",
-   "trailer": "46 ft",
-   "combined": "68 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "46 ft",
+   "combo": "75 ft",
+   "two": "Ask the state",
+   "law": "<a href=\"https://legislature.vermont.gov/statutes/section/23/013/01432\" rel=\"noopener\" title=\"Vermont 23 VSA 1432\" aria-label=\"Vermont 23 VSA 1432\">Read</a>"
   },
   {
    "state": "Virginia",
-   "trailer": "45 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Not allowed",
+   "law": "<a href=\"https://law.lis.virginia.gov/vacode/title46.2/chapter10/section46.2-1112/\" rel=\"noopener\" title=\"Virginia 46.2-1112\" aria-label=\"Virginia 46.2-1112\">Read</a>"
   },
   {
    "state": "Washington",
-   "trailer": "Not set",
-   "combined": "75 ft",
-   "width": "8'6\"",
-   "triple": "No"
+   "mh": "46 ft",
+   "combo": "75 ft",
+   "two": "Not allowed",
+   "law": "<a href=\"https://app.leg.wa.gov/RCW/default.aspx?cite=46.44.030\" rel=\"noopener\" title=\"Washington RCW 46.44.030\" aria-label=\"Washington RCW 46.44.030\">Read</a>"
   },
   {
    "state": "West Virginia",
-   "trailer": "40 ft",
-   "combined": "65 ft",
-   "width": "8'6\"",
-   "triple": "No"
-  },
-  {
-   "state": "Wisconsin",
-   "trailer": "48 ft",
-   "combined": "60 ft",
-   "width": "8'6\"",
-   "triple": "Permit"
-  },
-  {
-   "state": "Wyoming",
-   "trailer": "45 ft",
-   "combined": "85 ft",
-   "width": "8'6\"",
-   "triple": "Yes"
+   "mh": "45 ft",
+   "combo": "65 ft",
+   "two": "Allowed with limits",
+   "law": "<a href=\"https://code.wvlegislature.gov/17C-17-4/\" rel=\"noopener\" title=\"West Virginia 17C-17-4\" aria-label=\"West Virginia 17C-17-4\">Read</a>"
   }
  ]
 }
