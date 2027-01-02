@@ -68,7 +68,7 @@ These prices shift constantly. A two-year-old Grand Design Solitude in good cond
 
 You can buy the perfect fifth wheel and ruin the whole experience by underestimating the truck requirement. This is where people often make costly mistakes.
 
-A loaded 40-foot fifth wheel with full tanks and gear can easily hit 18,000 to 20,000 pounds of Gross Vehicle Weight. You need a truck rated to handle that. A half-ton pickup like the Ford F-150, Ram 1500, or Chevy Silverado 1500 is not adequate for most full-size fifth wheels. You need a three-quarter ton minimum (F-250, Ram 2500, Silverado 2500), and for anything over 16,000 pounds, a one-ton dually (F-350, Ram 3500, Silverado 3500) is the safer, saner choice.
+A loaded 40-foot fifth wheel with full tanks and gear can easily hit 18,000 to 20,000 pounds of Gross Vehicle Weight. You need a truck rated to handle that. A half-ton pickup like the Ford F-150, Ram 1500, or Chevy Silverado 1500 is not adequate for most full-size fifth wheels. You need a three-quarter ton minimum (F-250, Ram 2500, Silverado 2500), and for anything over 16,000 pounds, a one-ton dually (F-350, Ram 3500, Silverado 3500) is the safer, saner choice. A 40-foot fifth wheel plus the truck also makes a long combination, so check the [towing length limits by state](/rv-towing-laws-by-state/) on your routes.
 
 The hitch itself matters too. A B&W Companion or Reese Elite hitch runs $800 to $1,500 installed. Don't cheap out here. The hitch lives in your truck bed permanently, which limits cargo capacity, so factor that into your planning.
 

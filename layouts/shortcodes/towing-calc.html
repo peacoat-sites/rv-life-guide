@@ -37,16 +37,16 @@
     <div class="twcalc-section">
       <div class="twcalc-section-title">Section A &mdash; Tow Vehicle</div>
       <div class="twcalc-grid">
-        <label class="twcalc-label">GVWR of Tow Vehicle (lbs)<small>e.g. F-150: 7,000&ndash;10,000 lbs</small>
+        <label class="twcalc-label">GVWR of Tow Vehicle (lbs)<small>Only needed if you leave payload blank</small>
           <input type="number" id="tw-gvwr" min="0" placeholder="7000" value="" oninput="twCalc()">
         </label>
-        <label class="twcalc-label">Curb Weight of Vehicle (lbs)<small>From manufacturer specs</small>
+        <label class="twcalc-label">Curb Weight of Vehicle (lbs)<small>Only needed if you leave payload blank</small>
           <input type="number" id="tw-curb" min="0" placeholder="4800" value="" oninput="twCalc()">
         </label>
         <label class="twcalc-label">Max Tow Rating (lbs)<small>Door placard or owner&rsquo;s manual</small>
           <input type="number" id="tw-tow-rating" min="0" placeholder="11000" value="" oninput="twCalc()">
         </label>
-        <label class="twcalc-label">Max Payload Capacity (lbs)<small>Door placard (GVWR &minus; curb weight)</small>
+        <label class="twcalc-label">Max Payload Capacity (lbs)<small>From the door placard</small>
           <input type="number" id="tw-payload" min="0" placeholder="2000" value="" oninput="twCalc()">
         </label>
       </div>
@@ -61,7 +61,7 @@
         <label class="twcalc-label">Tongue Weight (lbs)<small>Stamped on VIN plate or ~10&ndash;15% of trailer weight</small>
           <input type="number" id="tw-tongue" min="0" placeholder="1000" value="" oninput="twCalc()">
         </label>
-        <label class="twcalc-label">Cargo &amp; Gear in Trailer (lbs)<small>Water, food, clothes, equipment</small>
+        <label class="twcalc-label">Cargo &amp; Gear in Trailer (lbs)<small>Water, food, clothes. Type 0 if empty</small>
           <input type="number" id="tw-cargo-trailer" min="0" placeholder="1500" value="" oninput="twCalc()">
         </label>
       </div>
@@ -70,7 +70,7 @@
     <div class="twcalc-section">
       <div class="twcalc-section-title">Section C &mdash; Passengers &amp; Cargo in Tow Vehicle</div>
       <div class="twcalc-grid">
-        <label class="twcalc-label">Passengers + Cargo in Vehicle (lbs)<small>People, pets, luggage, gear in cab</small>
+        <label class="twcalc-label">Passengers + Cargo in Vehicle (lbs)<small>People, pets, luggage, gear. Type 0 if none</small>
           <input type="number" id="tw-passengers" min="0" placeholder="400" value="" oninput="twCalc()">
         </label>
       </div>
@@ -85,9 +85,9 @@
 
     <div class="twcalc-checks" id="tw-checks" style="display:none">
       <div class="twcheck neutral" id="twc-tow"><span class="twcheck-icon">⚖️</span><div class="twcheck-text"><b id="twc-tow-title">Trailer weight vs max tow rating</b><span id="twc-tow-detail"></span></div></div>
-      <div class="twcheck neutral" id="twc-payload"><span class="twcheck-icon">📦</span><div class="twcheck-text"><b id="twc-payload-title">Tongue weight vs payload capacity</b><span id="twc-payload-detail"></span></div></div>
+      <div class="twcheck neutral" id="twc-payload"><span class="twcheck-icon">📦</span><div class="twcheck-text"><b id="twc-payload-title">Passengers, cargo and tongue weight vs payload</b><span id="twc-payload-detail"></span></div></div>
       <div class="twcheck neutral" id="twc-tongue"><span class="twcheck-icon">🔗</span><div class="twcheck-text"><b id="twc-tongue-title">Tongue weight 10&ndash;15% of trailer weight</b><span id="twc-tongue-detail"></span></div></div>
-      <div class="twcheck neutral" id="twc-ratio80"><span class="twcheck-icon">🚛</span><div class="twcheck-text"><b id="twc-ratio80-title">Trailer-to-vehicle weight ratio (&le;80%)</b><span id="twc-ratio80-detail"></span></div></div>
+      <div class="twcheck neutral" id="twc-ratio80"><span class="twcheck-icon">🚛</span><div class="twcheck-text"><b id="twc-ratio80-title">Trailer weight at or under 80% of tow rating</b><span id="twc-ratio80-detail"></span></div></div>
     </div>
 
     <div class="twcalc-verdict" id="tw-verdict" style="display:none"></div>
@@ -97,78 +97,70 @@
 </div>
 
 <script>
+function twRead(id){
+  var el=document.getElementById(id),s=el.value.trim(),bad=!!(el.validity&&el.validity.badInput);
+  var v=s===''?null:Number(s);
+  if(v!==null&&(!isFinite(v)||v<0)){bad=true;v=null;}
+  return {v:v,bad:bad};
+}
 function twCalc(){
-  var gvwr=+document.getElementById('tw-gvwr').value||0;
-  var curb=+document.getElementById('tw-curb').value||0;
-  var towRating=+document.getElementById('tw-tow-rating').value||0;
-  var maxPayload=+document.getElementById('tw-payload').value||0;
-  var dry=+document.getElementById('tw-dry').value||0;
-  var tongue=+document.getElementById('tw-tongue').value||0;
-  var cargoTrailer=+document.getElementById('tw-cargo-trailer').value||0;
-  var passengers=+document.getElementById('tw-passengers').value||0;
+  var f={gvwr:twRead('tw-gvwr'),curb:twRead('tw-curb'),tow:twRead('tw-tow-rating'),payload:twRead('tw-payload'),dry:twRead('tw-dry'),tongue:twRead('tw-tongue'),cargo:twRead('tw-cargo-trailer'),pass:twRead('tw-passengers')};
+  var keys=Object.keys(f);
+  var anyBad=keys.some(function(k){return f[k].bad;});
+  var anyInput=anyBad||keys.some(function(k){return f[k].v!==null;});
+  document.getElementById('tw-results').style.display=anyInput?'grid':'none';
+  document.getElementById('tw-checks').style.display=anyInput?'flex':'none';
+  document.getElementById('tw-verdict').style.display=anyInput?'block':'none';
+  if(!anyInput){return;}
 
-  if(!maxPayload&&gvwr>curb&&curb>0){maxPayload=gvwr-curb;}
-  var hasInput=towRating>0||dry>0||maxPayload>0;
-  if(!hasInput){
-    document.getElementById('tw-results').style.display='none';
-    document.getElementById('tw-checks').style.display='none';
-    document.getElementById('tw-verdict').style.display='none';
-    return;
-  }
+  var gvwr=f.gvwr.v,curb=f.curb.v,towRating=f.tow.v,tongue=f.tongue.v,passengers=f.pass.v;
+  var maxPayload=f.payload.v;
+  if(maxPayload===null&&gvwr!==null&&curb!==null&&gvwr>curb){maxPayload=gvwr-curb;}
+  var trailerKnown=f.dry.v!==null&&f.cargo.v!==null;
+  var trailerSoFar=(f.dry.v||0)+(f.cargo.v||0);
+  var payloadKnown=passengers!==null&&tongue!==null;
+  var payloadSoFar=(passengers||0)+(tongue||0);
+  var lbs=function(n){return n.toLocaleString('en-US')+' lbs';};
+  var pctOf=function(a,b){return b>0?a/b*100:(a>0?Infinity:0);};
+  var pctText=function(p){return isFinite(p)?p.toFixed(1)+'%':'over 100%';};
+  var towRatio=towRating!==null?pctOf(trailerSoFar,towRating):null;
 
-  var actualTrailer=dry+cargoTrailer;
-  var payloadUsed=passengers+tongue;
-  var payloadRem=maxPayload-payloadUsed;
-  var towRatio=towRating>0?actualTrailer/towRating*100:0;
+  document.getElementById('tw-r-actual').textContent=trailerKnown?lbs(trailerSoFar):'—';
+  document.getElementById('tw-r-payload-used').textContent=payloadKnown?lbs(payloadSoFar):'—';
+  document.getElementById('tw-r-payload-rem').textContent=payloadKnown&&maxPayload!==null?(maxPayload>=payloadSoFar?'+':'')+lbs(maxPayload-payloadSoFar):'—';
+  document.getElementById('tw-r-ratio').textContent=trailerKnown&&towRating!==null?pctText(towRatio):'—';
 
-  document.getElementById('tw-r-actual').textContent=actualTrailer.toLocaleString()+' lbs';
-  document.getElementById('tw-r-payload-used').textContent=payloadUsed.toLocaleString()+' lbs';
-  document.getElementById('tw-r-payload-rem').textContent=(payloadRem>=0?'+':'')+payloadRem.toLocaleString()+' lbs';
-  document.getElementById('tw-r-ratio').textContent=towRating>0?towRatio.toFixed(1)+'%':'—';
+  var dangers=[],warnings=[];
+  if(gvwr!==null&&curb!==null&&curb>=gvwr){dangers.push('curb weight is at or above GVWR, so check both numbers');}
+  else if(gvwr!==null&&curb!==null&&curb+payloadSoFar>gvwr){dangers.push('loaded vehicle weight exceeds GVWR');}
 
-  document.getElementById('tw-results').style.display='grid';
-  document.getElementById('tw-checks').style.display='flex';
-  document.getElementById('tw-verdict').style.display='block';
-
-  var dangers=[];
-  var warnings=[];
-  if(gvwr>0&&curb>0&&curb>=gvwr){dangers.push('curb weight is at or above GVWR, so check both numbers');}
-  if(gvwr>0&&curb>0&&curb<gvwr&&curb+payloadUsed>gvwr&&payloadUsed<=maxPayload){dangers.push('loaded vehicle weight exceeds GVWR');}
-
-  // Check 1: Trailer weight vs tow rating
+  // A blank weight never earns a pass, but a limit already broken still shows as danger.
   var c1=document.getElementById('twc-tow');
-  if(towRating>0){
-    if(towRatio>100){
-      setCheck(c1,'fail','⛔','DANGER: Exceeds max tow rating','Actual trailer weight ('+actualTrailer.toLocaleString()+' lbs) exceeds your vehicle\'s max tow rating ('+towRating.toLocaleString()+' lbs). Do not tow.');
-      dangers.push('trailer weight exceeds max tow rating');
-    } else if(towRatio>90){
-      setCheck(c1,'warn','⚠️','CAUTION: Near max tow rating','At '+towRatio.toFixed(1)+'% of capacity. Consider removing weight from the trailer.');
-      warnings.push('near max tow rating');
-    } else {
-      setCheck(c1,'pass','✅','SAFE: Trailer weight OK','At '+towRatio.toFixed(1)+'% of your '+towRating.toLocaleString()+' lb tow rating.');
-    }
+  if(towRating!==null&&trailerSoFar>towRating){
+    setCheck(c1,'fail','⛔','DANGER: Exceeds max tow rating','Trailer weight entered ('+lbs(trailerSoFar)+') is more than your vehicle\'s max tow rating ('+lbs(towRating)+'). Do not tow.');
+    dangers.push('trailer weight exceeds max tow rating');
+  } else if(towRating===null||!trailerKnown){
+    setCheck(c1,'neutral','⚖️','Trailer weight vs max tow rating','Enter max tow rating, trailer dry weight and trailer cargo to check.');
+  } else if(towRatio>90){
+    setCheck(c1,'warn','⚠️','CAUTION: Near max tow rating','At '+towRatio.toFixed(1)+'% of capacity. Consider removing weight from the trailer.');
+    warnings.push('near max tow rating');
   } else {
-    setCheck(c1,'neutral','⚖️','Trailer weight vs max tow rating','Enter max tow rating to check.');
+    setCheck(c1,'pass','✅','SAFE: Trailer weight OK','At '+towRatio.toFixed(1)+'% of your '+towRating.toLocaleString('en-US')+' lb tow rating.');
   }
 
-  // Check 2: Tongue weight vs payload
   var c2=document.getElementById('twc-payload');
-  if(maxPayload>0){
-    if(payloadUsed>maxPayload){
-      setCheck(c2,'fail','⛔','DANGER: Payload capacity exceeded','You\'re using '+payloadUsed.toLocaleString()+' lbs of payload but max is '+maxPayload.toLocaleString()+' lbs. Reduce passengers, cargo, or tongue weight.');
-      dangers.push('payload capacity exceeded');
-    } else {
-      var pct=payloadUsed/maxPayload*100;
-      setCheck(c2,'pass','✅','SAFE: Within payload capacity','Using '+payloadUsed.toLocaleString()+' of '+maxPayload.toLocaleString()+' lbs ('+pct.toFixed(0)+'%). '+payloadRem.toLocaleString()+' lbs remaining.');
-    }
+  if(maxPayload!==null&&payloadSoFar>maxPayload){
+    setCheck(c2,'fail','⛔','DANGER: Payload capacity exceeded','You\'re using '+lbs(payloadSoFar)+' of payload but max is '+lbs(maxPayload)+'. Reduce passengers, cargo, or tongue weight.');
+    dangers.push('payload capacity exceeded');
+  } else if(maxPayload===null||!payloadKnown){
+    setCheck(c2,'neutral','📦','Passengers, cargo and tongue weight vs payload','Enter max payload, tongue weight, and passenger and cargo weight to check. Type 0 if a weight really is zero.');
   } else {
-    setCheck(c2,'neutral','📦','Tongue weight vs payload','Enter max payload capacity to check.');
+    setCheck(c2,'pass','✅','SAFE: Within payload capacity','Using '+payloadSoFar.toLocaleString('en-US')+' of '+lbs(maxPayload)+' ('+pctOf(payloadSoFar,maxPayload).toFixed(0)+'%). '+lbs(maxPayload-payloadSoFar)+' remaining.');
   }
 
-  // Check 3: Tongue weight 10-15%
   var c3=document.getElementById('twc-tongue');
-  if(tongue>0&&actualTrailer>0){
-    var tongPct=tongue/actualTrailer*100;
+  if(tongue!==null&&trailerKnown&&trailerSoFar>0){
+    var tongPct=tongue/trailerSoFar*100;
     if(tongPct<10){
       setCheck(c3,'warn','⚠️','CAUTION: Tongue weight too light ('+tongPct.toFixed(1)+'%)','Under 10% tongue weight can cause trailer sway. Shift cargo forward in the trailer.');
       warnings.push('tongue weight below 10%');
@@ -179,43 +171,45 @@ function twCalc(){
       setCheck(c3,'pass','✅','SAFE: Tongue weight in range ('+tongPct.toFixed(1)+'%)','Ideal 10–15% range. Good load balance for stability.');
     }
   } else {
-    setCheck(c3,'neutral','🔗','Tongue weight 10–15%','Enter tongue weight and cargo to check.');
+    setCheck(c3,'neutral','🔗','Tongue weight 10–15% of trailer weight','Enter tongue weight, trailer dry weight and trailer cargo to check.');
   }
 
-  // Check 4: 80% rule (trailer to vehicle GVWR)
   var c4=document.getElementById('twc-ratio80');
-  if(towRating>0&&actualTrailer>0){
-    var ratio80=actualTrailer/towRating*100;
-    if(ratio80>100){
-      setCheck(c4,'fail','⛔','DANGER: Exceeds tow rating','Trailer weight is '+ratio80.toFixed(0)+'% of tow rating. Do not tow.');
-      // already captured above
-    } else if(ratio80>80){
-      setCheck(c4,'warn','⚠️','CAUTION: Above 80% guideline ('+ratio80.toFixed(0)+'%)','For safest control, trailers should be under 80% of tow rating. Use extra caution in crosswinds and mountains.');
-      warnings.push('trailer above 80% of tow rating');
-    } else {
-      setCheck(c4,'pass','✅','SAFE: Under 80% guideline ('+ratio80.toFixed(0)+'%)','Excellent ratio for stable towing and good vehicle control.');
-    }
+  if(towRating!==null&&trailerSoFar>towRating){
+    setCheck(c4,'fail','⛔','DANGER: Exceeds tow rating','Trailer weight is over 100% of tow rating. Do not tow.');
+  } else if(towRating===null||!trailerKnown){
+    setCheck(c4,'neutral','🚛','Trailer weight at or under 80% of tow rating','Enter max tow rating, trailer dry weight and trailer cargo to check.');
+  } else if(towRatio>80){
+    setCheck(c4,'warn','⚠️','CAUTION: Above 80% guideline ('+towRatio.toFixed(1)+'%)','For safest control, keep the trailer at or under 80% of tow rating. Use extra caution in crosswinds and mountains.');
+    warnings.push('trailer above 80% of tow rating');
   } else {
-    setCheck(c4,'neutral','🚛','Trailer-to-vehicle ratio','Enter tow rating and trailer weight to check.');
+    setCheck(c4,'pass','✅','SAFE: Within 80% guideline ('+towRatio.toFixed(1)+'%)','Leaves a margin for hills, wind and braking.');
   }
 
-  // Verdict
+  var missing=[];
+  if(towRating===null){missing.push('max tow rating');}
+  if(maxPayload===null){missing.push('max payload (or GVWR and curb weight)');}
+  if(!f.dry.v){missing.push('trailer dry weight');}
+  if(tongue===null){missing.push('tongue weight');}
+  if(f.cargo.v===null){missing.push('trailer cargo and gear');}
+  if(passengers===null){missing.push('passenger and cargo weight in the vehicle');}
+
   var verdict=document.getElementById('tw-verdict');
-  if(dangers.length>0){
+  if(anyBad){
+    verdict.className='twcalc-verdict warn';
+    verdict.textContent='One of the weights isn\'t a usable number. Enter plain numbers of 0 or more to get a verdict.';
+  } else if(dangers.length>0){
     verdict.className='twcalc-verdict stop';
-    verdict.innerHTML='⛔ DO NOT TOW: '+dangers.map(function(d){return d.charAt(0).toUpperCase()+d.slice(1)}).join('; ')+'. Address safety issues before departure.';
+    verdict.textContent='⛔ DO NOT TOW: '+dangers.map(function(d){return d.charAt(0).toUpperCase()+d.slice(1);}).join('; ')+'. Address safety issues before departure.';
+  } else if(missing.length>0){
+    verdict.className='twcalc-verdict warn';
+    verdict.textContent='Not finished. Still needed: '+missing.join(', ')+'. Type 0 only if the weight really is zero.';
   } else if(warnings.length>0){
     verdict.className='twcalc-verdict warn';
-    verdict.innerHTML='⚠️ PROCEED WITH CAUTION: review warnings above before towing.';
-  } else if(towRating>0&&actualTrailer>0&&(!maxPayload||!tongue)){
-    verdict.className='twcalc-verdict warn';
-    verdict.textContent='Not finished: enter '+[!maxPayload?'payload capacity (or GVWR and curb weight)':'',!tongue?'tongue weight':''].filter(Boolean).join(' and ')+' to get a verdict. Payload is the limit that most often runs out first.';
-  } else if(towRating>0&&actualTrailer>0&&maxPayload&&tongue){
-    verdict.className='twcalc-verdict go';
-    verdict.innerHTML='✅ All four checks passed with the weights you entered. Confirm them on a certified scale before you leave.';
+    verdict.textContent='⚠️ PROCEED WITH CAUTION: review warnings above before towing.';
   } else {
-    verdict.className='twcalc-verdict warn';
-    verdict.textContent='Fill in all fields above to get a complete safety verdict.';
+    verdict.className='twcalc-verdict go';
+    verdict.textContent='✅ All four checks passed with the weights you entered. Confirm them on a certified scale before you leave.';
   }
 }
 

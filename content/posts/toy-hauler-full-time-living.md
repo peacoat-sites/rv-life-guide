@@ -88,7 +88,7 @@ One thing that surprises first-time toy hauler full-timers: the rear garage ofte
 
 ## Campground Realities
 
-Length kills options. A 42-foot toy hauler with a truck adds up to 65+ feet of combined length, and a meaningful percentage of state park and national forest campgrounds cap pull-through sites at 55 or 60 feet. You'll get turned away. You'll also pay length-based site fees at private parks, an extra $3-$10 per night past 40 feet is common, which adds $90-$300/month that most RV budget templates leave out. Add a line for it yourself.
+Length kills options. A 42-foot toy hauler with a truck adds up to 65+ feet of combined length, and a meaningful percentage of state park and national forest campgrounds cap pull-through sites at 55 or 60 feet. You'll get turned away. You'll also pay length-based site fees at private parks, an extra $3-$10 per night past 40 feet is common, which adds $90-$300/month that most RV budget templates leave out. Add a line for it yourself. That length is a legal question too: many states cap a truck and trailer at 65 feet, so check the [RV length limits by state](/rv-towing-laws-by-state/) before a long trip.
 
 The workaround that actually works: carry a current copy of the Campground & RV Park Association directory and use the Campendium app filtered by rig length before you commit to a route. Never rely on a website that says large rigs welcome. Call the park, give them your total combined length, and ask how many open sites actually fit it. Do that before you drive a long leg, because a 41-foot rig can arrive at a park that advertises big-rig friendliness and still find no site it can use.
 

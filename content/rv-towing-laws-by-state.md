@@ -31,6 +31,8 @@ Look up every state on your route, because the limits change when you cross the 
 
 **Not in the table:** Arkansas, Georgia, Idaho, Illinois, Indiana, Louisiana, Maryland, Oklahoma, Rhode Island, Utah, Wisconsin, Wyoming and Washington, DC. We couldn't confirm a clear RV limit in their laws, so ask the state's transportation department before you go.
 
+<p style="margin:24px 0"><a href="/rv-towing-capacity-calculator/" class="mdn-on-accent" style="display:inline-block;padding:12px 18px;border-radius:8px;background:var(--accent,#4338ca);font-weight:600;text-decoration:none">Check your truck and trailer weights &rarr;</a></p>
+
 ## How to measure your RV
 
 Measure the whole setup, hitched and ready to drive:

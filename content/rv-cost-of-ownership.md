@@ -1,34 +1,35 @@
 ---
 title: "RV Cost of Ownership Calculator: True Yearly Costs"
 date: 2026-06-10
+lastmod: 2027-01-01T23:45:00Z
 slug: "rv-cost-of-ownership-calculator"
 description: "Use our free RV cost of ownership calculator to see the full picture, financing, insurance, maintenance, fuel, storage, depreciation, and camping fees, before you buy."
 categories: ["RV Buying Guide"]
 author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 faqs:
-  - question: "What is the total cost of RV ownership per year?"
-    answer: "It varies widely by type. A Class A motorhome can run $14,000–20,000/year in total costs (financing, insurance, maintenance, fuel, and storage). A travel trailer is more like $6,000–10,000/year depending on how much you use it."
-  - question: "How much should I budget for RV maintenance?"
-    answer: "A common rule of thumb is 1.5–2% of the purchase price per year. On a $35,000 travel trailer that is $525–700/year for routine items, but older rigs or high-mileage motorhomes can cost significantly more."
-  - question: "How fast do RVs depreciate?"
-    answer: "New RVs typically lose around 20% of value in Year 1, then roughly 10% per year through Year 5, and 5% per year after that. Used RV purchases skip the brutal first-year drop, which is one reason used rigs are often a better value."
-  - question: "Is it cheaper to rent or buy an RV?"
-    answer: "If you camp 30 or fewer nights per year, renting usually wins on paper, rentals run $150–300/night. Owning starts to make financial sense around 60+ nights of use annually, once you account for all carrying costs."
-  - question: "What are the hidden costs of RV ownership?"
-    answer: "The biggest surprises are storage ($75–300/month), registration fees (some states charge 1%+ of vehicle value annually), roadside assistance and club memberships, propane, and the cost of upgrades and repairs that pile up over time."
+  - q: "What is the total cost of RV ownership per year?"
+    a: "It depends on the rig, the loan and how often you camp. With the calculator's starting numbers for a $35,000 new travel trailer, financed for 10 years and used 60 nights a year, running costs come to about $7,500 a year. Adding loan interest and lost resale value brings the five-year total to about $62,900. Those are example inputs, so replace them with your own quotes."
+  - q: "How much should I budget for RV maintenance?"
+    a: "Start with the calculator's maintenance field, then change it to fit your rig. Add up tires, batteries, roof sealant and the services listed in your owner's manual, and set aside extra for an older RV."
+  - q: "How fast do RVs depreciate in this calculator?"
+    a: "It assumes a new RV loses 20% in year 1, 10% a year in years 2 through 5, and 5% a year after that. Choose Used and it skips the first-year drop. These are planning assumptions, so compare them with real listings for your model."
+  - q: "Is it cheaper to rent or buy an RV?"
+    a: "Run your numbers and look at the cost per night. Then get a rental quote for the same number of nights, including mileage and insurance fees. If the rental costs less per night, renting wins on price at your current level of use."
+  - q: "What costs do RV buyers forget?"
+    a: "Storage, registration, insurance, propane, club memberships, campsite fees and the extra fuel used while towing. The calculator has a field for each one. Repairs and upgrades come on top."
 image: "/img/heroes/7476890.jpg"
 ---
 
 Buying an RV feels like buying freedom. But before you sign the papers, there is one number most salespeople never show you: the true all-in cost over the years you actually own the rig.
 
-The sticker price is just the beginning. Add insurance, registration, storage, maintenance, fuel, campsite fees, propane, memberships, and loan interest, and the real number is often two to three times what you paid at the dealership. A $40,000 travel trailer can easily cost $8,000–12,000 per year to own and operate, even if it sits in storage most of the time.
+The sticker price is just the beginning. Add insurance, registration, storage, maintenance, fuel, campsite fees, propane, memberships, and loan interest, and the total climbs well past the purchase price. Some of those costs continue even when the rig sits in storage.
 
 Plug in your numbers and see the full picture before you commit.
 
 ## How to Use This Calculator
 
-Fill in your purchase details and adjust the annual cost fields, they are pre-filled with realistic averages for each RV type, but your situation may differ. Hit **Calculate Total Cost** to see your monthly payment, annual operating costs, estimated resale value, and total cost of ownership over your chosen period.
+Fill in your purchase details and adjust the annual cost fields, they start with example figures for each RV type, so replace them with your own quotes. Hit **Calculate Total Cost** to see your monthly payment, annual operating costs, estimated resale value, and total cost of ownership over your chosen period.
 
 {{< rv-cost-calc >}}
 
@@ -48,7 +49,7 @@ Fill in your purchase details and adjust the annual cost fields, they are pre-fi
 
 **Fuel.** For motorhomes, the calculator uses your MPG and annual mileage to estimate fuel spend directly. For tow vehicles (travel trailers, fifth wheels), it calculates the *extra* fuel cost, the difference between your normal MPG and your towing MPG, so you are not double-counting everyday driving.
 
-**Depreciation.** RVs lose value fast, especially in the first year. The model used here: −20% in Year 1 (new purchase), −10%/year through Year 5, −5%/year from Year 6 onward. If you buy used, the tool skips the first-year hit.
+**Depreciation.** RVs lose value fast, especially in the first year. The model used here: −20% in Year 1 (new purchase), −10%/year through Year 5, −5%/year from Year 6 onward. Set Condition to Used and the tool skips the first-year hit.
 
 ## Breaking Down Cost Per Night
 

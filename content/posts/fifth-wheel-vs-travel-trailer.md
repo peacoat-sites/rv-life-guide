@@ -53,7 +53,7 @@ Here's where fifth wheels earn their premium for a lot of people. The pin weight
 
 Travel trailer sway is real. It's scared plenty of new towers out of their minds. A proper weight-distribution hitch and sway control bar help enormously. An electronic brake controller paired with trailer sway control in your tow vehicle makes a difference too. But even with all that, a 40-foot travel trailer on a windy Wyoming highway feels different from a fifth wheel in the same conditions. The fifth wheel just tracks more confidently.
 
-Plenty of people tow heavy travel trailers without incident their entire RV lives. The key is staying within your tow vehicle's actual ratings, not the "with options" stretch numbers dealers like to quote. Look at the Gross Combined Weight Rating (GCWR) for your specific truck configuration, and don't let a salesperson wave that away.
+Plenty of people tow heavy travel trailers without incident their entire RV lives. The key is staying within your tow vehicle's actual ratings, not the "with options" stretch numbers dealers like to quote. Look at the Gross Combined Weight Rating (GCWR) for your specific truck configuration, and don't let a salesperson wave that away. Whichever type you choose, the truck and trailer together also have to fit the [length limit in every state you drive through](/rv-towing-laws-by-state/).
 
 Before you buy anything, find your tow vehicle's Tow Vehicle Buyers Guide on the manufacturer's website. Ram, Ford, and Chevy all publish detailed towing guides by cab configuration, engine, axle ratio, and trim. It's a free PDF download and takes 20 minutes to read. Do it.
 

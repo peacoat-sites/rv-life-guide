@@ -25,7 +25,7 @@ author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 **Full time RV living is workable on about $1,500 to $2,500 a month, but the real cost depends on camping style and how often the rig breaks.** The low end only holds with mostly free dispersed camping, home cooking and no repairs. Health insurance alone can run $400 to $800 a month for a couple.
 
@@ -100,7 +100,7 @@ Your mail forwarding service becomes your lifeline. Choose one with a real stree
 
 For banking, go fully digital. Schwab Bank's checking account reimburses all ATM fees worldwide. Pair it with a credit union that has strong mobile deposit capability and you're set.
 
-Voting as a full-timer is complicated but possible. Most people vote absentee in their domicile state. South Dakota allows full-timer registration specifically for this purpose.
+Voting as a full-timer is complicated but possible. Most people vote absentee in their domicile state, but a mail forwarding address may not get you a full ballot. [South Dakota law](https://sdsos.gov/elections-voting/voting/register-to-vote/residency-qualification.aspx) requires a fixed place in the state where you live and usually sleep for at least 30 days in a row. Since January 1, 2026, people who register with only a mail forwarding address can be limited to federal races. Check with the state before you pick a domicile if voting in state and local elections matters to you.
 
 ---
 

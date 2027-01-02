@@ -82,6 +82,8 @@ Before you route a single mile, go into your unit's vehicle profile settings and
 - Number of axles
 - Propane on board (yes/no, for tunnel restrictions)
 
+A GPS profile helps you avoid tight roads, but it won't tell you whether your combined length is legal. Check the [RV length and towing limits by state](/rv-towing-laws-by-state/) for that.
+
 The height measurement is the one people get wrong most often. Measure from the ground to the highest fixed point on the roof, not just the rig's listed spec. Add an inch or two as a buffer. Your owner's manual will give you the base height, but aftermarket additions like ladder-mounted cargo racks or satellite dishes change the number. Get on a ladder and measure.
 
 Once your profile is set, run a test route on a road you know well and verify the routing logic looks sane before relying on it in unfamiliar territory.

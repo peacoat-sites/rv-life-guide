@@ -5,7 +5,7 @@
   </div>
   <div style="padding:20px">
     <p style="margin:0 0 18px;font-size:.95rem;color:var(--muted,#6b6860)">
-      RV ownership costs are often 2–3× higher than the purchase price over 10 years. This calculator helps you see the full picture.
+      The purchase price is only part of the cost. This calculator adds loan interest, running costs and lost resale value.
     </p>
 
     <!-- Section: RV Type + Purchase -->
@@ -20,6 +20,13 @@
           <option value="fw">5th Wheel ($40–90k)</option>
           <option value="popup">Pop-up Camper ($10–25k)</option>
           <option value="tc">Truck Camper ($15–50k)</option>
+        </select>
+      </label>
+      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted,#6b6860)">
+        Condition
+        <select id="rvc-cond" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);box-sizing:border-box;font-family:inherit">
+          <option value="new" selected>New</option>
+          <option value="used">Used</option>
         </select>
       </label>
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted,#6b6860)">
@@ -138,7 +145,7 @@
 
     <!-- Depreciation note -->
     <p style="margin:0 0 18px;font-size:12px;color:var(--stone,#a09c94)">
-      Depreciation model: Year 1 −20% (new RV), Years 2–5 −10%/yr, Years 6–10 −5%/yr. Already-used RVs skip Year 1 drop.
+      Depreciation model: Year 1 −20% (new RV only), Years 2–5 −10%/yr, Year 6 on −5%/yr. Used RVs skip the Year 1 drop. These are planning assumptions, so check real listings for your model.
       Maintenance rule of thumb: budget 1.5–2% of purchase price per year for repairs.
     </p>
 
@@ -147,6 +154,8 @@
       style="background:var(--accent,#c2410c);color:#fff;border:none;border-radius:10px;padding:13px 28px;font-size:1rem;font-weight:700;cursor:pointer;width:100%">
       Calculate Total Cost
     </button>
+
+    <p id="rvc-msg" role="alert" style="display:none;margin:16px 0 0;padding:12px 16px;border:1px solid var(--border-strong,rgba(0,0,0,.14));border-left:4px solid #d97706;border-radius:10px;font-size:.95rem"></p>
 
     <!-- Results -->
     <div id="rvc-results" style="display:none">
@@ -181,7 +190,7 @@
       <div id="rvc-callout" style="margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent,#c2410c) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent,#c2410c) 35%,transparent);font-size:.95rem"></div>
 
       <p style="margin:16px 0 0;font-size:12px;color:var(--stone,#a09c94)">
-        This estimate does not include modifications, upgrades, or the cost of replacing appliances. Class A motorhomes average $14,000–20,000/yr in total costs. Results are estimates for planning purposes only.
+        This estimate does not include modifications, upgrades, or the cost of replacing appliances. Results are estimates for planning purposes only.
       </p>
     </div>
   </div>
@@ -221,7 +230,28 @@
     }
   });
 
+  function checkInputs(){
+    var type = document.getElementById('rvc-type').value, tow = RV_DEFAULTS[type].isTow;
+    var ids = ['price','down','rate','ins','reg','maint','storage','nights','campsite','miles','fuelprice','propane','subs'].concat(tow ? ['mpg-empty','mpg-tow'] : ['mpg-motor']);
+    for(var i=0; i<ids.length; i++){
+      var el = document.getElementById('rvc-' + ids[i]), v = parseFloat(el.value);
+      var label = el.parentNode.textContent.trim().replace(/\s+/g,' ');
+      if((el.validity && el.validity.badInput) || v < 0) return label + ': enter a number of 0 or more.';
+      if(ids[i].indexOf('mpg') === 0 && !(v > 0)) return label + ': enter a number above 0.';
+    }
+    var price = parseFloat(document.getElementById('rvc-price').value) || 0;
+    if(!(price > 0)) return 'Enter a purchase price above $0.';
+    if((parseFloat(document.getElementById('rvc-down').value) || 0) > price) return 'The down payment is more than the purchase price. Check both numbers.';
+    if((parseFloat(document.getElementById('rvc-rate').value) || 0) > 30) return 'Enter a loan rate of 30% or less.';
+    if((parseFloat(document.getElementById('rvc-nights').value) || 0) > 366) return 'Nights per year can\'t be more than 366.';
+    return '';
+  }
+
   window.rvcCalc = function(){
+    var msg = checkInputs(), box = document.getElementById('rvc-msg');
+    box.textContent = msg;
+    box.style.display = msg ? 'block' : 'none';
+    if(msg){ document.getElementById('rvc-results').style.display = 'none'; return; }
     var type      = document.getElementById('rvc-type').value;
     var price     = parseFloat(document.getElementById('rvc-price').value)     || 0;
     var down      = parseFloat(document.getElementById('rvc-down').value)      || 0;
@@ -235,7 +265,7 @@
     var nights    = Math.max(0, parseFloat(document.getElementById('rvc-nights').value) || 0);
     var campsite  = parseFloat(document.getElementById('rvc-campsite').value)  || 0;
     var miles     = parseFloat(document.getElementById('rvc-miles').value)     || 0;
-    var fuelPrice = parseFloat(document.getElementById('rvc-fuelprice').value) || 3.80;
+    var fuelPrice = parseFloat(document.getElementById('rvc-fuelprice').value) || 0;
     var propane   = parseFloat(document.getElementById('rvc-propane').value)   || 0;
     var subs      = parseFloat(document.getElementById('rvc-subs').value)      || 0;
 
@@ -286,9 +316,10 @@
     var annualOp = ins + reg + maint + storage + camping + fuelCostYr + propane + subs;
 
     /* --- Depreciation / resale --- */
-    /* Year 1: -20% (new); 2-5: -10%/yr; 6-10: -5%/yr */
+    /* Year 1: -20% (new only); 2-5: -10%/yr; 6 on: -5%/yr. A used RV starts at year 2. */
     var val = price;
-    for(var y=1; y<=ownYrs; y++){
+    var startYr = document.getElementById('rvc-cond').value === 'used' ? 2 : 1;
+    for(var y=startYr; y<startYr+ownYrs; y++){
       if(y===1) val *= 0.80;
       else if(y<=5) val *= 0.90;
       else val *= 0.95;

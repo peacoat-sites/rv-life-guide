@@ -14,7 +14,7 @@ faqs:
  - q: "Do I have to pay income tax in every state I travel through?"
    a: "Generally no. Driving through or camping in a state briefly doesn't trigger income tax obligations there. You pay income tax (if any) in your domicile state. The exception is if you're physically working in a state for extended periods, particularly more than 30 consecutive days. Remote workers who simply receive a paycheck from an employer back home typically don't have this problem, but consult a tax professional if you spend months at a time in high-tax states."
  - q: "What happens if I'm already domiciled somewhere and want to change states?"
-   a: "You'll need to physically visit the new state's DMV, establish your mail forwarding address there first, and surrender your old license for a new one. You'll also need to re-register your vehicles. Update your insurance records, bank accounts, and voter registration. It's a half-day of work plus one trip, but many full-timers switch once and never look back."
+   a: "You'll need to physically visit the new state's DMV, establish your mail forwarding address there first, and surrender your old license for a new one. You'll also need to re-register your vehicles. Update your insurance records and bank accounts, and check whether you meet the new state's voter residency rules. It's a half-day of work plus one trip, but many full-timers switch once and never look back."
  - q: "Will digital mail forwarding satisfy official address requirements for the IRS and banks?"
    a: "The digital scanning part is for your convenience, but what matters to official agencies is the physical street address your mail forwarding service provides. As long as that address is a real street address (not a P.O. Box designation), it typically satisfies requirements for the IRS, banks, and insurers. Confirm with your specific provider that their address format is accepted for government correspondence."
  - q: "How do full-time RVers handle jury duty?"
@@ -23,7 +23,7 @@ author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2027-01-01T23:45:00Z
 ---
 You just found the perfect rig, mapped out your first few destinations, and then someone asks: "So what's your address?" The excitement stalls. It's a deceptively simple question with surprisingly complicated answers. Your address affects your driver's license, vehicle registration, voting rights, taxes, insurance rates, and your ability to open a bank account. Getting this wrong costs people hundreds or thousands of dollars every year. Getting it right is one of the most important logistical moves you'll make before hitting the road full time.
 
@@ -75,7 +75,7 @@ South Dakota is the most popular choice for good reason. Here's exactly how you 
 Sign up with America's Mailbox or another SD-based mail forwarding service before your trip. You'll get a street address in Box Elder or Sioux Falls.
 
 **Step 2: Book one night in a motel.**
-South Dakota law requires you to be "physically present" in the state to establish residency. One night qualifies. Keep your receipt as proof.
+For a driver's license, South Dakota asks full-time travelers for a receipt from an overnight stay in the state within the past year. Keep yours, and check the [state's document list for full-time travelers](https://www.sd.gov/dps?id=kb_article_view&sysparm_article=KB0043552) before you go.
 
 **Step 3: Visit the DMV in person.**
 Bring your motel receipt, your mail forwarding address documentation, your current driver's license, your Social Security card or proof of SSN, and your birth certificate or passport. You'll surrender your old license and get a South Dakota one. The photo is taken same day.
@@ -83,8 +83,8 @@ Bring your motel receipt, your mail forwarding address documentation, your curre
 **Step 4: Register your vehicle(s).**
 You can usually do this at the same DMV visit. Bring your current title. Registration is fast and cheap.
 
-**Step 5: Register to vote (optional but recommended).**
-You can register at the same visit. South Dakota allows full-time travelers to register without claiming a fixed address, using your last known SD address (your mail forwarder's address).
+**Step 5: Check the voting rules before you register.**
+One night and a mail forwarding address aren't enough for full voter registration. [South Dakota law](https://sdsos.gov/elections-voting/voting/register-to-vote/residency-qualification.aspx) defines a resident, for voting, as someone with a fixed, permanent place in the state where they live and usually sleep for at least 30 days in a row. Since January 1, 2026, a person who gives only a mail forwarding address, without describing where they live, can be registered only as a federal voter. That ballot lists president, US Senate and US House, and no state or local races. Call the county auditor with questions before you sign the form.
 
 **Step 6: Update your records.**
 Notify your bank, insurance company, Social Security (if applicable), and any subscription services of your new address. This step takes a few hours but is critical.
@@ -99,7 +99,7 @@ For insurance, make sure your health, auto, and RV policies all show the same st
 
 RV-specific insurance is a separate matter from your tow vehicle or truck. Many insurers offer "full-timer" policies that treat your RV as a primary residence, which affects liability coverage. Progressive, National General, and Good Sam Insurance all have full-timer options worth comparing.
 
-One thing people overlook: voter registration. Your domicile address is where you'll vote. Absentee voting is standard for full-timers. Most states allow it without requiring a physical reason. You just request an absentee ballot ahead of each election cycle.
+One thing people overlook: voter registration. States set their own rules on who can vote from a mail forwarding address, so a driver's license there doesn't guarantee a full ballot. Once you're registered, absentee voting is the usual route for full-timers. Most states allow it without requiring a physical reason. You just request an absentee ballot ahead of each election cycle.
 
 ## Choosing the Right Domicile State: A Comparison
 
@@ -112,9 +112,9 @@ Here's a quick breakdown to help you decide between the three most popular optio
 | In-person requirement | 1 night | Must visit DMV | Must visit DMV |
 | Infrastructure for full-timers | Excellent | Good | Good |
 | Driver's license process | Simple, fast | Requires more docs | Moderate |
-| Annual vehicle inspection | No | Yes | No |
+| Annual safety inspection | No | No, since 2025 (emissions test in 18 counties) | No |
 
-Texas has the disadvantage of requiring annual vehicle inspections, which is a genuine hassle if you're not near Texas when the deadline hits. Florida is a solid middle ground and popular with snowbirds who spend winter in the southeast.
+Texas [dropped safety inspections for non-commercial vehicles](https://www.txdmv.gov/motorists/register-your-vehicle) on January 1, 2025, but vehicles registered in 18 counties may still need an emissions test, which is a hassle if you're not near Texas when it's due. Florida is a solid middle ground and popular with snowbirds who spend winter in the southeast.
 
 South Dakota wins for most people who want the cleanest, lowest-cost setup with the least bureaucratic friction.
 

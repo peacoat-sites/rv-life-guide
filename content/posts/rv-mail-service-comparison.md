@@ -1,7 +1,7 @@
 ---
 title: "RV Mail Service Comparison: 5 Options for Full-Time Travelers"
 date: 2026-07-30T20:09:25.752399+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 draft: false
 description: "Compare mail forwarding services designed for RV owners. Find the best option for receiving packages and documents while traveling full-time."
 image: "/img/heroes/30131065.jpg"
@@ -36,7 +36,7 @@ The RV mail service world has a few dominant players, a handful of scrappy regio
 
 Before you pick a mail service, you need to pick a state. Because these services don't just forward your mail, they give you a street address that becomes your legal residence, the state where you register your vehicle, pay income tax (or don't), and vote. This is not a minor detail. It's the whole ballgame.
 
-[South Dakota](/rv-domicile-state-options/) has no state income tax, relatively cheap vehicle registration, and is generally considered the most full-timer-friendly state. Getting established there requires one night at a campground and a trip to the DMV. Texas also has no income tax, but vehicle registration can be expensive depending on the value of your rig, and the inspection requirements are stricter. Florida has no income tax either, but insurance rates in Florida tend to be higher, and the annual vehicle inspection exemption is a draw for some people.
+[South Dakota](/rv-domicile-state-options/) has no state income tax, relatively cheap vehicle registration, and is generally considered the most full-timer-friendly state. Getting established there requires one night at a campground and a trip to the DMV. Texas also has no income tax, and it [dropped safety inspections for non-commercial vehicles](https://www.txdmv.gov/motorists/register-your-vehicle) in 2025, though 18 counties still require emissions tests. Registration fees there depend on weight. Florida has no income tax either, but insurance rates in Florida tend to be higher.
 
 Some states require physical presence to maintain legitimate residency. If you choose a residency state, check its specific requirements and make sure you can meet them. Documenting your visits is a sensible precaution.
 

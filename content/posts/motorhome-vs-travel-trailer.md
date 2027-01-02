@@ -68,7 +68,7 @@ Fuel is where motorhome owners get a rude wake-up call. A Class A gas coach migh
 
 Here's something nobody tells you at the dealership: driving a 40-foot motorhome is hard at first.
 
-You're piloting a vehicle that's 13 feet tall, possibly 8.5 feet wide, and has a turning radius that requires advance planning at every fuel stop, restaurant, and national park entrance. Low bridges, tight campground loops, propane filling stations with canopies. All of it becomes obstacles you have to think about constantly.
+You're piloting a vehicle that's 13 feet tall, possibly 8.5 feet wide, and has a turning radius that requires advance planning at every fuel stop, restaurant, and national park entrance. Low bridges, tight campground loops, propane filling stations with canopies. All of it becomes obstacles you have to think about constantly. The longest coaches also run into state law, so look up the [motorhome length limits by state](/rv-towing-laws-by-state/) before you buy one over 40 feet.
 
 Towing a trailer has its own learning curve. Backing into a campsite with a trailer attached is a skill that takes real practice. You will jackknife in public at least once. Your mirrors need to be set perfectly, and you need to understand trailer sway before you experience it at 70 mph on an interstate.
 

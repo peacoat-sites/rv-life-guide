@@ -114,6 +114,8 @@ Follow this before you pull out of the driveway, especially if you're new to tow
 
 7. **Check hitch components.** Coupler locked and latched, safety chains crossed and connected, breakaway cable attached, trailer brakes functional, all lights working.
 
+If the trip crosses a state line, also measure the whole setup from bumper to bumper and check it against the [towing length limits by state](/rv-towing-laws-by-state/).
+
 Twenty minutes. Could save your life.
 
 ---

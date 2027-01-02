@@ -2,6 +2,7 @@
 title: "RV Towing Capacity Calculator: Know Your Limits Before You Hitch"
 hide_title: true
 date: 2026-06-10T08:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 draft: false
 description: "Use our free RV towing capacity calculator to check if your tow vehicle can safely pull your trailer. Enter real weights and get instant pass/fail safety checks."
 image: "/img/heroes/11280665.jpg"
@@ -26,7 +27,7 @@ New RVers often focus entirely on total trailer weight and miss the tongue weigh
 
 ## How to Use This Calculator
 
-Pull out your tow vehicle's door-jamb sticker and owner's manual. Weigh your loaded trailer at a certified truck scale (CAT scale locations are available at most major truck stops for around $13). Enter all four key weights below. The calculator checks your combination against four industry-standard safety thresholds and gives you an immediate go/no-go verdict.
+Pull out your tow vehicle's door-jamb sticker and owner's manual. Weigh your loaded trailer at a certified truck scale (CAT scale locations are available at most major truck stops for around $13). Fill in every weight below. The calculator runs four safety checks and gives a verdict only when no needed weight is blank. If a weight really is zero, type 0.
 
 {{< towing-calc >}}
 

@@ -38,6 +38,8 @@ Cracker Barrel has a long-standing informal policy of welcoming RVers to overnig
 
 The policy isn't written down anywhere official, which is both the charm and the problem. Individual managers have full discretion. Some are enthusiastic. Some are indifferent. A small number have gone full "no overnight parking" and put up signs. The signs are usually obeyed; the indifferent managers are usually grateful for the business.
 
+<p style="margin:24px 0"><a href="/walmart-overnight-rv-parking/" class="mdn-on-accent" style="display:inline-block;padding:12px 18px;border-radius:8px;background:var(--accent,#4338ca);font-weight:600;text-decoration:none">Need a backup? See Walmart overnight parking &rarr;</a></p>
+
 ## How to Actually Do It (Step by Step)
 
 Don't assume. That's the one rule that covers everything else, but here's the actual process:

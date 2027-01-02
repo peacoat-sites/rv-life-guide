@@ -109,7 +109,7 @@ Your payload budget covers pin weight, passengers, fuel, gear in the bed, and a 
 Your loaded trailer weight should come in under 80% of the truck's rated towing capacity. If you're at 95%, you're asking for trouble.
 
 **Step 6: Weigh the loaded rig.**
-Once you've bought both, head to a CAT Scale (many Flying J and Loves truck stops have them, about $12). Weigh with a full fresh tank and fully loaded. If any axle is over its rating, you have a problem to fix before you drive another mile.
+Once you've bought both, head to a CAT Scale (many Flying J and Loves truck stops have them, about $12). Weigh with a full fresh tank and fully loaded. If any axle is over its rating, you have a problem to fix before you drive another mile. Measure the hitched length while you're there, because a long truck and a long fifth wheel can pass the [legal length limit in some states](/rv-towing-laws-by-state/).
 
 ## Comparison: Popular Fifth Wheel Trucks at a Glance
 

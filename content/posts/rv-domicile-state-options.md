@@ -23,7 +23,7 @@ author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 You sold your house, stuffed everything into a 36-foot motorhome, and you're ready to go. Then someone asks: "So where do you *live*?" That question stops most new full-timers cold. The answer matters way more than you'd think. Your domicile state determines your income tax burden, vehicle registration costs, [health insurance options](/health-insurance-full-time-rv/), and even your jury duty obligations. Pick wrong and you could owe thousands in unexpected taxes. Pick right and you might save $4,000 to $8,000 a year or more, depending on your income.
 
@@ -52,7 +52,7 @@ Three states dominate the RV domicile conversation. They're the most RV-friendly
 
 **South Dakota** is probably the most popular choice among full-time RVers. No state income tax. Vehicle registration fees are reasonable, around $270 for a larger motorhome annually (varies by weight and type). The state lets you establish domicile in a single day if you visit in person, and [mail forwarding companies](/mail-forwarding-full-time-rv/) like America's Mailbox in Box Elder and Alternative Resources in Sioux Falls have processed thousands of RVer applications. You'll need a physical address for your driver's license and registration, which these services provide. South Dakota also has relatively lenient rules about how often you need to physically return to the state.
 
-**Texas** is the other major contender. No state income tax either, and Texas has a large RV culture with mail forwarding services clustered around Livingston (home of the Escapees RV Club's headquarters). The Texas process requires more documentation than South Dakota, and vehicle registration fees can run higher depending on your rig's weight. One practical thing to know: Texas requires you to get your vehicle inspected, which means a trip to a Texas inspection station when the sticker is due.
+**Texas** is the other major contender. No state income tax either, and Texas has a large RV culture with mail forwarding services clustered around Livingston (home of the Escapees RV Club's headquarters). The Texas process requires more documentation than South Dakota, and vehicle registration fees can run higher depending on your rig's weight. Texas [ended safety inspections for non-commercial vehicles](https://www.txdmv.gov/motorists/register-your-vehicle) on January 1, 2025. Vehicles registered in 18 counties, including Harris, Dallas, Travis and Bexar, may still need an emissions test, so check the county your mail service uses.
 
 **Florida** rounds out the top three. No state income tax, a warm climate that many RVers naturally pass through, and solid infrastructure of mail services. Establishing Florida domicile requires more steps than South Dakota, proof of address documents and sometimes a Florida bank account. Registration fees vary but are generally competitive. One thing to consider: Florida's property insurance market is under serious strain. That matters less to a full-timer but can affect any real estate you own there.
 
@@ -82,7 +82,7 @@ South Dakota's process is the most streamlined of the big three. Here's how it a
 
 4. **Register your vehicle.** You can do this at the same DMV visit or at the county treasurer's office. Bring your title, proof of insurance with South Dakota on it, and payment for registration fees.
 
-5. **Update your voter registration.** This is optional but recommended. It reinforces your domicile intent and is a practical step for actually participating in elections.
+5. **Check the voting rules before you register.** A driver's license doesn't settle this. [South Dakota law](https://sdsos.gov/elections-voting/voting/register-to-vote/residency-qualification.aspx) counts you as a resident for voting only if you have a fixed, permanent place in the state where you live and usually sleep for at least 30 days in a row. Since January 1, 2026, someone who registers with only a mail forwarding address, and doesn't describe where they live, can be registered only as a federal voter. That ballot covers president, US Senate and US House, not state or local races. Ask the county auditor before you sign, because the form is signed under penalty of perjury.
 
 6. **Close ties with your previous state.** Surrender your old driver's license when you get your South Dakota one. Change your address with banks, the IRS, Social Security, and any other institutions. Some people also open a South Dakota bank account for added documentation.
 
@@ -108,7 +108,7 @@ A few mistakes show up over and over with RV domicile decisions.
 
 **Not actually cutting ties with your old state.** This is the most common and costly error. If your kids are still enrolled in school in California, if you're still receiving mail at a California address, or if you spend more than 183 days a year in a high-tax state, that state may assert you're still a resident. Keep travel logs, receipts, and calendar records. Document where you are.
 
-**Choosing a domicile state based on one factor.** Someone hears "no income tax" and picks South Dakota without realizing their job's health insurance plan is tied to regional networks that don't work there. Or they pick Florida without accounting for vehicle inspections or higher registration fees. Run the full numbers.
+**Choosing a domicile state based on one factor.** Someone hears "no income tax" and picks South Dakota without realizing their job's health insurance plan is tied to regional networks that don't work there. Or they pick Florida without accounting for higher registration fees. Run the full numbers.
 
 **Ignoring business structure.** If you run a business as a full-timer, your domicile state affects your business registration, and the two should generally align. A business registered in Wyoming while you're domiciled in Texas creates unnecessary complexity.
 
@@ -122,6 +122,8 @@ Choosing your domicile state isn't glamorous, but it's one of the most important
 
 ## Further reading
 
+- [Residency qualifications for registering to vote (South Dakota Secretary of State)](https://sdsos.gov/elections-voting/voting/register-to-vote/residency-qualification.aspx)
+- [Register your vehicle (Texas Department of Motor Vehicles)](https://www.txdmv.gov/motorists/register-your-vehicle)
 - [State Motor Vehicle Services (USA.gov)](https://www.usa.gov/state-motor-vehicle-services)
 - [Driver License (Texas Department of Public Safety)](https://www.dps.texas.gov/section/driver-license)
 - [Driver Licenses and ID Cards (Florida Highway Safety and Motor Vehicles)](https://www.flhsmv.gov/driver-licenses-id-cards/)

@@ -33,7 +33,7 @@ Most RV routes fail because of the vehicle, not the scenery. A route that looks 
 
 ## Start with your rig, not the map
 
-Before you look at any route, pull three numbers from your owner's manual or the manufacturer's spec sheet: overall height, overall length, and gross combined weight rating (GCWR) if you tow. Write them down. Those numbers filter out more routes than any guidebook will.
+Before you look at any route, pull three numbers from your owner's manual or the manufacturer's spec sheet: overall height, overall length, and gross combined weight rating (GCWR) if you tow. Write them down. Those numbers filter out more routes than any guidebook will. If you tow, compare your hitched length with the [legal limit in each state](/rv-towing-laws-by-state/) on the route.
 
 Height is the one people forget until it matters. A typical motorhome sits between about 11 and 13 feet tall with roof gear, and older low-clearance underpasses and some parking structures in cities can be lower than that. Check your height with the AC units and antennas included. Measure, don't guess.
 

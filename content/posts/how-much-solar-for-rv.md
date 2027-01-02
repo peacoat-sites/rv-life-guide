@@ -16,14 +16,14 @@ faqs:
  - q: "Do I really need lithium batteries or will AGM work?"
    a: "AGM works. It's heavier, has half the usable capacity per pound, charges more slowly, and doesn't tolerate deep discharges as well. If you're a weekend camper, a good AGM bank is fine and costs less upfront. If you're full-timing, the weight penalty and reduced lifespan of AGM usually make lithium the better total investment over 3-5 years. If you start with AGM, plan the switch to LiFePO4 for when the bank wears out, and buy a charge controller and inverter that already support lithium so you only replace the batteries."
  - q: "What's the best solar panel brand for RVs?"
-   a: "Renogy and Rich Solar are common choices for panel quality at reasonable price points. SunPower makes high-efficiency panels if roof space is your constraint. For charge controllers and monitoring, Victron is widely regarded as the standard and is worth the premium. Avoid no-name panels on discount sites. Before buying any panel, check for a published spec sheet, a stated warranty, and a safety listing such as UL, because the savings aren't worth the uncertainty when you're relying on them daily."
+   a: "Renogy and Rich Solar are common choices for panel quality at reasonable price points. If roof space is your constraint, compare the efficiency rating on each panel's spec sheet. For charge controllers and monitoring, Victron is widely regarded as the standard and is worth the premium. Avoid no-name panels on discount sites. Before buying any panel, check for a published spec sheet, a stated warranty, and a safety listing such as UL, because the savings aren't worth the uncertainty when you're relying on them daily."
  - q: "Can I run air conditioning on solar?"
-   a: "Yes, but it's expensive to do right. A rooftop RV AC unit draws 1,300-1,800 watts while running and cycles frequently. Running it for 8 hours could consume 7,000-10,000+ Wh in a day. To support that on solar alone, you'd need 4,000+ watts of panels and a substantial battery bank, plus you'd need peak sun hours to align with peak cooling demand. Some full-timers make it work with large lithium banks and 3,000-4,000 watts of solar. Most use solar to offset the generator load rather than eliminate it entirely. It's a system design question, not a simple yes or no."
+   a: "Yes, but it's expensive to do right. A rooftop RV AC unit draws 1,300-1,800 watts while running and cycles frequently. Running it for 8 hours could consume 7,000-10,000+ Wh in a day. At 4.5 peak sun hours and 75% system efficiency, that takes roughly 2,100 to 3,000 watts of panels for the AC alone, on top of what the rest of your rig needs, plus a large battery bank. Most people use solar to offset the generator load rather than eliminate it entirely. It's a system design question, not a simple yes or no."
 author: "RV Life Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "RV Life Guide Editorial Team is the single byline for every article on RV Life Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 Most people Google "how much solar do I need for my RV" and land on some manufacturer's page claiming 200 watts is a great starter system. Then they buy it, spend their first dry-camping weekend watching their battery voltage drop while their coffee maker sits unplugged and useless, and wonder what went wrong.
 
@@ -64,13 +64,15 @@ Once you have that daily watt-hour number, everything else clicks into place.
 | Tier 3 | Full-time, mild climate | 800-1,600W | Spring/fall comfort; summers/winters need generator backup |
 | Tier 4 | Full-time, year-round heavy use | 1,600-3,000+W | Remote work, residential appliances, high consumption |
 
-Here's the rule of thumb that actually works: in decent sun (4-5 peak sun hours per day), you need roughly 1.25 to 1.5 watts of panel capacity for every watt-hour of consumption. That buffer accounts for panel inefficiency, charge controller losses, wiring resistance, and the simple fact that the sun doesn't always cooperate.
+To size your panels, divide your daily watt-hours by your peak sun hours times a system efficiency factor. [EcoFlow's RV solar guide](https://www.ecoflow.com/ca/blog/rv-solar-energy) uses 75% as its example factor, to allow for heat, dirt, wiring losses and panels that aren't aimed at the sun.
 
-Using the 2,815 Wh/day example:
+**Panel watts = daily watt-hours ÷ (peak sun hours x 0.75)**
 
-2,815 x 1.4 = roughly **3,940 watts of solar panel capacity**
+Using the 2,815 Wh/day example with 4.5 peak sun hours:
 
-Nearly 4,000 watts. For full-time desert living without a generator running constantly, that's not unreasonable. If your roof only fits something like 2,400 watts (an example figure), you can close the gap with 30-amp shore power hookup a few nights a week. It works. You make peace with some limits.
+2,815 ÷ (4.5 x 0.75) = roughly **830 watts of solar panel capacity**
+
+That covers an average sunny day, with nothing extra for catching up after clouds. Less sun changes the answer quickly. At 2.5 peak sun hours, the same load needs about 1,500 watts. Look up the sun hours for the places and months you camp in [PVWatts](https://pvwatts.nlr.gov/), and run your own appliance list through our [RV power calculator](/rv-solar-calculator/). If your roof can't hold enough panels, a generator or a few nights on shore power closes the gap.
 
 **Tier 1: Weekend and part-time use (100-400 watts)**
 
@@ -94,9 +96,9 @@ Solar panels generate power during daylight. You live around the clock. The batt
 
 For lithium iron phosphate (LiFePO4) batteries, the math is straightforward: size your bank to hold at least 1.5 to 2 days of consumption, usable. LiFePO4 batteries run at 100% usable capacity, so a 200Ah 12V battery holds 2,400 Wh.
 
-For the 2,815 Wh/day example: two days of storage = 5,630 Wh. You'd need roughly 470Ah at 12V in LiFePO4, so two 200Ah or two 250Ah batteries would get you there.
+For the 2,815 Wh/day example: two days of storage = 5,630 Wh. You'd need roughly 470Ah at 12V in LiFePO4, so two 250Ah or three 200Ah batteries would get you there.
 
-Still running AGM batteries? Use 50% of rated capacity as your usable number. A 200Ah AGM = 100Ah usable. You'd need roughly 940Ah of AGM to match 470Ah of LiFePO4. That's four to five heavy AGM batteries versus two lithium. The weight difference alone is worth the lithium price premium if you're full-timing.
+Still running AGM batteries? Use 50% of rated capacity as your usable number. A 200Ah AGM = 100Ah usable. You'd need roughly 940Ah of AGM to match 470Ah of LiFePO4. That's five heavy 200Ah AGM batteries versus two 250Ah lithium. The weight difference alone is worth the lithium price premium if you're full-timing.
 
 A [battery monitor](https://www.amazon.com/s?k=rv+battery+monitor&tag=contentportfo-20) is non-negotiable. Guessing your state of charge by voltage is like driving without a fuel gauge. Look for a shunt-based monitor, such as the Victron BMV-712, which counts amp-hours in and out and reads state of charge directly.
 
@@ -106,7 +108,7 @@ Your panels are only as useful as the charge controller managing them.
 
 **MPPT vs. PWM:** Get an MPPT controller. PWM controllers waste a meaningful share of available solar production. On a tiny 200-watt system it's marginal. On a 1,500-watt system it's the difference between full batteries and watching your voltage drop. Victron, Renogy, and EPever make reliable MPPT units.
 
-Size your charge controller to handle your total panel wattage with 25% headroom. A 1,200-watt array at 24V draws about 50 amps, so grab a 60-amp controller at minimum.
+Size your charge controller to handle your total panel wattage with 25% headroom. A 1,200-watt array at 24V draws about 50 amps, or about 63 amps with that headroom, so choose the next size up from 60.
 
 **Inverters:** If you're running AC appliances from your battery bank, you need an inverter. Size it based on your peak load, not your average. A 1,000-watt coffee maker plus a 65-watt laptop plus a 120-watt TV equals 1,185 watts peak. Buy a 2,000-watt pure sine wave inverter and you'll never sweat simultaneous loads. Modified sine wave inverters are cheaper and will damage sensitive electronics over time. Pay for pure sine once.
 
@@ -114,9 +116,9 @@ A [surge protector](https://www.amazon.com/s?k=rv+surge+protector&tag=contentpor
 
 ## Roof Space, Portable Panels, and Real-World Constraints
 
-Math says you need 3,000 watts. Your roof holds 1,800 watts. Now what?
+Say the math calls for 1,500 watts and your roof holds 800. Now what?
 
-A standard RV roof yields somewhere between 15 and 30 square feet of workable panel space after you subtract vents, AC units, antennas, and roof rails. A 400-watt monocrystalline panel runs about 22 square feet. You see how fast roof real estate disappears.
+Measure the clear space on your roof after you subtract vents, AC units, antennas, and roof rails. Then compare it with the dimensions on each panel's spec sheet. Roof space disappears fast.
 
 **Tilting panel mounts** can increase production 15-25% compared to flat-mounted panels in northern latitudes, especially in winter. If your panels are fixed flat, you're leaving production on the table from November through February.
 

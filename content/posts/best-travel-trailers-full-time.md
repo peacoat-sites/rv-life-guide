@@ -78,6 +78,8 @@ Here's how to actually check compatibility:
 
 Towing at or near maximum capacity every day of your life shortens drivetrain life significantly. Budget for transmission servicing every 30,000 miles if you tow heavy regularly.
 
+Length has limits too. If you plan to travel widely, check the [maximum truck and trailer length in each state](/rv-towing-laws-by-state/) before you settle on a floor plan.
+
 ## The Gear That Makes Full-Time Living Functional
 
 The trailer is the big purchase. What you put into it and how you support it matters just as much over the long run.
